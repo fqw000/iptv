@@ -1,5 +1,5 @@
 #!/bin/bash
-# set -x
+set -x
 
 # 检查是否提供了输入文件名
 if [ -z "$1" ]; then
