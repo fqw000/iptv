@@ -31,7 +31,7 @@ jobs:
       run: |
         cd $GITHUB_WORKSPACE/output
         cat *_hotel.txt > domestic_hotel.txt
-        bash ../hotel/domestic_hotel.txt ../mulicastSource/processList.sh
+        bash ../output/domestic_hotel.txt ../mulicastSource/processList.sh
         bash domestic_hotel_uniq.txt 
          
     - name: Update Results
