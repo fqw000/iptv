@@ -1,209 +1,209 @@
 #EXTM3U
 #EXTM3U x-tvg-url="https://live.fanmingming.com/e.xml"
-# Sat Nov  2 11:31:08 CST 2024
+# Tue Nov  5 11:29:05 CST 2024
 #EXTINF:-1 tvg-id="新闻综合" tvg-name="新闻综合" tvg-logo="https://live.fanmingming.com/tv/新闻综合.png" group-title="ShangHai_telecom",新闻综合
-http://222.67.66.128:5555/udp/239.45.3.209:5140
+http://116.231.244.25:8888/udp/239.45.3.209:5140
 #EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" tvg-logo="https://live.fanmingming.com/tv/东方卫视.png" group-title="ShangHai_telecom",东方卫视
-http://222.67.66.128:5555/udp/239.45.3.146:5140
+http://116.231.244.25:8888/udp/239.45.3.146:5140
 #EXTINF:-1 tvg-id="都市频道" tvg-name="都市频道" tvg-logo="https://live.fanmingming.com/tv/都市频道.png" group-title="ShangHai_telecom",都市频道
-http://222.67.66.128:5555/udp/239.45.3.236:5140
+http://116.231.244.25:8888/udp/239.45.3.236:5140
 #EXTINF:-1 tvg-id="纪实人文" tvg-name="纪实人文" tvg-logo="https://live.fanmingming.com/tv/纪实人文.png" group-title="ShangHai_telecom",纪实人文
-http://222.67.66.128:5555/udp/239.45.3.212:5140
+http://116.231.244.25:8888/udp/239.45.3.212:5140
 #EXTINF:-1 tvg-id="东方影视" tvg-name="东方影视" tvg-logo="https://live.fanmingming.com/tv/东方影视.png" group-title="ShangHai_telecom",东方影视
-http://222.67.66.128:5555/udp/239.45.3.237:5140
+http://116.231.244.25:8888/udp/239.45.3.237:5140
 #EXTINF:-1 tvg-id="第一财经" tvg-name="第一财经" tvg-logo="https://live.fanmingming.com/tv/第一财经.png" group-title="ShangHai_telecom",第一财经
-http://222.67.66.128:5555/udp/239.45.3.211:5140
+http://116.231.244.25:8888/udp/239.45.3.211:5140
 #EXTINF:-1 tvg-id="五星体育" tvg-name="五星体育" tvg-logo="https://live.fanmingming.com/tv/五星体育.png" group-title="ShangHai_telecom",五星体育
-http://222.67.66.128:5555/udp/239.45.3.210:5140
+http://116.231.244.25:8888/udp/239.45.3.210:5140
 #EXTINF:-1 tvg-id="哈哈炫动" tvg-name="哈哈炫动" tvg-logo="https://live.fanmingming.com/tv/哈哈炫动.png" group-title="ShangHai_telecom",哈哈炫动
-http://222.67.66.128:5555/udp/239.45.1.55:5140
+http://116.231.244.25:8888/udp/239.45.1.55:5140
 #EXTINF:-1 tvg-id="上视外语" tvg-name="上视外语" tvg-logo="https://live.fanmingming.com/tv/上视外语.png" group-title="ShangHai_telecom",上视外语
-http://222.67.66.128:5555/udp/239.45.1.127:5140
+http://116.231.244.25:8888/udp/239.45.1.127:5140
 #EXTINF:-1 tvg-id="都市剧场" tvg-name="都市剧场" tvg-logo="https://live.fanmingming.com/tv/都市剧场.png" group-title="ShangHai_telecom",都市剧场
-http://222.67.66.128:5555/udp/239.45.3.136:5140
+http://116.231.244.25:8888/udp/239.45.3.136:5140
 #EXTINF:-1 tvg-id="欢笑剧场" tvg-name="欢笑剧场" tvg-logo="https://live.fanmingming.com/tv/欢笑剧场.png" group-title="ShangHai_telecom",欢笑剧场
-http://222.67.66.128:5555/udp/239.45.3.196:5140
+http://116.231.244.25:8888/udp/239.45.3.196:5140
 #EXTINF:-1 tvg-id="欢笑剧场（备）" tvg-name="欢笑剧场（备）" tvg-logo="https://live.fanmingming.com/tv/欢笑剧场（备）.png" group-title="ShangHai_telecom",欢笑剧场（备）
-http://222.67.66.128:5555/udp/239.45.1.4:5140
+http://116.231.244.25:8888/udp/239.45.1.4:5140
 #EXTINF:-1 tvg-id="全纪实" tvg-name="全纪实" tvg-logo="https://live.fanmingming.com/tv/全纪实.png" group-title="ShangHai_telecom",全纪实
-http://222.67.66.128:5555/udp/239.45.3.135:5140
+http://116.231.244.25:8888/udp/239.45.3.135:5140
 #EXTINF:-1 tvg-id="CCTV1综合" tvg-name="CCTV1综合" tvg-logo="https://live.fanmingming.com/tv/CCTV1综合.png" group-title="ShangHai_telecom",CCTV1综合
-http://222.67.66.128:5555/udp/239.45.3.145:5140
+http://116.231.244.25:8888/udp/239.45.3.145:5140
 #EXTINF:-1 tvg-id="CCTV2财经" tvg-name="CCTV2财经" tvg-logo="https://live.fanmingming.com/tv/CCTV2财经.png" group-title="ShangHai_telecom",CCTV2财经
-http://222.67.66.128:5555/udp/239.45.1.109:5140
+http://116.231.244.25:8888/udp/239.45.1.109:5140
 #EXTINF:-1 tvg-id="CCTV3综艺" tvg-name="CCTV3综艺" tvg-logo="https://live.fanmingming.com/tv/CCTV3综艺.png" group-title="ShangHai_telecom",CCTV3综艺
-http://222.67.66.128:5555/udp/239.45.1.68:5140
+http://116.231.244.25:8888/udp/239.45.1.68:5140
 #EXTINF:-1 tvg-id="CCTV4中文国际" tvg-name="CCTV4中文国际" tvg-logo="https://live.fanmingming.com/tv/CCTV4中文国际.png" group-title="ShangHai_telecom",CCTV4中文国际
-http://222.67.66.128:5555/udp/239.45.0.2:5140
+http://116.231.244.25:8888/udp/239.45.0.2:5140
 #EXTINF:-1 tvg-id="CCTV5体育" tvg-name="CCTV5体育" tvg-logo="https://live.fanmingming.com/tv/CCTV5体育.png" group-title="ShangHai_telecom",CCTV5体育
-http://222.67.66.128:5555/udp/239.45.1.69:5140
+http://116.231.244.25:8888/udp/239.45.1.69:5140
 #EXTINF:-1 tvg-id="CCTV6电影" tvg-name="CCTV6电影" tvg-logo="https://live.fanmingming.com/tv/CCTV6电影.png" group-title="ShangHai_telecom",CCTV6电影
-http://222.67.66.128:5555/udp/239.45.1.70:5140
+http://116.231.244.25:8888/udp/239.45.1.70:5140
 #EXTINF:-1 tvg-id="CCTV7国防军事" tvg-name="CCTV7国防军事" tvg-logo="https://live.fanmingming.com/tv/CCTV7国防军事.png" group-title="ShangHai_telecom",CCTV7国防军事
-http://222.67.66.128:5555/udp/239.45.3.56:5140
+http://116.231.244.25:8888/udp/239.45.3.56:5140
 #EXTINF:-1 tvg-id="CCTV8电视剧" tvg-name="CCTV8电视剧" tvg-logo="https://live.fanmingming.com/tv/CCTV8电视剧.png" group-title="ShangHai_telecom",CCTV8电视剧
-http://222.67.66.128:5555/udp/239.45.1.71:5140
+http://116.231.244.25:8888/udp/239.45.1.71:5140
 #EXTINF:-1 tvg-id="CCTV9记录" tvg-name="CCTV9记录" tvg-logo="https://live.fanmingming.com/tv/CCTV9记录.png" group-title="ShangHai_telecom",CCTV9记录
-http://222.67.66.128:5555/udp/239.45.3.4:5140
+http://116.231.244.25:8888/udp/239.45.3.4:5140
 #EXTINF:-1 tvg-id="CCTV10科教" tvg-name="CCTV10科教" tvg-logo="https://live.fanmingming.com/tv/CCTV10科教.png" group-title="ShangHai_telecom",CCTV10科教
-http://222.67.66.128:5555/udp/239.45.3.8:5140
+http://116.231.244.25:8888/udp/239.45.3.8:5140
 #EXTINF:-1 tvg-id="CCTV11戏曲" tvg-name="CCTV11戏曲" tvg-logo="https://live.fanmingming.com/tv/CCTV11戏曲.png" group-title="ShangHai_telecom",CCTV11戏曲
-http://222.67.66.128:5555/udp/239.45.1.196:5140
+http://116.231.244.25:8888/udp/239.45.1.196:5140
 #EXTINF:-1 tvg-id="CCTV12社会与法" tvg-name="CCTV12社会与法" tvg-logo="https://live.fanmingming.com/tv/CCTV12社会与法.png" group-title="ShangHai_telecom",CCTV12社会与法
-http://222.67.66.128:5555/udp/239.45.3.10:5140
+http://116.231.244.25:8888/udp/239.45.3.10:5140
 #EXTINF:-1 tvg-id="CCTV13新闻" tvg-name="CCTV13新闻" tvg-logo="https://live.fanmingming.com/tv/CCTV13新闻.png" group-title="ShangHai_telecom",CCTV13新闻
-http://222.67.66.128:5555/udp/239.45.1.198:5140
+http://116.231.244.25:8888/udp/239.45.1.198:5140
 #EXTINF:-1 tvg-id="CCTV14少儿" tvg-name="CCTV14少儿" tvg-logo="https://live.fanmingming.com/tv/CCTV14少儿.png" group-title="ShangHai_telecom",CCTV14少儿
-http://222.67.66.128:5555/udp/239.45.3.23:5140
+http://116.231.244.25:8888/udp/239.45.3.23:5140
 #EXTINF:-1 tvg-id="CCTV15音乐" tvg-name="CCTV15音乐" tvg-logo="https://live.fanmingming.com/tv/CCTV15音乐.png" group-title="ShangHai_telecom",CCTV15音乐
-http://222.67.66.128:5555/udp/239.45.1.200:5140
+http://116.231.244.25:8888/udp/239.45.1.200:5140
 #EXTINF:-1 tvg-id="CCTV17农村农业" tvg-name="CCTV17农村农业" tvg-logo="https://live.fanmingming.com/tv/CCTV17农村农业.png" group-title="ShangHai_telecom",CCTV-17农村农业
-http://222.67.66.128:5555/udp/239.45.3.52:5140
+http://116.231.244.25:8888/udp/239.45.3.52:5140
 #EXTINF:-1 tvg-id="CGTN" tvg-name="CGTN" tvg-logo="https://live.fanmingming.com/tv/CGTN.png" group-title="ShangHai_telecom",CGTN
-http://222.67.66.128:5555/udp/239.45.1.194:5140
+http://116.231.244.25:8888/udp/239.45.1.194:5140
 #EXTINF:-1 tvg-id="动漫秀场" tvg-name="动漫秀场" tvg-logo="https://live.fanmingming.com/tv/动漫秀场.png" group-title="ShangHai_telecom",动漫秀场
-http://222.67.66.128:5555/udp/239.45.3.134:5140
+http://116.231.244.25:8888/udp/239.45.3.134:5140
 #EXTINF:-1 tvg-id="生活时尚" tvg-name="生活时尚" tvg-logo="https://live.fanmingming.com/tv/生活时尚.png" group-title="ShangHai_telecom",生活时尚
-http://222.67.66.128:5555/udp/239.45.3.132:5140
+http://116.231.244.25:8888/udp/239.45.3.132:5140
 #EXTINF:-1 tvg-id="游戏风云" tvg-name="游戏风云" tvg-logo="https://live.fanmingming.com/tv/游戏风云.png" group-title="ShangHai_telecom",游戏风云
-http://222.67.66.128:5555/udp/239.45.3.131:5140
+http://116.231.244.25:8888/udp/239.45.3.131:5140
 #EXTINF:-1 tvg-id="MAX极速汽车" tvg-name="MAX极速汽车" tvg-logo="https://live.fanmingming.com/tv/MAX极速汽车.png" group-title="ShangHai_telecom",MAX极速汽车
-http://222.67.66.128:5555/udp/239.45.3.49:5140
+http://116.231.244.25:8888/udp/239.45.3.49:5140
 #EXTINF:-1 tvg-id="教育台" tvg-name="教育台" tvg-logo="https://live.fanmingming.com/tv/教育台.png" group-title="ShangHai_telecom",教育台
-http://222.67.66.128:5555/udp/239.45.3.122:5140
+http://116.231.244.25:8888/udp/239.45.3.122:5140
 #EXTINF:-1 tvg-id="东方财经" tvg-name="东方财经" tvg-logo="https://live.fanmingming.com/tv/东方财经.png" group-title="ShangHai_telecom",东方财经
-http://222.67.66.128:5555/udp/239.45.1.119:5140
+http://116.231.244.25:8888/udp/239.45.1.119:5140
 #EXTINF:-1 tvg-id="七彩戏剧" tvg-name="七彩戏剧" tvg-logo="https://live.fanmingming.com/tv/七彩戏剧.png" group-title="ShangHai_telecom",七彩戏剧
-http://222.67.66.128:5555/udp/239.45.3.61:5140
+http://116.231.244.25:8888/udp/239.45.3.61:5140
 #EXTINF:-1 tvg-id="法治天地" tvg-name="法治天地" tvg-logo="https://live.fanmingming.com/tv/法治天地.png" group-title="ShangHai_telecom",法治天地
-http://222.67.66.128:5555/udp/239.45.1.46:5140
+http://116.231.244.25:8888/udp/239.45.1.46:5140
 #EXTINF:-1 tvg-id="浦东频道" tvg-name="浦东频道" tvg-logo="https://live.fanmingming.com/tv/浦东频道.png" group-title="ShangHai_telecom",浦东频道
-http://222.67.66.128:5555/udp/239.45.3.248:5140
+http://116.231.244.25:8888/udp/239.45.3.248:5140
 #EXTINF:-1 tvg-id="崇明电视" tvg-name="崇明电视" tvg-logo="https://live.fanmingming.com/tv/崇明电视.png" group-title="ShangHai_telecom",崇明电视
-http://222.67.66.128:5555/udp/239.45.1.54:5140
+http://116.231.244.25:8888/udp/239.45.1.54:5140
 #EXTINF:-1 tvg-id="嘉定频道" tvg-name="嘉定频道" tvg-logo="https://live.fanmingming.com/tv/嘉定频道.png" group-title="ShangHai_telecom",嘉定频道
-http://222.67.66.128:5555/udp/239.45.3.185:5140
+http://116.231.244.25:8888/udp/239.45.3.185:5140
 #EXTINF:-1 tvg-id="金色频道" tvg-name="金色频道" tvg-logo="https://live.fanmingming.com/tv/金色频道.png" group-title="ShangHai_telecom",金色频道
-http://222.67.66.128:5555/udp/239.45.1.118:5140
+http://116.231.244.25:8888/udp/239.45.1.118:5140
 #EXTINF:-1 tvg-id="健康人生" tvg-name="健康人生" tvg-logo="https://live.fanmingming.com/tv/健康人生.png" group-title="ShangHai_telecom",健康人生
-http://222.67.66.128:5555/udp/239.45.3.214:5140
+http://116.231.244.25:8888/udp/239.45.3.214:5140
 #EXTINF:-1 tvg-id="百事通超级体育" tvg-name="百事通超级体育" tvg-logo="https://live.fanmingming.com/tv/百事通超级体育.png" group-title="ShangHai_telecom",百事通超级体育
-http://222.67.66.128:5555/udp/239.45.3.139:5140
+http://116.231.244.25:8888/udp/239.45.3.139:5140
 #EXTINF:-1 tvg-id="百事通4K" tvg-name="百事通4K" tvg-logo="https://live.fanmingming.com/tv/百事通4K.png" group-title="ShangHai_telecom",百事通4K
-http://222.67.66.128:5555/udp/239.45.1.42:5140
+http://116.231.244.25:8888/udp/239.45.1.42:5140
 #EXTINF:-1 tvg-id="百事通4K（备）" tvg-name="百事通4K（备）" tvg-logo="https://live.fanmingming.com/tv/百事通4K（备）.png" group-title="ShangHai_telecom",百事通4K（备）
-http://222.67.66.128:5555/udp/239.45.3.107:5140
+http://116.231.244.25:8888/udp/239.45.3.107:5140
 #EXTINF:-1 tvg-id="中国教育1" tvg-name="中国教育1" tvg-logo="https://live.fanmingming.com/tv/中国教育1.png" group-title="ShangHai_telecom",中国教育-1
-http://222.67.66.128:5555/udp/239.45.1.125:5140
+http://116.231.244.25:8888/udp/239.45.1.125:5140
 #EXTINF:-1 tvg-id="中国教育2" tvg-name="中国教育2" tvg-logo="https://live.fanmingming.com/tv/中国教育2.png" group-title="ShangHai_telecom",中国教育-2
-http://222.67.66.128:5555/udp/239.45.1.52:5140
+http://116.231.244.25:8888/udp/239.45.1.52:5140
 #EXTINF:-1 tvg-id="中国教育4" tvg-name="中国教育4" tvg-logo="https://live.fanmingming.com/tv/中国教育4.png" group-title="ShangHai_telecom",中国教育-4
-http://222.67.66.128:5555/udp/239.45.1.50:5140
+http://116.231.244.25:8888/udp/239.45.1.50:5140
 #EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://live.fanmingming.com/tv/浙江卫视.png" group-title="ShangHai_telecom",浙江卫视
-http://222.67.66.128:5555/udp/239.45.3.178:5140
+http://116.231.244.25:8888/udp/239.45.3.178:5140
 #EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" tvg-logo="https://live.fanmingming.com/tv/江苏卫视.png" group-title="ShangHai_telecom",江苏卫视
-http://222.67.66.128:5555/udp/239.45.3.177:5140
+http://116.231.244.25:8888/udp/239.45.3.177:5140
 #EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="https://live.fanmingming.com/tv/湖南卫视.png" group-title="ShangHai_telecom",湖南卫视
-http://222.67.66.128:5555/udp/239.45.3.228:5140
+http://116.231.244.25:8888/udp/239.45.3.228:5140
 #EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" tvg-logo="https://live.fanmingming.com/tv/北京卫视.png" group-title="ShangHai_telecom",北京卫视
-http://222.67.66.128:5555/udp/239.45.3.229:5140
+http://116.231.244.25:8888/udp/239.45.3.229:5140
 #EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://live.fanmingming.com/tv/广东卫视.png" group-title="ShangHai_telecom",广东卫视
-http://222.67.66.128:5555/udp/239.45.3.230:5140
+http://116.231.244.25:8888/udp/239.45.3.230:5140
 #EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-logo="https://live.fanmingming.com/tv/深圳卫视.png" group-title="ShangHai_telecom",深圳卫视
-http://222.67.66.128:5555/udp/239.45.3.231:5140
+http://116.231.244.25:8888/udp/239.45.3.231:5140
 #EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" tvg-logo="https://live.fanmingming.com/tv/黑龙江卫视.png" group-title="ShangHai_telecom",黑龙江卫视
-http://222.67.66.128:5555/udp/239.45.3.232:5140
+http://116.231.244.25:8888/udp/239.45.3.232:5140
 #EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="https://live.fanmingming.com/tv/山东卫视.png" group-title="ShangHai_telecom",山东卫视
-http://222.67.66.128:5555/udp/239.45.3.238:5140
+http://116.231.244.25:8888/udp/239.45.3.238:5140
 #EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="https://live.fanmingming.com/tv/湖北卫视.png" group-title="ShangHai_telecom",湖北卫视
-http://222.67.66.128:5555/udp/239.45.3.239:5140
+http://116.231.244.25:8888/udp/239.45.3.239:5140
 #EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="https://live.fanmingming.com/tv/安徽卫视.png" group-title="ShangHai_telecom",安徽卫视
-http://222.67.66.128:5555/udp/239.45.1.120:5140
+http://116.231.244.25:8888/udp/239.45.1.120:5140
 #EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" tvg-logo="https://live.fanmingming.com/tv/东南卫视.png" group-title="ShangHai_telecom",东南卫视
-http://222.67.66.128:5555/udp/239.45.1.121:5140
+http://116.231.244.25:8888/udp/239.45.1.121:5140
 #EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="https://live.fanmingming.com/tv/江西卫视.png" group-title="ShangHai_telecom",江西卫视
-http://222.67.66.128:5555/udp/239.45.1.122:5140
+http://116.231.244.25:8888/udp/239.45.1.122:5140
 #EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" tvg-logo="https://live.fanmingming.com/tv/辽宁卫视.png" group-title="ShangHai_telecom",辽宁卫视
-http://222.67.66.128:5555/udp/239.45.1.123:5140
+http://116.231.244.25:8888/udp/239.45.1.123:5140
 #EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="https://live.fanmingming.com/tv/天津卫视.png" group-title="ShangHai_telecom",天津卫视
-http://222.67.66.128:5555/udp/239.45.1.124:5140
+http://116.231.244.25:8888/udp/239.45.1.124:5140
 #EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://live.fanmingming.com/tv/四川卫视.png" group-title="ShangHai_telecom",四川卫视
-http://222.67.66.128:5555/udp/239.45.1.83:5140
+http://116.231.244.25:8888/udp/239.45.1.83:5140
 #EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" tvg-logo="https://live.fanmingming.com/tv/重庆卫视.png" group-title="ShangHai_telecom",重庆卫视
-http://222.67.66.128:5555/udp/239.45.1.84:5140
+http://116.231.244.25:8888/udp/239.45.1.84:5140
 #EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://live.fanmingming.com/tv/贵州卫视.png" group-title="ShangHai_telecom",贵州卫视
-http://222.67.66.128:5555/udp/239.45.1.80:5140
+http://116.231.244.25:8888/udp/239.45.1.80:5140
 #EXTINF:-1 tvg-id="海南卫视" tvg-name="海南卫视" tvg-logo="https://live.fanmingming.com/tv/海南卫视.png" group-title="ShangHai_telecom",海南卫视
-http://222.67.66.128:5555/udp/239.45.1.81:5140
+http://116.231.244.25:8888/udp/239.45.1.81:5140
 #EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" tvg-logo="https://live.fanmingming.com/tv/河北卫视.png" group-title="ShangHai_telecom",河北卫视
-http://222.67.66.128:5555/udp/239.45.1.44:5140
+http://116.231.244.25:8888/udp/239.45.1.44:5140
 #EXTINF:-1 tvg-id="金鹰纪实" tvg-name="金鹰纪实" tvg-logo="https://live.fanmingming.com/tv/金鹰纪实.png" group-title="ShangHai_telecom",金鹰纪实
-http://222.67.66.128:5555/udp/239.45.1.45:5140
+http://116.231.244.25:8888/udp/239.45.1.45:5140
 #EXTINF:-1 tvg-id="宁夏卫视" tvg-name="宁夏卫视" tvg-logo="https://live.fanmingming.com/tv/宁夏卫视.png" group-title="ShangHai_telecom",宁夏卫视
-http://222.67.66.128:5555/udp/239.45.1.213:5140
+http://116.231.244.25:8888/udp/239.45.1.213:5140
 #EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://live.fanmingming.com/tv/广西卫视.png" group-title="ShangHai_telecom",广西卫视
-http://222.67.66.128:5555/udp/239.45.0.5:5140
+http://116.231.244.25:8888/udp/239.45.0.5:5140
 #EXTINF:-1 tvg-id="吉林卫视" tvg-name="吉林卫视" tvg-logo="https://live.fanmingming.com/tv/吉林卫视.png" group-title="ShangHai_telecom",吉林卫视
-http://222.67.66.128:5555/udp/239.45.0.6:5140
+http://116.231.244.25:8888/udp/239.45.0.6:5140
 #EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="https://live.fanmingming.com/tv/山西卫视.png" group-title="ShangHai_telecom",山西卫视
-http://222.67.66.128:5555/udp/239.45.1.229:5140
+http://116.231.244.25:8888/udp/239.45.1.229:5140
 #EXTINF:-1 tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="https://live.fanmingming.com/tv/青海卫视.png" group-title="ShangHai_telecom",青海卫视
-http://222.67.66.128:5555/udp/239.45.1.230:5140
+http://116.231.244.25:8888/udp/239.45.1.230:5140
 #EXTINF:-1 tvg-id="西藏卫视" tvg-name="西藏卫视" tvg-logo="https://live.fanmingming.com/tv/西藏卫视.png" group-title="ShangHai_telecom",西藏卫视
-http://222.67.66.128:5555/udp/239.45.1.231:5140
+http://116.231.244.25:8888/udp/239.45.1.231:5140
 #EXTINF:-1 tvg-id="陕西卫视" tvg-name="陕西卫视" tvg-logo="https://live.fanmingming.com/tv/陕西卫视.png" group-title="ShangHai_telecom",陕西卫视
-http://222.67.66.128:5555/udp/239.45.1.232:5140
+http://116.231.244.25:8888/udp/239.45.1.232:5140
 #EXTINF:-1 tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="https://live.fanmingming.com/tv/云南卫视.png" group-title="ShangHai_telecom",云南卫视
-http://222.67.66.128:5555/udp/239.45.0.4:5140
+http://116.231.244.25:8888/udp/239.45.0.4:5140
 #EXTINF:-1 tvg-id="甘肃卫视" tvg-name="甘肃卫视" tvg-logo="https://live.fanmingming.com/tv/甘肃卫视.png" group-title="ShangHai_telecom",甘肃卫视
-http://222.67.66.128:5555/udp/239.45.1.234:5140
+http://116.231.244.25:8888/udp/239.45.1.234:5140
 #EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://live.fanmingming.com/tv/内蒙古卫视.png" group-title="ShangHai_telecom",内蒙古卫视
-http://222.67.66.128:5555/udp/239.45.1.238:5140
+http://116.231.244.25:8888/udp/239.45.1.238:5140
 #EXTINF:-1 tvg-id="河南卫视" tvg-name="河南卫视" tvg-logo="https://live.fanmingming.com/tv/河南卫视.png" group-title="ShangHai_telecom",河南卫视
-http://222.67.66.128:5555/udp/239.45.0.3:5140
+http://116.231.244.25:8888/udp/239.45.0.3:5140
 #EXTINF:-1 tvg-id="新疆卫视" tvg-name="新疆卫视" tvg-logo="https://live.fanmingming.com/tv/新疆卫视.png" group-title="ShangHai_telecom",新疆卫视
-http://222.67.66.128:5555/udp/239.45.1.116:5140
+http://116.231.244.25:8888/udp/239.45.1.116:5140
 #EXTINF:-1 tvg-id="兵团卫视" tvg-name="兵团卫视" tvg-logo="https://live.fanmingming.com/tv/兵团卫视.png" group-title="ShangHai_telecom",兵团卫视
-http://222.67.66.128:5555/udp/239.45.1.117:5140
+http://116.231.244.25:8888/udp/239.45.1.117:5140
 #EXTINF:-1 tvg-id="三沙卫视" tvg-name="三沙卫视" tvg-logo="https://live.fanmingming.com/tv/三沙卫视.png" group-title="ShangHai_telecom",三沙卫视
-http://222.67.66.128:5555/udp/239.45.1.82:5140
+http://116.231.244.25:8888/udp/239.45.1.82:5140
 #EXTINF:-1 tvg-id="康巴卫视" tvg-name="康巴卫视" tvg-logo="https://live.fanmingming.com/tv/康巴卫视.png" group-title="ShangHai_telecom",康巴卫视
-http://222.67.66.128:5555/udp/239.45.1.251:5140
+http://116.231.244.25:8888/udp/239.45.1.251:5140
 #EXTINF:-1 tvg-id="金鹰卡通" tvg-name="金鹰卡通" tvg-logo="https://live.fanmingming.com/tv/金鹰卡通.png" group-title="ShangHai_telecom",金鹰卡通
-http://222.67.66.128:5555/udp/239.45.3.118:5140
+http://116.231.244.25:8888/udp/239.45.3.118:5140
 #EXTINF:-1 tvg-id="嘉佳卡通" tvg-name="嘉佳卡通" tvg-logo="https://live.fanmingming.com/tv/嘉佳卡通.png" group-title="ShangHai_telecom",嘉佳卡通
-http://222.67.66.128:5555/udp/239.45.1.48:5140
+http://116.231.244.25:8888/udp/239.45.1.48:5140
 #EXTINF:-1 tvg-id="卡酷少儿" tvg-name="卡酷少儿" tvg-logo="https://live.fanmingming.com/tv/卡酷少儿.png" group-title="ShangHai_telecom",卡酷少儿
-http://222.67.66.128:5555/udp/239.45.0.8:5140
+http://116.231.244.25:8888/udp/239.45.0.8:5140
 #EXTINF:-1 tvg-id="北京冬奥纪实" tvg-name="北京冬奥纪实" tvg-logo="https://live.fanmingming.com/tv/北京冬奥纪实.png" group-title="ShangHai_telecom",北京冬奥纪实
-http://222.67.66.128:5555/udp/239.45.1.14:5140
+http://116.231.244.25:8888/udp/239.45.1.14:5140
 #EXTINF:-1 tvg-id="中国天气" tvg-name="中国天气" tvg-logo="https://live.fanmingming.com/tv/中国天气.png" group-title="ShangHai_telecom",中国天气
-http://222.67.66.128:5555/udp/239.45.1.47:5140
+http://116.231.244.25:8888/udp/239.45.1.47:5140
 #EXTINF:-1 tvg-id="陶瓷" tvg-name="陶瓷" tvg-logo="https://live.fanmingming.com/tv/陶瓷.png" group-title="ShangHai_telecom",陶瓷
-http://222.67.66.128:5555/udp/239.45.3.50:5140
+http://116.231.244.25:8888/udp/239.45.3.50:5140
 #EXTINF:-1 tvg-id="东方购物1HD" tvg-name="东方购物1HD" tvg-logo="https://live.fanmingming.com/tv/东方购物1HD.png" group-title="ShangHai_telecom",东方购物-1HD
-http://222.67.66.128:5555/udp/239.45.3.74:5140
+http://116.231.244.25:8888/udp/239.45.3.74:5140
 #EXTINF:-1 tvg-id="东方购物2HD" tvg-name="东方购物2HD" tvg-logo="https://live.fanmingming.com/tv/东方购物2HD.png" group-title="ShangHai_telecom",东方购物-2HD
-http://222.67.66.128:5555/udp/239.45.3.75:5140
+http://116.231.244.25:8888/udp/239.45.3.75:5140
 #EXTINF:-1 tvg-id="东方购物3HD" tvg-name="东方购物3HD" tvg-logo="https://live.fanmingming.com/tv/东方购物3HD.png" group-title="ShangHai_telecom",东方购物-3HD
-http://222.67.66.128:5555/udp/239.45.3.207:5140
+http://116.231.244.25:8888/udp/239.45.3.207:5140
 #EXTINF:-1 tvg-id="东方购物4HD" tvg-name="东方购物4HD" tvg-logo="https://live.fanmingming.com/tv/东方购物4HD.png" group-title="ShangHai_telecom",东方购物-4HD
-http://222.67.66.128:5555/udp/239.45.3.208:5140
+http://116.231.244.25:8888/udp/239.45.3.208:5140
 #EXTINF:-1 tvg-id="东方购物5HD" tvg-name="东方购物5HD" tvg-logo="https://live.fanmingming.com/tv/东方购物5HD.png" group-title="ShangHai_telecom",东方购物-5HD
-http://222.67.66.128:5555/udp/239.45.3.253:5140
+http://116.231.244.25:8888/udp/239.45.3.253:5140
 #EXTINF:-1 tvg-id="聚鲨环球精选" tvg-name="聚鲨环球精选" tvg-logo="https://live.fanmingming.com/tv/聚鲨环球精选.png" group-title="ShangHai_telecom",聚鲨环球精选
-http://222.67.66.128:5555/udp/239.45.3.123:5140
+http://116.231.244.25:8888/udp/239.45.3.123:5140
 #EXTINF:-1 tvg-id="央广购物" tvg-name="央广购物" tvg-logo="https://live.fanmingming.com/tv/央广购物.png" group-title="ShangHai_telecom",央广购物
-http://222.67.66.128:5555/udp/239.45.3.213:5140
+http://116.231.244.25:8888/udp/239.45.3.213:5140
 #EXTINF:-1 tvg-id="家家购物" tvg-name="家家购物" tvg-logo="https://live.fanmingming.com/tv/家家购物.png" group-title="ShangHai_telecom",家家购物
-http://222.67.66.128:5555/udp/239.45.3.179:5140
+http://116.231.244.25:8888/udp/239.45.3.179:5140
 #EXTINF:-1 tvg-id="快乐购物" tvg-name="快乐购物" tvg-logo="https://live.fanmingming.com/tv/快乐购物.png" group-title="ShangHai_telecom",快乐购物
-http://222.67.66.128:5555/udp/239.45.1.53:5140
+http://116.231.244.25:8888/udp/239.45.1.53:5140
 #EXTINF:-1 tvg-id="优购物" tvg-name="优购物" tvg-logo="https://live.fanmingming.com/tv/优购物.png" group-title="ShangHai_telecom",优购物
-http://222.67.66.128:5555/udp/239.45.1.114:5140
+http://116.231.244.25:8888/udp/239.45.1.114:5140
 #EXTINF:-1 tvg-id="好享购物" tvg-name="好享购物" tvg-logo="https://live.fanmingming.com/tv/好享购物.png" group-title="ShangHai_telecom",好享购物
-http://222.67.66.128:5555/udp/239.45.1.253:5140
+http://116.231.244.25:8888/udp/239.45.1.253:5140
 #EXTINF:-1 tvg-id="中央购物" tvg-name="中央购物" tvg-logo="https://live.fanmingming.com/tv/中央购物.png" group-title="ShangHai_telecom",中央购物
-http://222.67.66.128:5555/udp/239.45.3.79:5140
+http://116.231.244.25:8888/udp/239.45.3.79:5140
 #EXTINF:-1 tvg-id="家有购物" tvg-name="家有购物" tvg-logo="https://live.fanmingming.com/tv/家有购物.png" group-title="ShangHai_telecom",家有购物
-http://222.67.66.128:5555/udp/239.45.1.43:5140
+http://116.231.244.25:8888/udp/239.45.1.43:5140
