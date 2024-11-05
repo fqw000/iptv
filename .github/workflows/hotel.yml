@@ -32,7 +32,12 @@ jobs:
         cd $GITHUB_WORKSPACE/output
         cat *_hotel.txt > domestic_hotel.txt
         bash ../output/domestic_hotel.txt ../mulicastSource/processList.sh
+
+    - name: Run rtp2m3u.sh
+      run: |
+        cd $GITHUB_WORKSPACE/output
         bash domestic_hotel_uniq.txt ../rtp2m3u.sh
+
          
     - name: Update Results
       run: |
