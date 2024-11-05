@@ -19,18 +19,19 @@ jobs:
         sudo apt-get install -y yt-dlp ffmpeg sed nmap
         pip install --upgrade yt-dlp
 
-    - name: Run multicast_all.sh
-      run: |
-        cd $GITHUB_WORKSPACE/hotel
-        bash ./hoteliptv.sh
-        for file in $(find ./ -name '*_-1.txt'); do
-          rm -f "$file"
-        done
+    # - name: Run multicast_all.sh
+    #   run: |
+    #     cd $GITHUB_WORKSPACE/hotel
+    #     bash ./hoteliptv.sh
+    #     for file in $(find ./ -name '*_-1.txt'); do
+    #       rm -f "$file"
+    #     done
 
     - name: Run processlist.sh
       run: |
         cd $GITHUB_WORKSPACE/output
         cat *_hotel.txt > domestic_hotel.txt
+        cat domestic.txt
         bash ../output/domestic_hotel.txt ../mulicastSource/processList.sh
 
     - name: Run rtp2m3u.sh
