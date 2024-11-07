@@ -27,6 +27,12 @@ jobs:
            rm -f "$file"
          done
 
+     - name: Run multicast_all.sh
+       run: |
+         cd $GITHUB_WORKSPACE/output
+         cat *_hotel.txt > domestic_hotelsource.txt
+         bash ../multicastSource/processList.sh domestic_hotelsource.txt
+         bash ../rtp2m3u.sh domestic_hotelsource_uniq.txt
          
     - name: Update Results
       run: |
