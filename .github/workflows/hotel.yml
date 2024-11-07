@@ -2,7 +2,7 @@ name: Hotel_domestic
 
 on:
   schedule:
-    - cron: '0 2/6 * * *'  # 每周二凌晨2：00运行一次
+    - cron: '0 2/6 * * *' 
   workflow_dispatch:
 
 jobs:
@@ -33,6 +33,8 @@ jobs:
         cat *_hotel.txt > domestic_hotelsource.txt
         bash ../multicastSource/processList.sh domestic_hotelsource.txt
         bash ../rtp2m3u.sh domestic_hotelsource_uniq.txt
+        curl "${{ secret.BARK_SERVER}}/github_actions/domestic_hotelsource_uniq完成更新 $(TZ='Asia/Shanghai' date +%Y/%m/%d/%H:%M:%S)?isArchive=1"
+        
          
     - name: Update Results
       run: |
