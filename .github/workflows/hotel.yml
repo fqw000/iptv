@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
 
 jobs:
-  run-script:
+  update hotelList:
     runs-on: ubuntu-latest
 
     steps:
