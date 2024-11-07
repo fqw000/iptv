@@ -2,11 +2,11 @@ name: Hotel_domestic
 
 on:
   schedule:
-      - cron: '0 2/6 * * *'  # 每周二凌晨2：00运行一次
+    - cron: '0 2/6 * * *'  # 每周二凌晨2：00运行一次
   workflow_dispatch:
 
 jobs:
-  update hotelList:
+  update_hotelList:
     runs-on: ubuntu-latest
 
     steps:
@@ -19,20 +19,20 @@ jobs:
         sudo apt-get install -y yt-dlp ffmpeg sed nmap
         pip install --upgrade yt-dlp
 
-     - name: Run multicast_all.sh
-       run: |
-         cd $GITHUB_WORKSPACE/hotel
-         bash ./hoteliptv.sh
-         for file in $(find ./ -name '*_-1.txt'); do
-           rm -f "$file"
-         done
+    - name: Run hoteliptv.sh
+      run: |
+        cd $GITHUB_WORKSPACE/hotel
+        bash ./hoteliptv.sh
+        for file in $(find ./ -name '*_-1.txt'); do
+          rm -f "$file"
+        done
 
-     - name: Run multicast_all.sh
-       run: |
-         cd $GITHUB_WORKSPACE/output
-         cat *_hotel.txt > domestic_hotelsource.txt
-         bash ../multicastSource/processList.sh domestic_hotelsource.txt
-         bash ../rtp2m3u.sh domestic_hotelsource_uniq.txt
+    - name: Run processList.sh
+      run: |
+        cd $GITHUB_WORKSPACE/output
+        cat *_hotel.txt > domestic_hotelsource.txt
+        bash ../multicastSource/processList.sh domestic_hotelsource.txt
+        bash ../rtp2m3u.sh domestic_hotelsource_uniq.txt
          
     - name: Update Results
       run: |
