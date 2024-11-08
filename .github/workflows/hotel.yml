@@ -33,7 +33,7 @@ jobs:
         cat *_hotel.txt > domestic_hotelsource.txt
         bash ../multicastSource/processList.sh domestic_hotelsource.txt
         bash ../rtp2m3u.sh domestic_hotelsource_uniq.txt
-        curl "${{ secret.BARK_SERVER}}/github_actions/domestic_hotelsource_uniq完成更新 $(TZ='Asia/Shanghai' date +%Y/%m/%d/%H:%M:%S)?isArchive=1"
+        curl "${{ secrets.BARK_SERVER}}/github_actions/domestic_hotelsource_uniq完成更新 $(TZ='Asia/Shanghai' date +%Y/%m/%d/%H:%M:%S)?isArchive=1"
         
          
     - name: Update Results
