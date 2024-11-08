@@ -18,6 +18,7 @@ jobs:
         run: |
           SERVER_URL="${{ secrets.SERVER_ADDRESS }}"
           curl -L -o itv.m3u ${SERVER_URL}/itv.m3u    # 直接使用frp不再使用cf url转发
+          sed -i 's/stbId=.*$/stbld=IPTV/g' itv.m3u   # pixman itv失效时使用，临时替换为https://4gtv.mytvsuper.xyz/myiptv.m3u中的itv //t.me/VIP_IPTV
           curl -L -o 4gtv.m3u ${{ secrets.SERVER_ADDRESS }}/4gtv.m3u   
       - name: Check for #EXTM3U in itv.m3u
         run: |
