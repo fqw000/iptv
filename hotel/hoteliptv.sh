@@ -63,7 +63,17 @@ for CHANNEL_NAME in "${!cities[@]}"; do
 
     # 剔除已知干扰地址，按需配置
 
-## 筛选有效刑，测试每个源的下载速度，选择最优源
+    # 将现有地址加入测速列表，以确保更换的是质量更好的地址
+    ipinuse=$(grep -oPm 1 'http://\K[\d.]+:\d+' ${city}_*.txt 2>/dev/null)
+    # 将当前在用ip加入测速队列
+    if [ -z "$ipinuse" ]; then
+        echo "当前地址无效，直接测试新ip。"
+    else
+        sed -i "1i${ipinuse}" "$UNIQUE_SEARCH_RESULTS_FILE"
+        echo "现有ip: ${ipinuse} 已加入 "$UNIQUE_SEARCH_RESULTS_FILE" 测速队列。"
+    fi
+
+    ## 筛选有效刑，测试每个源的下载速度，选择最优源
     echo "==== 有效地址提取完成, 开始测速 ======" | tee -a "$SUMMARY_FILE"
     line_count=$(wc -l <"$UNIQUE_SEARCH_RESULTS_FILE" | xargs)
     echo "line count is ${line_count}"
