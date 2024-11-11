@@ -5,17 +5,17 @@ ERROR: [generic] Unable to download webpage: _ssl.c:990: The handshake operation
 [generic] Extracting URL: https://test.zapi.us.kg/?id=ctv
 [generic] ?id=ctv: Downloading webpage
 ERROR: [generic] Unable to download webpage: [Errno -5] No address associated with hostname (caused by TransportError('[Errno -5] No address associated with hostname'))
-[generic] Extracting URL: https://ktpremium.com:443/M919HR/5577/889368?c=台湾
-[generic] 889368?c=台湾: Downloading webpage
-[redirect] Following redirect to http://ww12.ktpremium.com/M919HR/5577/889368?c=%E5%8F%B0%E6%B9%BE&usid=27&utid=9288856447
-[generic] Extracting URL: http://ww12.ktpremium.com/M919HR/5577/889368?c=%E5%8F%B0%E6%B9%BE&usid=27&utid=9288856447
-[generic] 889368?c=台湾&usid=27&utid=9288856447: Downloading webpage
+[generic] Extracting URL: https://ktpremium.com:443/M919HR/5577/900851?c=台湾
+[generic] 900851?c=台湾: Downloading webpage
+[redirect] Following redirect to http://ww7.ktpremium.com/M919HR/5577/900851?c=%E5%8F%B0%E6%B9%BE&usid=27&utid=9310611207
+[generic] Extracting URL: http://ww7.ktpremium.com/M919HR/5577/900851?c=%E5%8F%B0%E6%B9%BE&usid=27&utid=9310611207
+[generic] 900851?c=台湾&usid=27&utid=9310611207: Downloading webpage
 WARNING: [generic] Falling back on generic information extractor
-[generic] 889368?c=台湾&usid=27&utid=9288856447: Extracting information
-ERROR: Unsupported URL: http://ww12.ktpremium.com/M919HR/5577/889368?c=%E5%8F%B0%E6%B9%BE&usid=27&utid=9288856447
+[generic] 900851?c=台湾&usid=27&utid=9310611207: Extracting information
+ERROR: Unsupported URL: http://ww7.ktpremium.com/M919HR/5577/900851?c=%E5%8F%B0%E6%B9%BE&usid=27&utid=9310611207
 [generic] Extracting URL: https://stream1.freetv.fun/3ff6d4727ba82d29f7bc3ce5dab48787ed38bb63e67b535c9c8cebe95e81ced9.ctv
 [generic] 3ff6d4727ba82d29f7bc3ce5dab48787ed38bb63e67b535c9c8cebe95e81ced9: Downloading webpage
-ERROR: [generic] Unable to download webpage: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)
+ERROR: [generic] Unable to download webpage: timed out (caused by TransportError('timed out'))
 [generic] Extracting URL: https://bsex.serv00.net/Smart.php?id=sanlitaiwan
 [generic] Smart: Downloading webpage
 ERROR: [generic] Unable to download webpage: HTTP Error 403: Forbidden (caused by <HTTPError 403: Forbidden>)
