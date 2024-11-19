@@ -125,6 +125,8 @@ jobs:
           rm "$temp_file"
           mv processed_itv.m3u itv.m3u
 
+          sed -i '/^#EXTM3U$/d' itv.m3u    # 删除首行，便于一些app识别epg,部分app有bug
+
           
 
       - name: bark
