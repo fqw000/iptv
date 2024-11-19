@@ -240,6 +240,10 @@ else
             echo "选择无法匹配：请检查输入 $option。"
         fi
     done
+    
+    # 复制一个用来共享
+    cat ../multicastSource/BeiJing_unicom_145.m3u > ../rtp.m3u 2>/dev/null
+    
 fi
 
 # domestic.txt频道处理
