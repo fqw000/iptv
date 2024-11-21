@@ -1,6 +1,432 @@
-<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN""http://www.w3.org/TR/html4/strict.dtd">
-<HTML><HEAD><TITLE>Service Unavailable</TITLE>
-<META HTTP-EQUIV="Content-Type" Content="text/html; charset=us-ascii"></HEAD>
-<BODY><h2>Service Unavailable</h2>
-<hr><p>HTTP Error 503. The service is unavailable.</p>
-</BODY></HTML>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+
+	
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+		<meta name="viewport" content="width=device-width,height=device-height,inital-scale=1.0,maximum-scale=1.0,user-scalable=no;">
+		<meta name="description" content="Search for public hotel IPTV channels. Free and easy to use, online IPTV m3u8 live stream url search utility, IPTV m3u m3u8 links updated daily">
+		<meta name="apple-mobile-web-app-capable" content="yes">
+		<meta name="apple-mobile-web-app-status-bar-style" content="black">
+		<meta name="format-detection" content="telephone=no">
+		<title>HOTEL IPTV Link Search | Free and easy to use, public hotel IPTV channels, udp, rtp, m3u8 links are updated daily.</title>
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-8KY4MGK2FJ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-8KY4MGK2FJ');
+</script>
+</head>
+<style>
+	body {
+		font-family: sans-serif;
+		background-color: #ccc;
+		margin: 0;
+	}
+a {
+	text-decoration:none;
+	outline:none;
+    color: #000;
+}	
+	li {
+		float: left;
+		width: 150px;
+		list-style: none;
+	}	
+#copyed {margin: auto; width: 120px; height: 28px; text-align: center;display: none; position: fixed; left: 50%;top: 50%; transform: translate(-50%,-50%); background-color: #000; border: 1px solid #555; font-size: 14px;line-height: 28px;color: #fff;}
+	
+.input[type="text"] {
+    width: 100%;
+    color: #000;
+    background: #fff;
+    outline: none;
+    font-size: 1em;
+    padding: 0.4em 1em;
+    margin-bottom: 1.1em;
+    border: solid 1px #fff;
+    -webkit-appearance: none;
+    border-radius: 3px;
+    -webkit-border-radius: 3px;
+    -moz-border-radius: 3px;
+    font-family: 'Helvetica', sans-serif;
+}	
+.box{//外部的div盒子
+  display: flex;//先设置div里的内容显示同一行
+  justify-content: flex-start;//左右布局
+  flex-wrap: wrap;//换行
+  align-content: flex-start;//紧揍排列
+}	
+.sh {
+	display: inline-block;
+	border: 1px solid #24F1FB; 
+	border-radius: 5px; 
+	/*float: left; */
+	margin: 3px; 
+	padding: 2px 6px; 
+	font-size: 13px;
+	cursor:pointer; 
+	max-width: 200px;
+	text-overflow: ellipsis;
+	white-space: nowrap; 
+	word-break: break-all; 
+	overflow: hidden;
+	background-color: #1a73e8;
+	color: #fff;
+	}
+	.tables {
+		table-layout:fixed; width: 100%; overflow: hidden;
+		font-size: 14px;
+	}
+	.ad1 {
+		display: block;
+	}	
+	.ad2 {
+		display: none;
+	}
+    .ad5 {
+        width: 100%;
+        max-width: 700px;
+        margin: 0 auto;
+    }
+	.fd {
+		margin: 0 auto; 
+		max-width: 533px; 
+		width: 100%; 
+		height: 300px;		
+	}
+	.ad0 {
+ 		width: 100%;
+		/*height: 0;
+		padding-bottom: 56.25%;*/
+		background: url(images/8.gif) no-repeat; 
+		text-align: center;
+		background-size: 100% 100%;
+		
+	}
+	.ad3 {
+		display: block;
+	}
+	.ad4 {
+		display: none;
+	}
+	.imgw {
+		width: 16px;
+	}	
+.nu {
+	width:10px; height: 10px;  
+	border-radius: 10px;  color: #fff;text-align: center;
+    font-size: 10px;
+	padding-top: 2px;
+	padding-left: 3px;
+	float: left;
+	margin-left: 5px;
+	margin-top: 5px;
+	}		
+.arrow{
+            width: 0px;
+            height: 0px;
+            border-top: 4px solid transparent;
+            border-bottom: 4px solid transparent;
+      
+            border-left: 5px solid #fff;	
+			margin-left: 2px;
+}	
+	.tdheigh {
+		line-height: 16px;
+		height: 40px;
+	}	
+	.result {
+		font-size: 14px;
+		line-height: 22px;
+		color: var(--black4);
+		padding: 0.6rem 1.5rem;
+		margin: 5px 0;
+		border: 0 none;
+		background-color: #fff;
+			
+	}
+	.channel{
+		font-size: 18px;
+		line-height: 24px;
+		font-weight: var(--font-bold);
+		float: left;
+		width: 58%;
+		overflow: hidden;
+		text-overflow: ellipsis;
+		white-space: nowrap;
+	}
+	.m3u8 {
+		margin-top: 4px;
+	}	
+	@media (max-width: 800px) {
+	.nu {
+		margin-top: 5px;
+	}
+	.tables {
+		font-size: 12px;
+	}
+	.ad1 {
+		display: none;
+	}	
+	.ad2 {
+		display: block;
+	}
+	.ad0 {
+		background-size: 100% 86.25%;
+		height: 0;
+		padding-bottom: 66.25%;
+	}
+	.ad3 {
+		/*display: none;*/
+	}
+	.ad4 {
+		display: block;
+	}
+		.imgw {
+		width: 28px;
+	}
+}
+</style>
+<body style="background-color:#ddd; color:#000;" onload="cc()">
+<div style="background-color: #131313; color:#fff; font-size: 30px; width: 100%; height: 50px; line-height: 50px;padding-left: 0px;">
+	<a href="hoteliptv.php" style="color: #fff;"><div style=" float: left; width: 85%">&nbsp;&nbsp;&nbsp;IPTV <span style="font-size: 14PX;">Link Search</span></div></a> 
+	<div style="float: right; margin-right: 20px; padding-top: 14px;"> <a href="http://foodieguide.com/iptvsearch"><img src="images/home.jpg" width="25"></a> </div>
+</div>
+<div style="clear: both;"></div>	
+<div style="margin: 0 auto; max-width: 950px; width: 100%;">
+	<div style="background-color: #fff;">
+<br />
+<br />
+<div class="fd">
+	<div class="ad0" id="ad0">
+	   <div class="ad3">
+		<style>
+		.vd { width: 533px; height: 300px; }
+		@media(max-width: 500px) { .vd { width: 99%; height: 213px; } }
+		</style>		   
+		<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7567038985601528"
+			 crossorigin="anonymous"></script>
+		   
+		<!-- 横向自适应 -->
+		<ins class="adsbygoogle vd"
+			 style="display:block"
+			 data-ad-client="ca-pub-7567038985601528"
+			 data-ad-slot="3736897002"
+			 data-ad-format="auto"
+			 data-full-width-responsive="false"</ins>
+		<script>
+			 (adsbygoogle = window.adsbygoogle || []).push({});
+		</script>
+	  </div>
+
+	</div>
+</div>
+<br />
+
+<form id="form1" name="form1" method="post" action="hoteliptv.php">        
+<p align="center">
+	<div style="font-size:28px; text-align: center">	
+		<!--<form id="form1" name="form1" method="post" action="/iptvsearch/">-->
+		
+			<input style="border-radius: 8px;font-size: 18px;line-height: 30px;width:90%; max-width: 400px; padding: 6px;" name="3b3fb" id="search" type="text" value="" οnfοcus= "cc()" />
+
+			<input type="submit" name="Submit" value=" " style='background-image: url("search-1.png"); height: 22px; width: 22px; margin-left: -40px; line-height: 30px; border: 0px; background-color: #fff;' />
+			<div style="font-size: 12px;">可输入所在省市区、频道名称、域名、IP等查询酒店源和组播源</div>
+		
+    </div>
+</p>
+		<br><br>
+	</div>
+  <div style="background-color: #fff;margin-top: 6px;"> 
+      
+<br /><br /><br />
+<div style="margin: 0 auto; max-width: 620px; width: 92%;">
+		<input type="hidden" name="town" id="town" value="NjkzMDA0">
+        <input type="hidden" name="ave" id="ave" value="KuudNuB02s">
+<div class="box" style="width: 45%; border: 1px solid #ccc; padding: 15px 8px 8px 8px; border-radius: 10px; display: block;text-align:justify; text-align-last:justify; float: left;">
+	<div style="margin-top: -30px; margin-left: 20px; background-color: #fff; width: 120px; font-size: 22px; padding-left: 5px;"> Hotel IPTV </div>
+	
+	<span class="sh" style="background-color: #fff;max-width: 132px;" >
+		<a href="hoteliptv.php?s=221.205.129.205" style="color:#000;">221.205.129.205</a>
+	</span>
+	
+	
+	<span class="sh" style="background-color: #fff;max-width: 132px;" >
+		<a href="hoteliptv.php?s=221.205.128.177" style="color:#000;">221.205.128.177</a>
+	</span>
+	
+	
+	<span class="sh" style="background-color: #fff;max-width: 132px;" >
+		<a href="hoteliptv.php?s=121.24.99.144" style="color:#000;">121.24.99.144</a>
+	</span>
+	
+	
+	<span class="sh" style="background-color: #fff;max-width: 132px;" >
+		<a href="hoteliptv.php?s=121.24.98.182" style="color:#000;">121.24.98.182</a>
+	</span>
+	
+	
+	<span class="sh" style="background-color: #fff;max-width: 132px;" >
+		<a href="hoteliptv.php?s=121.24.99.219" style="color:#000;">121.24.99.219</a>
+	</span>
+	
+	
+	<span class="sh" style="background-color: #fff;max-width: 132px;" >
+		<a href="hoteliptv.php?s=113.15.187.53" style="color:#000;">113.15.187.53</a>
+	</span>
+	
+	
+	<span class="sh" style="background-color: #fff;max-width: 132px;" >
+		<a href="hoteliptv.php?s=222.218.158.4" style="color:#000;">222.218.158.4</a>
+	</span>
+	
+	
+	<span class="sh" style="background-color: #fff;max-width: 132px;" >
+		<a href="hoteliptv.php?s=123.139.57.170" style="color:#000;">123.139.57.170</a>
+	</span>
+	
+	<div style="clear: both"></div>
+</div>
+
+<div class="box" style="width: 45%; border: 1px solid #ccc; padding: 15px 8px 8px 8px; border-radius: 10px; display: block;text-align:justify; text-align-last:justify; float: right;">
+	<div style="margin-top: -30px; margin-left: 20px; background-color: #fff; width: 130px; font-size: 22px; padding-left: 5px;"> Multicast IP</div>
+    <input type="hidden" id="address" name="address" value="china">
+	
+	<span class="sh" style="background-color: #fff;max-width: 132px;" >
+		<a href="hoteliptv.php?s=118.78.221.176" style="color:#000;">118.78.221.176</a>
+	</span>
+	
+	
+	<span class="sh" style="background-color: #fff;max-width: 132px;" >
+		<a href="hoteliptv.php?s=218.90.108.214" style="color:#000;">218.90.108.214</a>
+	</span>
+	
+	
+	<span class="sh" style="background-color: #fff;max-width: 132px;" >
+		<a href="hoteliptv.php?s=171.120.58.94" style="color:#000;">171.120.58.94</a>
+	</span>
+	
+	
+	<span class="sh" style="background-color: #fff;max-width: 132px;" >
+		<a href="hoteliptv.php?s=171.117.74.91" style="color:#000;">171.117.74.91</a>
+	</span>
+	
+	
+	<span class="sh" style="background-color: #fff;max-width: 132px;" >
+		<a href="hoteliptv.php?s=60.220.167.236" style="color:#000;">60.220.167.236</a>
+	</span>
+	
+	
+	<span class="sh" style="background-color: #fff;max-width: 132px;" >
+		<a href="hoteliptv.php?s=113.251.230.92" style="color:#000;">113.251.230.92</a>
+	</span>
+	
+	
+	<span class="sh" style="background-color: #fff;max-width: 132px;" >
+		<a href="hoteliptv.php?s=178.163.87.9" style="color:#000;">178.163.87.9</a>
+	</span>
+	
+	
+	<span class="sh" style="background-color: #fff;max-width: 132px;" >
+		<a href="hoteliptv.php?s=27.11.44.240" style="color:#000;">27.11.44.240</a>
+	</span>
+	
+	<div style="clear: both"></div>
+</div>
+<div style="clear: both"></div>  
+        
+	<br><br>
+    
+	<div class="ad5">
+		<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7567038985601528"
+			 crossorigin="anonymous"></script>
+		<!-- 横向自适应 -->
+		<ins class="adsbygoogle"
+			 style="display:block"
+			 data-ad-client="ca-pub-7567038985601528"
+			 data-ad-slot="3736897002"
+			 data-ad-format="auto"
+			 data-full-width-responsive="true"></ins>
+		<script>
+			 (adsbygoogle = window.adsbygoogle || []).push({});
+		</script>		
+		
+	</div>
+
+
+	
+
+<div style="background-color: #fff">
+<br><br>
+<br />
+
+<br />
+<br />
+<br />
+<div style="margin: 0 auto; max-width: 600px; width: 92%; padding: 15px 8px 8px 8px; border-radius: 10px; font-size: 10px; color: #ccc;font-style: italic; text-align: justify;">
+	* We only re-share free Iptv links (such as public IPTV channels, live stream url, m3u8, ts, flv, rtsp, rtmp, txt ect. ) which are already at public accessible websites. We DO NOT host or stream any videos on this website,  We urge all copyright owners, to recognize that links contained within this site are located somewhere else on the web. Please direct all copyright infringement issues to the companies that host these files.
+	<br><br><p align="center" style="font-size: 14px; color: #000; text-align: center;font-style: normal;">Copyright © 2021-2024 FoodieGuide.com</p><br><br></form> 
+	</div>
+</div>
+<div id="copyed">copyed to clip</div>
+  </div>    
+
+
+<script src="jquery-2.2.3.min.js"></script>
+<script src="js/jquery.share.js?v=1.2"></script>
+<script>    
+function change(s){ 
+	document.getElementById("search").value=s;
+	document.getElementById('form1').submit();
+}
+function copyto(content){
+	put = document.createElement("input"); // 直接构建input
+          put.value = content; // 设置内容
+          document.body.appendChild(put); // 添加临时实例
+          put.select(); // 选择实例内容
+          document.execCommand("Copy"); // 执行复制
+          document.body.removeChild(put); // 删除临时实例
+		k=Math.floor(Math.random()*14)+1;
+		document.getElementById("ad0").style.background="url(images/"+k+".gif) no-repeat";
+	$('#copyed').fadeIn(1500);
+	$('#copyed').fadeOut(2000);
+	//document.getElementById("copyed").style.display="block";
+}
+function  cc()
+{
+	var range, el = document.getElementById('search');
+
+	if (el.setSelectionRange) {
+	el.focus();
+
+	el.setSelectionRange(el.value.length, el.value.length)
+
+	} else {
+	range = el.createTextRange();
+
+	range.collapse(false);
+
+	range.select();
+
+	}
+}	
+</script>
+   <!-- Histats.com  START  (aync)-->
+<script type="text/javascript">var _Hasync= _Hasync|| [];
+_Hasync.push(['Histats.start', '1,4835840,4,0,0,0,00010000']);
+_Hasync.push(['Histats.fasi', '1']);
+_Hasync.push(['Histats.track_hits', '']);
+(function() {
+var hs = document.createElement('script'); hs.type = 'text/javascript'; hs.async = true;
+hs.src = ('//s10.histats.com/js15_as.js');
+(document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(hs);
+})();</script>
+<noscript><a href="/" target="_blank"><img  src="//sstatic1.histats.com/0.gif?4835840&101" alt="stats count" border="0"></a></noscript>
+<!-- Histats.com  END  -->
+</div>
+</body>
+
+</html>
