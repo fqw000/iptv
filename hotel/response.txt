@@ -101,7 +101,7 @@ a {
  		width: 100%;
 		/*height: 0;
 		padding-bottom: 56.25%;*/
-		background: url(images/11.gif) no-repeat; 
+		background: url(images/7.gif) no-repeat; 
 		text-align: center;
 		background-size: 100% 100%;
 		
@@ -231,7 +231,7 @@ a {
 	<div style="font-size:28px; text-align: center">	
 		<!--<form id="form1" name="form1" method="post" action="/iptvsearch/">-->
 		
-			<input style="border-radius: 8px;font-size: 18px;line-height: 30px;width:90%; max-width: 400px; padding: 6px;" name="9846f" id="search" type="text" value="" οnfοcus= "cc()" />
+			<input style="border-radius: 8px;font-size: 18px;line-height: 30px;width:90%; max-width: 400px; padding: 6px;" name="746cb" id="search" type="text" value="" οnfοcus= "cc()" />
 
 			<input type="submit" name="Submit" value=" " style='background-image: url("search-1.png"); height: 22px; width: 22px; margin-left: -40px; line-height: 30px; border: 0px; background-color: #fff;' />
 			<div style="font-size: 12px;">可输入所在省市区、频道名称、域名、IP等查询酒店源和组播源</div>
@@ -260,32 +260,32 @@ a {
 	
 	
 	<span class="sh" style="background-color: #fff;max-width: 132px;" >
-		<a href="hoteliptv.php?s=119.109.65.22" style="color:#000;">119.109.65.22</a>
+		<a href="hoteliptv.php?s=121.24.98.68" style="color:#000;">121.24.98.68</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;max-width: 132px;" >
-		<a href="hoteliptv.php?s=113.64.147.254" style="color:#000;">113.64.147.254</a>
+		<a href="hoteliptv.php?s=58.254.14.36" style="color:#000;">58.254.14.36</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;max-width: 132px;" >
-		<a href="hoteliptv.php?s=219.159.194.122" style="color:#000;">219.159.194.122</a>
+		<a href="hoteliptv.php?s=122.138.32.222" style="color:#000;">122.138.32.222</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;max-width: 132px;" >
-		<a href="hoteliptv.php?s=116.117.105.247" style="color:#000;">116.117.105.247</a>
+		<a href="hoteliptv.php?s=123.54.168.2" style="color:#000;">123.54.168.2</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;max-width: 132px;" >
-		<a href="hoteliptv.php?s=117.27.190.42" style="color:#000;">117.27.190.42</a>
+		<a href="hoteliptv.php?s=60.219.193.11" style="color:#000;">60.219.193.11</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;max-width: 132px;" >
-		<a href="hoteliptv.php?s=27.185.1.27" style="color:#000;">27.185.1.27</a>
+		<a href="hoteliptv.php?s=121.24.98.220" style="color:#000;">121.24.98.220</a>
 	</span>
 	
 	<div style="clear: both"></div>
@@ -296,12 +296,22 @@ a {
     <input type="hidden" id="address" name="address" value="china">
 	
 	<span class="sh" style="background-color: #fff;max-width: 132px;" >
-		<a href="hoteliptv.php?s=106.86.155.52" style="color:#000;">106.86.155.52</a>
+		<a href="hoteliptv.php?s=171.119.206.213" style="color:#000;">171.119.206.213</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;max-width: 132px;" >
-		<a href="hoteliptv.php?s=1.70.34.243" style="color:#000;">1.70.34.243</a>
+		<a href="hoteliptv.php?s=180.126.114.82" style="color:#000;">180.126.114.82</a>
+	</span>
+	
+	
+	<span class="sh" style="background-color: #fff;max-width: 132px;" >
+		<a href="hoteliptv.php?s=60.223.72.217" style="color:#000;">60.223.72.217</a>
+	</span>
+	
+	
+	<span class="sh" style="background-color: #fff;max-width: 132px;" >
+		<a href="hoteliptv.php?s=60.220.167.114" style="color:#000;">60.220.167.114</a>
 	</span>
 	
 	
@@ -311,27 +321,17 @@ a {
 	
 	
 	<span class="sh" style="background-color: #fff;max-width: 132px;" >
-		<a href="hoteliptv.php?s=27.11.253.80" style="color:#000;">27.11.253.80</a>
+		<a href="hoteliptv.php?s=171.127.71.249" style="color:#000;">171.127.71.249</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;max-width: 132px;" >
-		<a href="hoteliptv.php?s=171.116.96.73" style="color:#000;">171.116.96.73</a>
+		<a href="hoteliptv.php?s=49.89.113.238" style="color:#000;">49.89.113.238</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;max-width: 132px;" >
-		<a href="hoteliptv.php?s=220.184.115.124" style="color:#000;">220.184.115.124</a>
-	</span>
-	
-	
-	<span class="sh" style="background-color: #fff;max-width: 132px;" >
-		<a href="hoteliptv.php?s=123.145.69.134" style="color:#000;">123.145.69.134</a>
-	</span>
-	
-	
-	<span class="sh" style="background-color: #fff;max-width: 132px;" >
-		<a href="hoteliptv.php?s=223.10.62.136" style="color:#000;">223.10.62.136</a>
+		<a href="hoteliptv.php?s=218.91.127.89" style="color:#000;">218.91.127.89</a>
 	</span>
 	
 	<div style="clear: both"></div>
