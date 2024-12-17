@@ -40,8 +40,8 @@ jobs:
           host="${HOSTS_MAPPING[$i]}"
           echo "Resolving DNS name: $dns_name"
           # 只获取第一个非CNAME的IPv4地址
-          ip_address=$(dig +short "$dns_name" | grep -E '^[0-9]+\.[0-9]+\.[0-9]+\.[0-9]+$' | head -n 1)
-          
+          #ip_address=$(dig +short "$dns_name" | grep -E '^[0-9]+\.[0-9]+\.[0-9]+\.[0-9]+$' | head -n 1)
+          ip_address=$(dig +short "$dns_name" | grep -E '^[0-9]+\.[0-9]+\.[0-9]+\.[0-9]+$' | grep -v '^1\.1\.1\.' | head -n 1)
           echo "Resolved IP address: $ip_address"
           # 检查是否得到了 IP 地址
           if [ -n "$ip_address" ]; then
