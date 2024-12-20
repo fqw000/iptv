@@ -14,7 +14,7 @@ def getip138(url, url_type):
     }
     ip138_url = "https://site.ip138.com/"
     re_pattern_ip = re.compile(r'<li><span class="date">.*</span><a href=.* target="_blank">(.*)</a></li>')
-    re_pattern_domain = re.compile(r'<p>.<span class="date">.*</span>.<a href=.* target="_blank">(.*)</a>.</p>', re.DOTALL)
+    re_pattern_domain = re.compile(r'<p>.<span class="addr">.*</span>.<a href=.* target="_blank">(.*)</a>.</p>', re.DOTALL)
     req_count = 0
     while True: 
         r = requests.get(ip138_url + url, headers=headers)
