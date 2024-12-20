@@ -65,7 +65,7 @@ if __name__ == "__main__":
         "cache.ott.ystenlive.itv.cmvideo.cn",
         "cache.ott.bestlive.itv.cmvideo.cn",
         "cache.ott.wasulive.itv.cmvideo.cn",
-        "cache.ott.fifalive.itv.cmvideo.cn"，
+        "cache.ott.fifalive.itv.cmvideo.cn",
         "cache.ott.hnbblive.itv.cmvideo.cn"
     ]
     hosts_content = resolve_dns_and_generate_hosts(domains)
