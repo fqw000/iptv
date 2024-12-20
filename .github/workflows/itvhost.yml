@@ -39,9 +39,13 @@ jobs:
           dns_name="${DNS_NAMES[$i]}"
           host="${HOSTS_MAPPING[$i]}"
           echo "Resolving DNS name: $dns_name"
-          # 只获取第一个非CNAME的IPv4地址，并排除以1.1开头的IP地址
-          ip_address=$(dig +short "$dns_name" | grep -E '^[0-9]+\.[0-9]+\.[0-9]+\.[0-9]+$' | grep -v '^1\.1\.' | head -n 1)
-          echo "Resolved IP address: $ip_address"
+          # 获取所有非CNAME的IPv4地址
+          dig_result=$(dig +short "$dns_name" | grep -E '^[0-9]+\.[0-9]+\.[0-9]+\.[0-9]+$')
+          echo "dig result for $dns_name:"
+          echo "$dig_result"
+          # 排除以1.1开头的IP地址，并只获取第一个符合条件的IP地址
+          ip_address=$(echo "$dig_result" | grep -v '^1\.1\.' | head -n 1)
+          echo "Filtered IP address: $ip_address"
           # 检查是否得到了 IP 地址
           if [ -n "$ip_address" ]; then
             echo "$ip_address $host" >> iptvhost
