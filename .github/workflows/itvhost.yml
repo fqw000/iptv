@@ -13,55 +13,32 @@ jobs:
     - name: Checkout repository
       uses: actions/checkout@v3
 
-    - name: Update DNS records and hosts file
+    - name: Set up Python
+      uses: actions/setup-python@v4
+      with:
+        python-version: '3.x'
+
+    - name: Install dependencies
       run: |
-        set -x  # 启用调试模式
-        # 定义 DNS 名称和对应的 host 文件内容
-        DNS_NAMES=(
-          'pixman.io.ystenlive.dnsany.com'
-          'pixman.io.bestlive.dnsany.com'
-          'pixman.io.wasulive.dnsany.com'
-          'pixman.io.fifalive.dnsany.com'
-          'pixman.io.hnbblive.dnsany.com'
-        )
-        HOSTS_MAPPING=(
-          'cache.ott.ystenlive.itv.cmvideo.cn'
-          'cache.ott.bestlive.itv.cmvideo.cn'
-          'cache.ott.wasulive.itv.cmvideo.cn'
-          'cache.ott.fifalive.itv.cmvideo.cn'
-          'cache.ott.hnbblive.itv.cmvideo.cn'
-        )
-        # 清空之前的 iptvhost 文件
-        echo "Clearing previous iptvhost file..."
-        > iptvhost
-        # 解析 DNS 记录并更新 hosts 文件
-        for i in "${!DNS_NAMES[@]}"; do
-          dns_name="${DNS_NAMES[$i]}"
-          host="${HOSTS_MAPPING[$i]}"
-          echo "Resolving DNS name: $dns_name"
-          # 获取所有非CNAME的IPv4地址
-          dig_result=$(dig +short "$dns_name" | grep -E '^[0-9]+\.[0-9]+\.[0-9]+\.[0-9]+$')
-          echo "dig result for $dns_name:"
-          echo "$dig_result"
-          # 排除以1.1开头的IP地址，并只获取第一个符合条件的IP地址
-          ip_address=$(echo "$dig_result" | grep -v '^1\.1\.' | head -n 1)
-          echo "Filtered IP address: $ip_address"
-          # 检查是否得到了 IP 地址
-          if [ -n "$ip_address" ]; then
-            echo "$ip_address $host" >> iptvhost
-            echo "Updated iptvhost file with: $ip_address $host"
-          else
-            echo "Failed to resolve $dns_name"
-          fi
-        done
+        python -m pip install --upgrade pip
+        python -m pip install requests beautifulsoup4
+
+    - name: Run generate_hosts.py script
+      run: |
+        python generate_hosts.py
+
+    - name: Display generated hosts file
+      run: |
+        cat iptvhosts
+   
     - name: Stage changes  # 步骤：暂存更改
       run: |
         echo "Staging changes..."
         git config --global user.email "action@github.com"
         git config --global user.name "GitHub Action"
-        git add iptvhost
+        git add iptvhosts
         git status
-        cat iptvhost  # 输出 iptvhost 文件内容以检查更新
+       
     - name: Commit changes  # 步骤：提交更改
       uses: stefanzweifel/git-auto-commit-action@v4
       with:
