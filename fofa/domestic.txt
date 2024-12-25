@@ -1,191 +1,191 @@
 中央电视台,#genre#
-CCTV-1,http://114.254.35.161:4021/rtp/239.3.1.129:8008
-CCTV-2,http://114.254.35.161:4021/rtp/239.3.1.60:8084
-CCTV-3,http://114.254.35.161:4021/rtp/239.3.1.172:8001
-CCTV-4,http://114.254.35.161:4021/rtp/239.3.1.105:8092
-CCTV-5,http://114.254.35.161:4021/rtp/239.3.1.173:8001
-CCTV-5+,http://114.254.35.161:4021/rtp/239.3.1.130:8004
-CCTV-6,http://114.254.35.161:4021/rtp/239.3.1.174:8001
-CCTV-7,http://114.254.35.161:4021/rtp/239.3.1.61:8104
-CCTV-8,http://114.254.35.161:4021/rtp/239.3.1.175:8001
-CCTV-9,http://114.254.35.161:4021/rtp/239.3.1.62:8112
-CCTV-10,http://114.254.35.161:4021/rtp/239.3.1.63:8116
-CCTV-11,http://114.254.35.161:4021/rtp/239.3.1.152:8120
-CCTV-12,http://114.254.35.161:4021/rtp/239.3.1.64:8124
-CCTV-13,http://114.254.35.161:4021/rtp/239.3.1.124:8128
-CCTV-14,http://114.254.35.161:4021/rtp/239.3.1.65:8132
-CCTV-15,http://114.254.35.161:4021/rtp/239.3.1.153:8136
-CCTV-17,http://114.254.35.161:4021/rtp/239.3.1.151:8144
-CCTV-少儿,http://222.209.122.86:4023/udp/239.93.1.29:6000
+CCTV-1,http://123.117.36.163:4001/rtp/239.3.1.129:8008
+CCTV-2,http://123.117.36.163:4001/rtp/239.3.1.60:8084
+CCTV-3,http://123.117.36.163:4001/rtp/239.3.1.172:8001
+CCTV-4,http://123.117.36.163:4001/rtp/239.3.1.105:8092
+CCTV-5,http://123.117.36.163:4001/rtp/239.3.1.173:8001
+CCTV-5+,http://123.117.36.163:4001/rtp/239.3.1.130:8004
+CCTV-6,http://123.117.36.163:4001/rtp/239.3.1.174:8001
+CCTV-7,http://123.117.36.163:4001/rtp/239.3.1.61:8104
+CCTV-8,http://123.117.36.163:4001/rtp/239.3.1.175:8001
+CCTV-9,http://123.117.36.163:4001/rtp/239.3.1.62:8112
+CCTV-10,http://123.117.36.163:4001/rtp/239.3.1.63:8116
+CCTV-11,http://123.117.36.163:4001/rtp/239.3.1.152:8120
+CCTV-12,http://123.117.36.163:4001/rtp/239.3.1.64:8124
+CCTV-13,http://123.117.36.163:4001/rtp/239.3.1.124:8128
+CCTV-14,http://123.117.36.163:4001/rtp/239.3.1.65:8132
+CCTV-15,http://123.117.36.163:4001/rtp/239.3.1.153:8136
+CCTV-17,http://123.117.36.163:4001/rtp/239.3.1.151:8144
+CCTV-少儿,http://171.213.139.49:4022/udp/239.93.1.29:6000
 卫视频道,#genre#
-BRTV北京卫视,http://114.254.35.161:4021/rtp/239.3.1.241:8000
-三沙卫视,http://114.254.35.161:4021/rtp/239.3.1.155:4120
-东南卫视,http://114.254.35.161:4021/rtp/239.3.1.156:8148
-东方卫视,http://114.254.35.161:4021/rtp/239.3.1.136:8032
-云南卫视,http://114.254.35.161:4021/rtp/239.3.1.26:8108
-兵团卫视,http://114.254.35.161:4021/rtp/239.3.1.144:4120
-内蒙古卫视,http://114.254.35.161:4021/rtp/239.3.1.43:8176
-北京卫视,http://222.209.122.86:4023/udp/239.93.0.180:5140
-南方卫视,http://114.254.35.161:4021/rtp/239.3.1.161:8001
-厦门卫视,http://114.254.35.161:4021/rtp/239.3.1.143:4120
-吉林卫视,http://114.254.35.161:4021/rtp/239.3.1.240:8172
-四川卫视,http://114.254.35.161:4021/rtp/239.3.1.29:8288
-四川康巴卫视,http://222.209.122.86:4023/udp/239.93.0.41:5140
-天津卫视,http://114.254.35.161:4021/rtp/239.3.1.141:1234
-宁夏卫视,http://114.254.35.161:4021/rtp/239.3.1.46:8124
-安徽卫视,http://114.254.35.161:4021/rtp/239.3.1.211:8064
-山东卫视,http://114.254.35.161:4021/rtp/239.3.1.209:8052
-山东教育卫视,http://222.209.122.86:4023/udp/239.93.1.196:5140
-山西卫视,http://114.254.35.161:4021/rtp/239.3.1.42:8172
-广东卫视,http://114.254.35.161:4021/rtp/239.3.1.142:8048
-广西卫视,http://114.254.35.161:4021/rtp/239.3.1.39:8300
-康巴卫视,http://222.209.122.86:4023/udp/239.93.0.41:5140
-新疆卫视,http://114.254.35.161:4021/rtp/239.3.1.48:8160
-江苏卫视,http://114.254.35.161:4021/rtp/239.3.1.135:8028
-江西卫视,http://114.254.35.161:4021/rtp/239.3.1.123:8164
-河北卫视,http://114.254.35.161:4021/rtp/239.3.1.148:8072
-河南卫视,http://114.254.35.161:4021/rtp/239.3.1.27:8128
-浙江卫视,http://114.254.35.161:4021/rtp/239.3.1.137:8036
-海南卫视,http://114.254.35.161:4021/rtp/239.3.1.45:8304
-深圳卫视,http://114.254.35.161:4021/rtp/239.3.1.134:8020
-湖北卫视,http://114.254.35.161:4021/rtp/239.3.1.138:8044
-湖南卫视,http://114.254.35.161:4021/rtp/239.3.1.132:8012
-热门卫视,http://222.209.122.86:4023/udp/239.93.1.34:5140
-热门卫视-体验,http://222.209.122.86:4023/udp/239.93.1.49:5140
-甘肃卫视,http://114.254.35.161:4021/rtp/239.3.1.49:8188
-西藏卫视,http://114.254.35.161:4021/rtp/239.3.1.47:8164
-贵州卫视,http://114.254.35.161:4021/rtp/239.3.1.149:8076
-辽宁卫视,http://114.254.35.161:4021/rtp/239.3.1.210:8056
-重庆卫视,http://114.254.35.161:4021/rtp/239.3.1.122:8160
-陕西卫视,http://114.254.35.161:4021/rtp/239.3.1.41:8140
-青海卫视,http://114.254.35.161:4021/rtp/239.3.1.44:8184
-黑龙江卫视,http://114.254.35.161:4021/rtp/239.3.1.133:8016
+BRTV北京卫视,http://123.117.36.163:4001/rtp/239.3.1.241:8000
+三沙卫视,http://123.117.36.163:4001/rtp/239.3.1.155:4120
+东南卫视,http://123.117.36.163:4001/rtp/239.3.1.156:8148
+东方卫视,http://123.117.36.163:4001/rtp/239.3.1.136:8032
+云南卫视,http://123.117.36.163:4001/rtp/239.3.1.26:8108
+兵团卫视,http://123.117.36.163:4001/rtp/239.3.1.144:4120
+内蒙古卫视,http://123.117.36.163:4001/rtp/239.3.1.43:8176
+北京卫视,http://171.213.139.49:4022/udp/239.93.0.180:5140
+南方卫视,http://123.117.36.163:4001/rtp/239.3.1.161:8001
+厦门卫视,http://123.117.36.163:4001/rtp/239.3.1.143:4120
+吉林卫视,http://123.117.36.163:4001/rtp/239.3.1.240:8172
+四川卫视,http://123.117.36.163:4001/rtp/239.3.1.29:8288
+四川康巴卫视,http://171.213.139.49:4022/udp/239.93.0.41:5140
+天津卫视,http://123.117.36.163:4001/rtp/239.3.1.141:1234
+宁夏卫视,http://123.117.36.163:4001/rtp/239.3.1.46:8124
+安徽卫视,http://123.117.36.163:4001/rtp/239.3.1.211:8064
+山东卫视,http://123.117.36.163:4001/rtp/239.3.1.209:8052
+山东教育卫视,http://171.213.139.49:4022/udp/239.93.1.196:5140
+山西卫视,http://123.117.36.163:4001/rtp/239.3.1.42:8172
+广东卫视,http://123.117.36.163:4001/rtp/239.3.1.142:8048
+广西卫视,http://123.117.36.163:4001/rtp/239.3.1.39:8300
+康巴卫视,http://171.213.139.49:4022/udp/239.93.0.41:5140
+新疆卫视,http://123.117.36.163:4001/rtp/239.3.1.48:8160
+江苏卫视,http://123.117.36.163:4001/rtp/239.3.1.135:8028
+江西卫视,http://123.117.36.163:4001/rtp/239.3.1.123:8164
+河北卫视,http://123.117.36.163:4001/rtp/239.3.1.148:8072
+河南卫视,http://123.117.36.163:4001/rtp/239.3.1.27:8128
+浙江卫视,http://123.117.36.163:4001/rtp/239.3.1.137:8036
+海南卫视,http://123.117.36.163:4001/rtp/239.3.1.45:8304
+深圳卫视,http://123.117.36.163:4001/rtp/239.3.1.134:8020
+湖北卫视,http://123.117.36.163:4001/rtp/239.3.1.138:8044
+湖南卫视,http://123.117.36.163:4001/rtp/239.3.1.132:8012
+热门卫视,http://171.213.139.49:4022/udp/239.93.1.34:5140
+热门卫视-体验,http://171.213.139.49:4022/udp/239.93.1.49:5140
+甘肃卫视,http://123.117.36.163:4001/rtp/239.3.1.49:8188
+西藏卫视,http://123.117.36.163:4001/rtp/239.3.1.47:8164
+贵州卫视,http://123.117.36.163:4001/rtp/239.3.1.149:8076
+辽宁卫视,http://123.117.36.163:4001/rtp/239.3.1.210:8056
+重庆卫视,http://123.117.36.163:4001/rtp/239.3.1.122:8160
+陕西卫视,http://123.117.36.163:4001/rtp/239.3.1.41:8140
+青海卫视,http://123.117.36.163:4001/rtp/239.3.1.44:8184
+黑龙江卫视,http://123.117.36.163:4001/rtp/239.3.1.133:8016
 香港,#genre#
-CHANNEL-V,http://222.209.122.86:4023/udp/239.93.0.157:2194
-凤凰中文,http://222.209.122.86:4023/udp/239.93.0.162:2192
-凤凰资讯,http://222.209.122.86:4023/udp/239.93.0.118:2191
-星空,http://222.209.122.86:4023/udp/239.93.0.156:2193
+CHANNEL-V,http://171.213.139.49:4022/udp/239.93.0.157:2194
+凤凰中文,http://171.213.139.49:4022/udp/239.93.0.162:2192
+凤凰资讯,http://171.213.139.49:4022/udp/239.93.0.118:2191
+星空,http://171.213.139.49:4022/udp/239.93.0.156:2193
 香港卫视,http://zhibo.hkstv.tv/livestream/mutfysrq/playlist.m3u8
 theTvApp,#genre#
 thetvapp,#genre#
-ae,https://v5.thetvapp.to/hls/AEEast/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-acc network,https://v11.thetvapp.to/hls/ACCNetwork/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-amc,https://v11.thetvapp.to/hls/AMCEast/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-american heroes channel,https://v10.thetvapp.to/hls/AmericanHeroesChannel/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-animal planet,https://v9.thetvapp.to/hls/AnimalPlanetEast/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-bbc america,https://v9.thetvapp.to/hls/BBCAmericaEast/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-bbc world news hd,https://v9.thetvapp.to/hls/BBCWorldNewsNorthAmerica/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-bet,https://v14.thetvapp.to/hls/BETEast/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-bet her,https://v14.thetvapp.to/hls/BETHerEast/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-big ten network,https://v15.thetvapp.to/hls/BTN/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-bloomberg tv,https://v15.thetvapp.to/hls/BloombergTV/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-boomerang,https://v16.thetvapp.to/hls/Boomerang/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-bravo,https://v16.thetvapp.to/hls/BravoEast/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-cartoon network,https://v2.thetvapp.to/hls/CartoonNetworkEast/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-cbs sports network,https://v2.thetvapp.to/hls/CBSSportsNetworkUSA/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-cinemax,https://v4.thetvapp.to/hls/CinemaxEast/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-cmt,https://v8.thetvapp.to/hls/CMTEast/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-cnbc,https://v8.thetvapp.to/hls/CNBC/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-cnn,https://v9.thetvapp.to/hls/CNN/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-comedy central,https://v16.thetvapp.to/hls/ComedyCentralEast/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-cooking channel,https://v16.thetvapp.to/hls/CookingChannel/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-crime investigation hd,https://v4.thetvapp.to/hls/CrimePlusInvestigation/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-cspan,https://v3.thetvapp.to/hls/CSPAN/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-cspan 2,https://v3.thetvapp.to/hls/CSPAN2/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-destination america,https://v11.thetvapp.to/hls/DestinationAmerica/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-discovery,https://v11.thetvapp.to/hls/DiscoveryChannelEast/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-discovery family channel,https://v12.thetvapp.to/hls/DiscoveryFamily/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-discovery life,https://v12.thetvapp.to/hls/DiscoveryLife/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-disney channel east,https://v10.thetvapp.to/hls/DisneyChannelEast/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-disney junior,https://v6.thetvapp.to/hls/DisneyJuniorEast/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-disney xd,https://v6.thetvapp.to/hls/DisneyXDEast/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-e,https://v13.thetvapp.to/hls/EEast/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-espn,https://v16.thetvapp.to/hls/ESPN/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-espn2,https://v16.thetvapp.to/hls/ESPN2/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-espnews,https://v5.thetvapp.to/hls/ESPNews/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-espnu,https://v10.thetvapp.to/hls/ESPNU/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-food network,https://v9.thetvapp.to/hls/FoodNetworkEast/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-fox business network,https://v9.thetvapp.to/hls/FoxBusiness/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-fox news channel,https://v4.thetvapp.to/hls/FoxNewsChannel/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-fox sports 1,https://v4.thetvapp.to/hls/FoxSports1/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-fox sports 2,https://v12.thetvapp.to/hls/FoxSports2/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-freeform,https://v12.thetvapp.to/hls/FreeformEast/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-fuse hd,https://v7.thetvapp.to/hls/FuseEast/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-fx,https://v7.thetvapp.to/hls/FXEast/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-fx movie,https://v11.thetvapp.to/hls/FXMovieChannel/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-fxx,https://v11.thetvapp.to/hls/FXXEast/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-fyi,https://v13.thetvapp.to/hls/FYIEast/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-golf channel,https://v13.thetvapp.to/hls/GolfChannel/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-hallmark,https://v3.thetvapp.to/hls/HallmarkChannelEast/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-hallmark drama hd,https://v12.thetvapp.to/hls/HallmarkDrama/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-hallmark movies mysteries hd,https://v12.thetvapp.to/hls/HallmarkMoviesMysteriesEast/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-hbo 2 east,https://v8.thetvapp.to/hls/HBO2East/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-hbo comedy hd,https://v2.thetvapp.to/hls/HBOComedyEast/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-hbo east,https://v2.thetvapp.to/hls/HBOEast/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-hbo family east,https://v5.thetvapp.to/hls/HBOFamilyEast/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-hbo signature,https://v13.thetvapp.to/hls/HBOSignatureEast/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-hbo zone hd,https://v13.thetvapp.to/hls/HBOZoneEast/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-hgtv,https://v14.thetvapp.to/hls/HGTVEast/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-history,https://v14.thetvapp.to/hls/HistoryEast/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-hln,https://v14.thetvapp.to/hls/HLN/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-ifc,https://v9.thetvapp.to/hls/IFCEast/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-investigation discovery,https://v9.thetvapp.to/hls/InvestigationDiscoveryEast/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-ion television east hd,https://v9.thetvapp.to/hls/IONTVEast/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-lifetime,https://v15.thetvapp.to/hls/LifetimeEast/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-lmn,https://v15.thetvapp.to/hls/LifetimeMoviesEast/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-logo,https://v11.thetvapp.to/hls/LogoEast/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-metv toons,https://v11.thetvapp.to/hls/metv toons/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-mlb network,https://v15.thetvapp.to/hls/MLBNetwork/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-moremax,https://v5.thetvapp.to/hls/MoreMaxEast/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-motortrend hd,https://v10.thetvapp.to/hls/Motortrend/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-moviemax,https://v10.thetvapp.to/hls/MovieMaxEast/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-msnbc,https://v10.thetvapp.to/hls/MSNBC/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-mtv,https://v10.thetvapp.to/hls/MTVEast/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-nat geo wild,https://v16.thetvapp.to/hls/NationalGeographicWildEast/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-national geographic,https://v16.thetvapp.to/hls/NationalGeographicEast/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-nba tv,https://v8.thetvapp.to/hls/NBATV/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-newsmax tv,https://v8.thetvapp.to/hls/NewsmaxTV/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-nfl network,https://v15.thetvapp.to/hls/NFLNetwork/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-nfl red zone,https://v15.thetvapp.to/hls/NFLRedZone/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-nhl network,https://v9.thetvapp.to/hls/NHLNetwork/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-nick jr,https://v9.thetvapp.to/hls/NickJrEast/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-nickelodeon east,https://v3.thetvapp.to/hls/NickelodeonEast/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-nicktoons,https://v3.thetvapp.to/hls/NicktoonsEast/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-outdoor channel,https://v5.thetvapp.to/hls/OutdoorChannel/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-own,https://v5.thetvapp.to/hls/OWNEast/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-oxygen true crime,https://v11.thetvapp.to/hls/OxygenEast/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-pbs 13 wnet new york,https://v11.thetvapp.to/hls/WNET/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-reelzchannel,https://v8.thetvapp.to/hls/Reelz/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-science,https://v8.thetvapp.to/hls/Science/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-sec network,https://v6.thetvapp.to/hls/SECN/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-showtime e,https://v2.thetvapp.to/hls/ShowtimeEast/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-showtime 2,https://v16.thetvapp.to/hls/Showtime2East/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-starz east,https://v16.thetvapp.to/hls/StarzEast/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-sundancetv hd,https://v11.thetvapp.to/hls/SundanceTVEast/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-syfy,https://v11.thetvapp.to/hls/SyfyEast/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-tbs,https://v9.thetvapp.to/hls/TBSEast/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-tcm,https://v15.thetvapp.to/hls/TCMEast/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-teennick,https://v15.thetvapp.to/hls/TeenNickEast/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-telemundo east,https://v11.thetvapp.to/hls/TelemundoEast/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-tennis channel,https://v7.thetvapp.to/hls/TennisChannel/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-the cw,https://v7.thetvapp.to/hls/WPIX/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-the movie channel east,https://v7.thetvapp.to/hls/TheMovieChannelEast/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-the weather channel,https://v7.thetvapp.to/hls/TheWeatherChannel/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-tlc,https://v6.thetvapp.to/hls/TLCEast/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-tnt,https://v11.thetvapp.to/hls/TNTEast/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-travel channel,https://v14.thetvapp.to/hls/TravelChannelEast/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-trutv,https://v12.thetvapp.to/hls/truTVEast/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-tv one hd,https://v15.thetvapp.to/hls/TVOne/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-universal kids,https://v15.thetvapp.to/hls/UniversalKidsEast/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-univision east,https://v11.thetvapp.to/hls/UnivisionEast/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-usa network,https://v11.thetvapp.to/hls/USANetworkEast/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-vh1,https://v2.thetvapp.to/hls/VH1East/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-vice,https://v13.thetvapp.to/hls/VICETV/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-wabc new york abc east,https://v4.thetvapp.to/hls/WABCDT1/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-wcbs new york cbs east,https://v4.thetvapp.to/hls/WCBSDT1/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-we tv,https://v12.thetvapp.to/hls/WeTVEast/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-wnbc new york nbc east,https://v12.thetvapp.to/hls/WNBCDT1/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
-wnyw new york fox east,https://v6.thetvapp.to/hls/WNYWDT1/index.m3u8?token=V3E2RVNZZjhVaDJhWENpWWFyd3lVSVdRNnZJRFhTSWFNbFB4aWk3bA==
+ae,https://v13.thetvapp.to/hls/AEEast/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+acc network,https://v13.thetvapp.to/hls/ACCNetwork/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+amc,https://v11.thetvapp.to/hls/AMCEast/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+american heroes channel,https://v16.thetvapp.to/hls/AmericanHeroesChannel/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+animal planet,https://v16.thetvapp.to/hls/AnimalPlanetEast/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+bbc america,https://v3.thetvapp.to/hls/BBCAmericaEast/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+bbc world news hd,https://v7.thetvapp.to/hls/BBCWorldNewsNorthAmerica/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+bet,https://v7.thetvapp.to/hls/BETEast/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+bet her,https://v6.thetvapp.to/hls/BETHerEast/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+big ten network,https://v16.thetvapp.to/hls/BTN/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+bloomberg tv,https://v11.thetvapp.to/hls/BloombergTV/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+boomerang,https://v14.thetvapp.to/hls/Boomerang/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+bravo,https://v8.thetvapp.to/hls/BravoEast/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+cartoon network,https://v8.thetvapp.to/hls/CartoonNetworkEast/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+cbs sports network,https://v14.thetvapp.to/hls/CBSSportsNetworkUSA/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+cinemax,https://v14.thetvapp.to/hls/CinemaxEast/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+cmt,https://v12.thetvapp.to/hls/CMTEast/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+cnbc,https://v12.thetvapp.to/hls/CNBC/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+cnn,https://v14.thetvapp.to/hls/CNN/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+comedy central,https://v14.thetvapp.to/hls/ComedyCentralEast/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+cooking channel,https://v7.thetvapp.to/hls/CookingChannel/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+crime investigation hd,https://v7.thetvapp.to/hls/CrimePlusInvestigation/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+cspan,https://v2.thetvapp.to/hls/CSPAN/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+cspan 2,https://v2.thetvapp.to/hls/CSPAN2/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+destination america,https://v10.thetvapp.to/hls/DestinationAmerica/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+discovery,https://v10.thetvapp.to/hls/DiscoveryChannelEast/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+discovery family channel,https://v5.thetvapp.to/hls/DiscoveryFamily/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+discovery life,https://v5.thetvapp.to/hls/DiscoveryLife/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+disney channel east,https://v5.thetvapp.to/hls/DisneyChannelEast/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+disney junior,https://v5.thetvapp.to/hls/DisneyJuniorEast/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+disney xd,https://v14.thetvapp.to/hls/DisneyXDEast/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+e,https://v9.thetvapp.to/hls/EEast/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+espn,https://v5.thetvapp.to/hls/ESPN/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+espn2,https://v5.thetvapp.to/hls/ESPN2/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+espnews,https://v9.thetvapp.to/hls/ESPNews/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+espnu,https://v9.thetvapp.to/hls/ESPNU/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+food network,https://v10.thetvapp.to/hls/FoodNetworkEast/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+fox business network,https://v10.thetvapp.to/hls/FoxBusiness/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+fox news channel,https://v4.thetvapp.to/hls/FoxNewsChannel/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+fox sports 1,https://v13.thetvapp.to/hls/FoxSports1/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+fox sports 2,https://v14.thetvapp.to/hls/FoxSports2/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+freeform,https://v5.thetvapp.to/hls/FreeformEast/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+fuse hd,https://v5.thetvapp.to/hls/FuseEast/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+fx,https://v5.thetvapp.to/hls/FXEast/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+fx movie,https://v9.thetvapp.to/hls/FXMovieChannel/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+fxx,https://v9.thetvapp.to/hls/FXXEast/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+fyi,https://v9.thetvapp.to/hls/FYIEast/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+golf channel,https://v8.thetvapp.to/hls/GolfChannel/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+hallmark,https://v6.thetvapp.to/hls/HallmarkChannelEast/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+hallmark drama hd,https://v2.thetvapp.to/hls/HallmarkDrama/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+hallmark movies mysteries hd,https://v13.thetvapp.to/hls/HallmarkMoviesMysteriesEast/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+hbo 2 east,https://v16.thetvapp.to/hls/HBO2East/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+hbo comedy hd,https://v16.thetvapp.to/hls/HBOComedyEast/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+hbo east,https://v5.thetvapp.to/hls/HBOEast/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+hbo family east,https://v5.thetvapp.to/hls/HBOFamilyEast/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+hbo signature,https://v5.thetvapp.to/hls/HBOSignatureEast/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+hbo zone hd,https://v3.thetvapp.to/hls/HBOZoneEast/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+hgtv,https://v3.thetvapp.to/hls/HGTVEast/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+history,https://v9.thetvapp.to/hls/HistoryEast/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+hln,https://v12.thetvapp.to/hls/HLN/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+ifc,https://v12.thetvapp.to/hls/IFCEast/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+investigation discovery,https://v8.thetvapp.to/hls/InvestigationDiscoveryEast/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+ion television east hd,https://v8.thetvapp.to/hls/IONTVEast/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+lifetime,https://v8.thetvapp.to/hls/LifetimeEast/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+lmn,https://v7.thetvapp.to/hls/LifetimeMoviesEast/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+logo,https://v7.thetvapp.to/hls/LogoEast/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+metv toons,https://v6.thetvapp.to/hls/metv toons/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+mlb network,https://v11.thetvapp.to/hls/MLBNetwork/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+moremax,https://v11.thetvapp.to/hls/MoreMaxEast/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+motortrend hd,https://v6.thetvapp.to/hls/Motortrend/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+moviemax,https://v3.thetvapp.to/hls/MovieMaxEast/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+msnbc,https://v4.thetvapp.to/hls/MSNBC/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+mtv,https://v4.thetvapp.to/hls/MTVEast/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+nat geo wild,https://v10.thetvapp.to/hls/NationalGeographicWildEast/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+national geographic,https://v10.thetvapp.to/hls/NationalGeographicEast/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+nba tv,https://v12.thetvapp.to/hls/NBATV/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+newsmax tv,https://v12.thetvapp.to/hls/NewsmaxTV/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+nfl network,https://v2.thetvapp.to/hls/NFLNetwork/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+nfl red zone,https://v15.thetvapp.to/hls/NFLRedZone/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+nhl network,https://v13.thetvapp.to/hls/NHLNetwork/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+nick jr,https://v13.thetvapp.to/hls/NickJrEast/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+nickelodeon east,https://v14.thetvapp.to/hls/NickelodeonEast/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+nicktoons,https://v14.thetvapp.to/hls/NicktoonsEast/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+outdoor channel,https://v5.thetvapp.to/hls/OutdoorChannel/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+own,https://v5.thetvapp.to/hls/OWNEast/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+oxygen true crime,https://v6.thetvapp.to/hls/OxygenEast/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+pbs 13 wnet new york,https://v6.thetvapp.to/hls/WNET/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+reelzchannel,https://v9.thetvapp.to/hls/Reelz/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+science,https://v9.thetvapp.to/hls/Science/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+sec network,https://v9.thetvapp.to/hls/SECN/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+showtime e,https://v14.thetvapp.to/hls/ShowtimeEast/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+showtime 2,https://v16.thetvapp.to/hls/Showtime2East/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+starz east,https://v5.thetvapp.to/hls/StarzEast/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+sundancetv hd,https://v5.thetvapp.to/hls/SundanceTVEast/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+syfy,https://v7.thetvapp.to/hls/SyfyEast/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+tbs,https://v7.thetvapp.to/hls/TBSEast/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+tcm,https://v6.thetvapp.to/hls/TCMEast/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+teennick,https://v8.thetvapp.to/hls/TeenNickEast/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+telemundo east,https://v4.thetvapp.to/hls/TelemundoEast/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+tennis channel,https://v4.thetvapp.to/hls/TennisChannel/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+the cw,https://v12.thetvapp.to/hls/WPIX/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+the movie channel east,https://v12.thetvapp.to/hls/TheMovieChannelEast/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+the weather channel,https://v10.thetvapp.to/hls/TheWeatherChannel/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+tlc,https://v9.thetvapp.to/hls/TLCEast/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+tnt,https://v2.thetvapp.to/hls/TNTEast/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+travel channel,https://v2.thetvapp.to/hls/TravelChannelEast/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+trutv,https://v3.thetvapp.to/hls/truTVEast/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+tv one hd,https://v3.thetvapp.to/hls/TVOne/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+universal kids,https://v13.thetvapp.to/hls/UniversalKidsEast/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+univision east,https://v13.thetvapp.to/hls/UnivisionEast/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+usa network,https://v5.thetvapp.to/hls/USANetworkEast/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+vh1,https://v5.thetvapp.to/hls/VH1East/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+vice,https://v9.thetvapp.to/hls/VICETV/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+wabc new york abc east,https://v9.thetvapp.to/hls/WABCDT1/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+wcbs new york cbs east,https://v9.thetvapp.to/hls/WCBSDT1/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+we tv,https://v9.thetvapp.to/hls/WeTVEast/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+wnbc new york nbc east,https://v15.thetvapp.to/hls/WNBCDT1/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
+wnyw new york fox east,https://v15.thetvapp.to/hls/WNYWDT1/index.m3u8?token=clNLU2dDNmpsUzhRMnYwUDdSVk1BS3phZjd2dmF6WjYyZk44TGZacA==
 moveOnJoy,#genre#
 MoveOnJoy,#genre#
 ABC (WOLO),http://fl1.moveonjoy.com/ABC_EAST/index.m3u8
@@ -316,224 +316,224 @@ Weather Channel,http://fl2.moveonjoy.com/THE_WEATHER_CHANNEL/index.m3u8
 WeTV,http://fl1.moveonjoy.com/WE_TV/index.m3u8
 YES Network,http://fl2.moveonjoy.com/YES_NETWORK/index.m3u8
 其他频道,#genre#
-4K乐享超清,http://222.209.122.86:4023/udp/239.93.0.43:5140
-4K超清,http://114.254.35.161:4021/rtp/239.3.1.249:8001
-4K超电影,http://222.209.122.86:4023/udp/239.93.1.156:5140
-BRTV体育休闲,http://114.254.35.161:4021/rtp/239.3.1.243:8000
-BRTV冬奥纪实,http://114.254.35.161:4021/#rtp/239.3.1.243:8000
-BRTV影视,http://114.254.35.161:4021/rtp/239.3.1.158:8000
-BRTV文艺,http://114.254.35.161:4021/rtp/239.3.1.242:8000
-BRTV新闻,http://114.254.35.161:4021/rtp/239.3.1.159:8000
-BRTV生活,http://114.254.35.161:4021/rtp/239.3.1.117:8000
-BRTV财经,http://114.254.35.161:4021/rtp/239.3.1.116:8000
-BRTV青年,http://114.254.35.161:4021/#rtp/239.3.1.118:8000
-BTV国际频道,http://114.254.35.161:4021/rtp/239.3.1.235:8000
-CDTV-1,http://222.209.122.86:4023/udp/239.93.0.16:5140
-CDTV-2,http://222.209.122.86:4023/udp/239.93.0.17:1239
-CDTV-3,http://222.209.122.86:4023/udp/239.93.0.18:1238
-CDTV-4,http://222.209.122.86:4023/udp/239.93.0.19:1250
-CDTV-5,http://222.209.122.86:4023/udp/239.93.1.231:5140
-CDTV-6,http://222.209.122.86:4023/udp/239.93.0.21:1251
-CDTV-8,http://222.209.122.86:4023/udp/239.93.0.22:1252
-CETV1,http://114.254.35.161:4021/rtp/239.3.1.57:8152
-CETV2,http://114.254.35.161:4021/rtp/239.3.1.54:4120
-CETV3,http://114.254.35.161:4021/rtp/239.3.1.55:4120
-CETV4,http://114.254.35.161:4021/rtp/239.3.1.56:4120
-CETV-1,http://222.209.122.86:4023/udp/239.93.1.111:5140
-CETV-2,http://222.209.122.86:4023/udp/239.93.0.113:5140
-CETV-4,http://222.209.122.86:4023/udp/239.93.0.50:5140
-CGTN 俄语,http://114.254.35.161:4021/rtp/239.3.1.220:4220
-CGTN 新闻,http://114.254.35.161:4021/rtp/239.3.1.215:4220
-CGTN 法语,http://114.254.35.161:4021/rtp/239.3.1.218:4220
-CGTN 西班牙语,http://114.254.35.161:4021/rtp/239.3.1.217:4220
-CGTN 记录,http://114.254.35.161:4021/rtp/239.3.1.216:4220
-CGTN 阿拉伯语,http://114.254.35.161:4021/rtp/239.3.1.219:4220
-CGTN法语,http://222.209.122.86:4023/udp/239.93.42.50:5140
-CGTN英语,http://222.209.122.86:4023/udp/239.93.0.104:5140
-CGTN西班牙语,http://222.209.122.86:4023/udp/239.93.42.49:5140
-SCTV-2,http://222.209.122.86:4023/udp/239.93.1.101:5140
-SCTV-3,http://222.209.122.86:4023/udp/239.93.1.102:5140
-SCTV-4,http://222.209.122.86:4023/udp/239.93.0.47:5140
-SCTV-5,http://222.209.122.86:4023/udp/239.93.0.166:5140
-SCTV-6,http://222.209.122.86:4023/udp/239.93.1.144:5140
-SCTV-7,http://222.209.122.86:4023/udp/239.93.0.219:5140
-i成都,http://222.209.122.86:4023/udp/239.93.1.104:1234
-上海纪实,http://222.209.122.86:4023/udp/239.93.1.137:5140
-东方财经,http://222.209.122.86:4023/udp/239.93.1.165:5140
-中国交通,http://114.254.35.161:4021/rtp/239.3.1.188:8001
-中国体育1,http://222.209.122.86:4023/udp/239.93.42.25:5140
-中国体育2,http://222.209.122.86:4023/udp/239.93.42.26:5140
-中国体育3,http://222.209.122.86:4023/udp/239.93.42.27:5140
-云演艺宣传,http://222.209.122.86:4023/udp/239.93.42.60:5140
-亲子趣学4K,http://222.209.122.86:4023/udp/239.93.1.191:5140
-传奇,http://222.209.122.86:4023/udp/239.93.0.235:1282
-体育赛事,http://114.254.35.161:4021/rtp/239.3.1.157:8176
-先锋乒羽,http://222.209.122.86:4023/udp/239.93.42.56:5140
-光影,http://114.254.35.161:4021/rtp/239.3.1.84:4120
-全球大片,http://222.209.122.86:4023/udp/239.93.0.105:5140
-军事,http://114.254.35.161:4021/rtp/239.3.1.76:4120
-军旅剧场,http://114.254.35.161:4021/rtp/239.3.1.68:4120
-创新及人才文化节,http://222.209.122.86:4023/udp/239.93.42.59:5140
-动作影院,http://114.254.35.161:4021/rtp/239.3.1.92:4120
-华语影院,http://222.209.122.86:4023/udp/239.93.0.138:5140
-古装剧场,http://114.254.35.161:4021/rtp/239.3.1.69:4120
-台球,http://114.254.35.161:4021/rtp/239.3.1.85:4120
-喜剧影院,http://114.254.35.161:4021/rtp/239.3.1.91:4120
-四川乡村,http://222.209.122.86:4023/udp/239.93.0.52:5140
-四川公共乡村,http://222.209.122.86:4023/udp/239.93.0.52:5140
-四川影视文艺,http://222.209.122.86:4023/udp/239.93.0.166:5140
-四川文化旅游,http://222.209.122.86:4023/udp/239.93.1.101:5140
-四川新闻,http://222.209.122.86:4023/udp/239.93.0.47:5140
-四川经济,http://222.209.122.86:4023/udp/239.93.1.102:5140
-国学,http://114.254.35.161:4021/rtp/239.3.1.77:4120
-地理,http://114.254.35.161:4021/rtp/239.3.1.71:4120
-城市剧场,http://114.254.35.161:4021/rtp/239.3.1.67:4120
-墨宝,http://114.254.35.161:4021/rtp/239.3.1.83:4120
-大健康,http://114.254.35.161:4021/rtp/239.3.1.251:8001
-大爱四川,http://222.209.122.86:4023/udp/239.93.1.110:5140
-大爱旅游,http://222.209.122.86:4023/udp/239.93.42.70:5140
-大爱时尚,http://222.209.122.86:4023/udp/239.93.42.72:5140
-大爱生活,http://222.209.122.86:4023/udp/239.93.42.71:5140
-天元围棋,http://222.209.122.86:4023/udp/239.93.42.55:5140
-好学生,http://114.254.35.161:4021/rtp/239.3.1.81:4120
-家庭影院,http://114.254.35.161:4021/rtp/239.3.1.93:4120
-家政频道,http://222.209.122.86:4023/udp/239.93.42.48:5140
-密云电视台,http://114.254.35.161:4021/rtp/239.3.1.154:8001
-导视,http://222.209.122.86:4023/udp/239.93.0.129:5140
-峨眉电影,http://222.209.122.86:4023/udp/239.93.1.54:5140
-幸福剧场,http://114.254.35.161:4021/#rtp/239.3.1.112:8001
-幸福娱乐,http://114.254.35.161:4021/#rtp/239.3.1.113:8001
-延庆电视台,http://114.254.35.161:4021/rtp/239.3.1.187:8001
-快乐垂钓,http://114.254.35.161:4021/rtp/239.3.1.164:8001
-戏曲,http://114.254.35.161:4021/rtp/239.3.1.78:4120
-成都体育,http://222.209.122.86:4023/udp/239.93.0.224:1281
-房山电视台,http://114.254.35.161:4021/rtp/239.3.1.96:8001
-收视导视,http://222.209.122.86:4023/udp/239.93.1.39:5140
-收视指南,http://114.254.35.161:4021/rtp/239.3.1.193:8012
-早教,http://114.254.35.161:4021/rtp/239.3.1.79:4120
-星光院线,http://222.209.122.86:4023/udp/239.93.0.139:5140
-星影,http://114.254.35.161:4021/rtp/239.3.1.94:4120
-朝阳融媒,http://114.254.35.161:4021/rtp/239.3.1.163:8001
-来钓鱼吧,http://222.209.122.86:4023/udp/239.93.42.8:5140
-武侠剧场,http://114.254.35.161:4021/rtp/239.3.1.90:4120
-武术,http://114.254.35.161:4021/rtp/239.3.1.87:4120
-每日影院,http://114.254.35.161:4021/#rtp/239.3.1.111:8001
-求索频道,http://222.209.122.86:4023/udp/239.93.42.24:5140
-汽摩,http://222.209.122.86:4023/udp/239.93.0.62:5140
-汽车频道,http://222.209.122.86:4023/udp/239.93.0.117:1292
-津津悦读4K,http://222.209.122.86:4023/udp/239.93.1.197:5140
-淘剧场,http://114.254.35.161:4021/rtp/239.3.1.95:8001
-淘娱乐,http://114.254.35.161:4021/rtp/239.3.1.100:8001
-淘电影,http://114.254.35.161:4021/rtp/239.3.1.250:8001
-淘精彩,http://114.254.35.161:4021/rtp/239.3.1.178:8001
-港剧风云,http://222.209.122.86:4023/udp/239.93.0.143:5140
-游戏风云,http://222.209.122.86:4023/udp/239.93.0.136:5140
-热播剧场,http://114.254.35.161:4021/rtp/239.3.1.194:9020
-热血剧场,http://222.209.122.86:4023/udp/239.93.1.198:5140
-热门剧场,http://222.209.122.86:4023/udp/239.93.0.140:5140
-热门央视,http://222.209.122.86:4023/udp/239.93.1.33:5140
-热门央视-体验,http://222.209.122.86:4023/udp/239.93.1.47:5140
-热门本地,http://222.209.122.86:4023/udp/239.93.1.35:5140
-热门本地-体验,http://222.209.122.86:4023/udp/239.93.1.53:5140
-热门综艺,http://222.209.122.86:4023/udp/239.93.0.151:5140
-熊猫24小时,http://222.209.122.86:4023/udp/239.93.1.178:5140
-熊猫体娱,http://222.209.122.86:4023/udp/239.93.0.94:5140
-熊猫影院,http://222.209.122.86:4023/udp/239.93.0.214:5140
-熊猫新闻,http://222.209.122.86:4023/udp/239.93.1.112:5140
-熊猫爱生活,http://222.209.122.86:4023/udp/239.93.1.190:5140
-熊猫频道,http://222.209.122.86:4023/udp/239.93.0.211:9148
-爱上4K,http://114.254.35.161:4021/rtp/239.3.1.236:2000
-爱上4K 17M2160,http://222.209.122.86:4023/udp/239.93.1.113:5140
-爱体育,http://222.209.122.86:4023/udp/239.93.0.135:9008
-爱喜剧,http://222.209.122.86:4023/udp/239.93.42.9:5140
-爱奇谈,http://222.209.122.86:4023/udp/239.93.42.22:5140
-爱宠宠物,http://222.209.122.86:4023/udp/239.93.42.32:5140
-爱幼教,http://222.209.122.86:4023/udp/239.93.42.17:5140
-爱怀旧,http://222.209.122.86:4023/udp/239.93.42.21:5140
-爱悬疑,http://222.209.122.86:4023/udp/239.93.42.12:5140
-爱玩具,http://222.209.122.86:4023/udp/239.93.42.18:5140
-爱生活,http://114.254.35.161:4021/rtp/239.3.1.86:4120
-爱电竞,http://222.209.122.86:4023/udp/239.93.42.19:5140
-爱科幻,http://222.209.122.86:4023/udp/239.93.42.10:5140
-爱经典,http://222.209.122.86:4023/udp/239.93.42.13:5140
-爱谍战,http://222.209.122.86:4023/udp/239.93.42.14:5140
-爱赛车,http://222.209.122.86:4023/udp/239.93.42.20:5140
-爱都市,http://222.209.122.86:4023/udp/239.93.42.15:5140
-爱院线,http://222.209.122.86:4023/udp/239.93.42.11:5140
-爱青春,http://222.209.122.86:4023/udp/239.93.42.16:5140
-环球旅游,http://222.209.122.86:4023/udp/239.93.42.31:5140
-生活时尚,http://222.209.122.86:4023/udp/239.93.0.106:5140
-电信导视3,http://222.209.122.86:4023/udp/239.93.0.110:5140
-电竞天堂,http://222.209.122.86:4023/udp/239.93.1.135:5140
-百姓健康,http://222.209.122.86:4023/udp/239.93.42.35:5140
-直播室1,http://222.209.122.86:4023/udp/239.93.1.180:5140
-直播室2,http://222.209.122.86:4023/udp/239.93.1.181:5140
-直播室3,http://222.209.122.86:4023/udp/239.93.1.182:5140
-直播室4,http://222.209.122.86:4023/udp/239.93.1.183:5140
-直播室5,http://222.209.122.86:4023/udp/239.93.1.184:5140
-直播室6,http://222.209.122.86:4023/udp/239.93.1.185:5140
-直播室7,http://222.209.122.86:4023/udp/239.93.1.186:5140
-直播室8,http://222.209.122.86:4023/udp/239.93.1.187:5140
-看电影,http://222.209.122.86:4023/udp/239.93.42.47:5140
-睛彩四川,http://222.209.122.86:4023/udp/239.93.0.126:5140
-睛彩广场舞,http://114.254.35.161:4021/rtp/239.3.1.128:8001
-睛彩竞技,http://114.254.35.161:4021/rtp/239.3.1.125:8001
-睛彩篮球,http://114.254.35.161:4021/rtp/239.3.1.126:8001
-睛彩羽毛球,http://114.254.35.161:4021/rtp/239.3.1.127:8001
-精彩推荐,http://222.209.122.86:4023/udp/239.93.1.5:5140
-红原日干乔,http://222.209.122.86:4023/udp/239.93.0.178:5140
-红原月亮湾,http://222.209.122.86:4023/udp/239.93.0.209:5140
-红色经典,http://222.209.122.86:4023/udp/239.93.1.176:5140
-纪实人文,http://114.254.35.161:4021/rtp/239.3.1.212:8060
-经典电影,http://114.254.35.161:4021/rtp/239.3.1.195:9024
-绚影4K,http://222.209.122.86:4023/udp/239.93.42.33:5140
-综艺咖秀,http://222.209.122.86:4023/udp/239.93.1.175:5140
-美人,http://114.254.35.161:4021/rtp/239.3.1.73:4120
-美妆,http://114.254.35.161:4021/rtp/239.3.1.72:4120
-股评汇,http://222.209.122.86:4023/udp/239.93.0.141:5140
-茶频道,http://114.254.35.161:4021/rtp/239.3.1.165:8001
-萌宠TV,http://114.254.35.161:4021/rtp/239.3.1.102:8001
-蓉城先锋,http://222.209.122.86:4023/udp/239.93.0.91:2101
-解密,http://114.254.35.161:4021/rtp/239.3.1.75:4120
-谍战剧场,http://222.209.122.86:4023/udp/239.93.0.95:5140
-财富天下,http://114.254.35.161:4021/rtp/239.3.1.53:9136
-资讯新干线,http://222.209.122.86:4023/udp/239.93.0.236:1283
-足球,http://114.254.35.161:4021/rtp/239.3.1.89:4120
-通州融媒,http://114.254.35.161:4021/rtp/239.3.1.221:8001
-都市剧场,http://222.209.122.86:4023/udp/239.93.42.30:5140
-金鹰纪实,http://114.254.35.161:4021/rtp/239.3.1.58:8156
-鉴赏,http://114.254.35.161:4021/rtp/239.3.1.82:4120
-陕西农林,http://222.209.122.86:4023/udp/239.93.0.100:5140
-雅克音乐节宣传,http://222.209.122.86:4023/udp/239.93.42.68:5140
-雅克音乐节直播,http://222.209.122.86:4023/udp/239.93.42.69:5140
-音乐现场,http://114.254.35.161:4021/rtp/239.3.1.70:4120
-风尚生活,http://114.254.35.161:4021/#rtp/239.3.1.114:8001
-高网,http://114.254.35.161:4021/rtp/239.3.1.88:4120
-魅力时尚,http://114.254.35.161:4021/rtp/239.3.1.196:9012
-麻辣体育,http://222.209.122.86:4023/udp/239.93.42.2:5140
+4K乐享超清,http://171.213.139.49:4022/udp/239.93.0.43:5140
+4K超清,http://123.117.36.163:4001/rtp/239.3.1.249:8001
+4K超电影,http://171.213.139.49:4022/udp/239.93.1.156:5140
+BRTV体育休闲,http://123.117.36.163:4001/rtp/239.3.1.243:8000
+BRTV冬奥纪实,http://123.117.36.163:4001/#rtp/239.3.1.243:8000
+BRTV影视,http://123.117.36.163:4001/rtp/239.3.1.158:8000
+BRTV文艺,http://123.117.36.163:4001/rtp/239.3.1.242:8000
+BRTV新闻,http://123.117.36.163:4001/rtp/239.3.1.159:8000
+BRTV生活,http://123.117.36.163:4001/rtp/239.3.1.117:8000
+BRTV财经,http://123.117.36.163:4001/rtp/239.3.1.116:8000
+BRTV青年,http://123.117.36.163:4001/#rtp/239.3.1.118:8000
+BTV国际频道,http://123.117.36.163:4001/rtp/239.3.1.235:8000
+CDTV-1,http://171.213.139.49:4022/udp/239.93.0.16:5140
+CDTV-2,http://171.213.139.49:4022/udp/239.93.0.17:1239
+CDTV-3,http://171.213.139.49:4022/udp/239.93.0.18:1238
+CDTV-4,http://171.213.139.49:4022/udp/239.93.0.19:1250
+CDTV-5,http://171.213.139.49:4022/udp/239.93.1.231:5140
+CDTV-6,http://171.213.139.49:4022/udp/239.93.0.21:1251
+CDTV-8,http://171.213.139.49:4022/udp/239.93.0.22:1252
+CETV1,http://123.117.36.163:4001/rtp/239.3.1.57:8152
+CETV2,http://123.117.36.163:4001/rtp/239.3.1.54:4120
+CETV3,http://123.117.36.163:4001/rtp/239.3.1.55:4120
+CETV4,http://123.117.36.163:4001/rtp/239.3.1.56:4120
+CETV-1,http://171.213.139.49:4022/udp/239.93.1.111:5140
+CETV-2,http://171.213.139.49:4022/udp/239.93.0.113:5140
+CETV-4,http://171.213.139.49:4022/udp/239.93.0.50:5140
+CGTN 俄语,http://123.117.36.163:4001/rtp/239.3.1.220:4220
+CGTN 新闻,http://123.117.36.163:4001/rtp/239.3.1.215:4220
+CGTN 法语,http://123.117.36.163:4001/rtp/239.3.1.218:4220
+CGTN 西班牙语,http://123.117.36.163:4001/rtp/239.3.1.217:4220
+CGTN 记录,http://123.117.36.163:4001/rtp/239.3.1.216:4220
+CGTN 阿拉伯语,http://123.117.36.163:4001/rtp/239.3.1.219:4220
+CGTN法语,http://171.213.139.49:4022/udp/239.93.42.50:5140
+CGTN英语,http://171.213.139.49:4022/udp/239.93.0.104:5140
+CGTN西班牙语,http://171.213.139.49:4022/udp/239.93.42.49:5140
+SCTV-2,http://171.213.139.49:4022/udp/239.93.1.101:5140
+SCTV-3,http://171.213.139.49:4022/udp/239.93.1.102:5140
+SCTV-4,http://171.213.139.49:4022/udp/239.93.0.47:5140
+SCTV-5,http://171.213.139.49:4022/udp/239.93.0.166:5140
+SCTV-6,http://171.213.139.49:4022/udp/239.93.1.144:5140
+SCTV-7,http://171.213.139.49:4022/udp/239.93.0.219:5140
+i成都,http://171.213.139.49:4022/udp/239.93.1.104:1234
+上海纪实,http://171.213.139.49:4022/udp/239.93.1.137:5140
+东方财经,http://171.213.139.49:4022/udp/239.93.1.165:5140
+中国交通,http://123.117.36.163:4001/rtp/239.3.1.188:8001
+中国体育1,http://171.213.139.49:4022/udp/239.93.42.25:5140
+中国体育2,http://171.213.139.49:4022/udp/239.93.42.26:5140
+中国体育3,http://171.213.139.49:4022/udp/239.93.42.27:5140
+云演艺宣传,http://171.213.139.49:4022/udp/239.93.42.60:5140
+亲子趣学4K,http://171.213.139.49:4022/udp/239.93.1.191:5140
+传奇,http://171.213.139.49:4022/udp/239.93.0.235:1282
+体育赛事,http://123.117.36.163:4001/rtp/239.3.1.157:8176
+先锋乒羽,http://171.213.139.49:4022/udp/239.93.42.56:5140
+光影,http://123.117.36.163:4001/rtp/239.3.1.84:4120
+全球大片,http://171.213.139.49:4022/udp/239.93.0.105:5140
+军事,http://123.117.36.163:4001/rtp/239.3.1.76:4120
+军旅剧场,http://123.117.36.163:4001/rtp/239.3.1.68:4120
+创新及人才文化节,http://171.213.139.49:4022/udp/239.93.42.59:5140
+动作影院,http://123.117.36.163:4001/rtp/239.3.1.92:4120
+华语影院,http://171.213.139.49:4022/udp/239.93.0.138:5140
+古装剧场,http://123.117.36.163:4001/rtp/239.3.1.69:4120
+台球,http://123.117.36.163:4001/rtp/239.3.1.85:4120
+喜剧影院,http://123.117.36.163:4001/rtp/239.3.1.91:4120
+四川乡村,http://171.213.139.49:4022/udp/239.93.0.52:5140
+四川公共乡村,http://171.213.139.49:4022/udp/239.93.0.52:5140
+四川影视文艺,http://171.213.139.49:4022/udp/239.93.0.166:5140
+四川文化旅游,http://171.213.139.49:4022/udp/239.93.1.101:5140
+四川新闻,http://171.213.139.49:4022/udp/239.93.0.47:5140
+四川经济,http://171.213.139.49:4022/udp/239.93.1.102:5140
+国学,http://123.117.36.163:4001/rtp/239.3.1.77:4120
+地理,http://123.117.36.163:4001/rtp/239.3.1.71:4120
+城市剧场,http://123.117.36.163:4001/rtp/239.3.1.67:4120
+墨宝,http://123.117.36.163:4001/rtp/239.3.1.83:4120
+大健康,http://123.117.36.163:4001/rtp/239.3.1.251:8001
+大爱四川,http://171.213.139.49:4022/udp/239.93.1.110:5140
+大爱旅游,http://171.213.139.49:4022/udp/239.93.42.70:5140
+大爱时尚,http://171.213.139.49:4022/udp/239.93.42.72:5140
+大爱生活,http://171.213.139.49:4022/udp/239.93.42.71:5140
+天元围棋,http://171.213.139.49:4022/udp/239.93.42.55:5140
+好学生,http://123.117.36.163:4001/rtp/239.3.1.81:4120
+家庭影院,http://123.117.36.163:4001/rtp/239.3.1.93:4120
+家政频道,http://171.213.139.49:4022/udp/239.93.42.48:5140
+密云电视台,http://123.117.36.163:4001/rtp/239.3.1.154:8001
+导视,http://171.213.139.49:4022/udp/239.93.0.129:5140
+峨眉电影,http://171.213.139.49:4022/udp/239.93.1.54:5140
+幸福剧场,http://123.117.36.163:4001/#rtp/239.3.1.112:8001
+幸福娱乐,http://123.117.36.163:4001/#rtp/239.3.1.113:8001
+延庆电视台,http://123.117.36.163:4001/rtp/239.3.1.187:8001
+快乐垂钓,http://123.117.36.163:4001/rtp/239.3.1.164:8001
+戏曲,http://123.117.36.163:4001/rtp/239.3.1.78:4120
+成都体育,http://171.213.139.49:4022/udp/239.93.0.224:1281
+房山电视台,http://123.117.36.163:4001/rtp/239.3.1.96:8001
+收视导视,http://171.213.139.49:4022/udp/239.93.1.39:5140
+收视指南,http://123.117.36.163:4001/rtp/239.3.1.193:8012
+早教,http://123.117.36.163:4001/rtp/239.3.1.79:4120
+星光院线,http://171.213.139.49:4022/udp/239.93.0.139:5140
+星影,http://123.117.36.163:4001/rtp/239.3.1.94:4120
+朝阳融媒,http://123.117.36.163:4001/rtp/239.3.1.163:8001
+来钓鱼吧,http://171.213.139.49:4022/udp/239.93.42.8:5140
+武侠剧场,http://123.117.36.163:4001/rtp/239.3.1.90:4120
+武术,http://123.117.36.163:4001/rtp/239.3.1.87:4120
+每日影院,http://123.117.36.163:4001/#rtp/239.3.1.111:8001
+求索频道,http://171.213.139.49:4022/udp/239.93.42.24:5140
+汽摩,http://171.213.139.49:4022/udp/239.93.0.62:5140
+汽车频道,http://171.213.139.49:4022/udp/239.93.0.117:1292
+津津悦读4K,http://171.213.139.49:4022/udp/239.93.1.197:5140
+淘剧场,http://123.117.36.163:4001/rtp/239.3.1.95:8001
+淘娱乐,http://123.117.36.163:4001/rtp/239.3.1.100:8001
+淘电影,http://123.117.36.163:4001/rtp/239.3.1.250:8001
+淘精彩,http://123.117.36.163:4001/rtp/239.3.1.178:8001
+港剧风云,http://171.213.139.49:4022/udp/239.93.0.143:5140
+游戏风云,http://171.213.139.49:4022/udp/239.93.0.136:5140
+热播剧场,http://123.117.36.163:4001/rtp/239.3.1.194:9020
+热血剧场,http://171.213.139.49:4022/udp/239.93.1.198:5140
+热门剧场,http://171.213.139.49:4022/udp/239.93.0.140:5140
+热门央视,http://171.213.139.49:4022/udp/239.93.1.33:5140
+热门央视-体验,http://171.213.139.49:4022/udp/239.93.1.47:5140
+热门本地,http://171.213.139.49:4022/udp/239.93.1.35:5140
+热门本地-体验,http://171.213.139.49:4022/udp/239.93.1.53:5140
+热门综艺,http://171.213.139.49:4022/udp/239.93.0.151:5140
+熊猫24小时,http://171.213.139.49:4022/udp/239.93.1.178:5140
+熊猫体娱,http://171.213.139.49:4022/udp/239.93.0.94:5140
+熊猫影院,http://171.213.139.49:4022/udp/239.93.0.214:5140
+熊猫新闻,http://171.213.139.49:4022/udp/239.93.1.112:5140
+熊猫爱生活,http://171.213.139.49:4022/udp/239.93.1.190:5140
+熊猫频道,http://171.213.139.49:4022/udp/239.93.0.211:9148
+爱上4K,http://123.117.36.163:4001/rtp/239.3.1.236:2000
+爱上4K 17M2160,http://171.213.139.49:4022/udp/239.93.1.113:5140
+爱体育,http://171.213.139.49:4022/udp/239.93.0.135:9008
+爱喜剧,http://171.213.139.49:4022/udp/239.93.42.9:5140
+爱奇谈,http://171.213.139.49:4022/udp/239.93.42.22:5140
+爱宠宠物,http://171.213.139.49:4022/udp/239.93.42.32:5140
+爱幼教,http://171.213.139.49:4022/udp/239.93.42.17:5140
+爱怀旧,http://171.213.139.49:4022/udp/239.93.42.21:5140
+爱悬疑,http://171.213.139.49:4022/udp/239.93.42.12:5140
+爱玩具,http://171.213.139.49:4022/udp/239.93.42.18:5140
+爱生活,http://123.117.36.163:4001/rtp/239.3.1.86:4120
+爱电竞,http://171.213.139.49:4022/udp/239.93.42.19:5140
+爱科幻,http://171.213.139.49:4022/udp/239.93.42.10:5140
+爱经典,http://171.213.139.49:4022/udp/239.93.42.13:5140
+爱谍战,http://171.213.139.49:4022/udp/239.93.42.14:5140
+爱赛车,http://171.213.139.49:4022/udp/239.93.42.20:5140
+爱都市,http://171.213.139.49:4022/udp/239.93.42.15:5140
+爱院线,http://171.213.139.49:4022/udp/239.93.42.11:5140
+爱青春,http://171.213.139.49:4022/udp/239.93.42.16:5140
+环球旅游,http://171.213.139.49:4022/udp/239.93.42.31:5140
+生活时尚,http://171.213.139.49:4022/udp/239.93.0.106:5140
+电信导视3,http://171.213.139.49:4022/udp/239.93.0.110:5140
+电竞天堂,http://171.213.139.49:4022/udp/239.93.1.135:5140
+百姓健康,http://171.213.139.49:4022/udp/239.93.42.35:5140
+直播室1,http://171.213.139.49:4022/udp/239.93.1.180:5140
+直播室2,http://171.213.139.49:4022/udp/239.93.1.181:5140
+直播室3,http://171.213.139.49:4022/udp/239.93.1.182:5140
+直播室4,http://171.213.139.49:4022/udp/239.93.1.183:5140
+直播室5,http://171.213.139.49:4022/udp/239.93.1.184:5140
+直播室6,http://171.213.139.49:4022/udp/239.93.1.185:5140
+直播室7,http://171.213.139.49:4022/udp/239.93.1.186:5140
+直播室8,http://171.213.139.49:4022/udp/239.93.1.187:5140
+看电影,http://171.213.139.49:4022/udp/239.93.42.47:5140
+睛彩四川,http://171.213.139.49:4022/udp/239.93.0.126:5140
+睛彩广场舞,http://123.117.36.163:4001/rtp/239.3.1.128:8001
+睛彩竞技,http://123.117.36.163:4001/rtp/239.3.1.125:8001
+睛彩篮球,http://123.117.36.163:4001/rtp/239.3.1.126:8001
+睛彩羽毛球,http://123.117.36.163:4001/rtp/239.3.1.127:8001
+精彩推荐,http://171.213.139.49:4022/udp/239.93.1.5:5140
+红原日干乔,http://171.213.139.49:4022/udp/239.93.0.178:5140
+红原月亮湾,http://171.213.139.49:4022/udp/239.93.0.209:5140
+红色经典,http://171.213.139.49:4022/udp/239.93.1.176:5140
+纪实人文,http://123.117.36.163:4001/rtp/239.3.1.212:8060
+经典电影,http://123.117.36.163:4001/rtp/239.3.1.195:9024
+绚影4K,http://171.213.139.49:4022/udp/239.93.42.33:5140
+综艺咖秀,http://171.213.139.49:4022/udp/239.93.1.175:5140
+美人,http://123.117.36.163:4001/rtp/239.3.1.73:4120
+美妆,http://123.117.36.163:4001/rtp/239.3.1.72:4120
+股评汇,http://171.213.139.49:4022/udp/239.93.0.141:5140
+茶频道,http://123.117.36.163:4001/rtp/239.3.1.165:8001
+萌宠TV,http://123.117.36.163:4001/rtp/239.3.1.102:8001
+蓉城先锋,http://171.213.139.49:4022/udp/239.93.0.91:2101
+解密,http://123.117.36.163:4001/rtp/239.3.1.75:4120
+谍战剧场,http://171.213.139.49:4022/udp/239.93.0.95:5140
+财富天下,http://123.117.36.163:4001/rtp/239.3.1.53:9136
+资讯新干线,http://171.213.139.49:4022/udp/239.93.0.236:1283
+足球,http://123.117.36.163:4001/rtp/239.3.1.89:4120
+通州融媒,http://123.117.36.163:4001/rtp/239.3.1.221:8001
+都市剧场,http://171.213.139.49:4022/udp/239.93.42.30:5140
+金鹰纪实,http://123.117.36.163:4001/rtp/239.3.1.58:8156
+鉴赏,http://123.117.36.163:4001/rtp/239.3.1.82:4120
+陕西农林,http://171.213.139.49:4022/udp/239.93.0.100:5140
+雅克音乐节宣传,http://171.213.139.49:4022/udp/239.93.42.68:5140
+雅克音乐节直播,http://171.213.139.49:4022/udp/239.93.42.69:5140
+音乐现场,http://123.117.36.163:4001/rtp/239.3.1.70:4120
+风尚生活,http://123.117.36.163:4001/#rtp/239.3.1.114:8001
+高网,http://123.117.36.163:4001/rtp/239.3.1.88:4120
+魅力时尚,http://123.117.36.163:4001/rtp/239.3.1.196:9012
+麻辣体育,http://171.213.139.49:4022/udp/239.93.42.2:5140
 教育,#genre#
-BRTV纪实科教,http://114.254.35.161:4021/rtp/239.3.1.115:8000
-SCTV-科教,http://222.209.122.86:4023/udp/239.93.42.44:5140
-乐龄学堂,http://222.209.122.86:4023/udp/239.93.1.179:5140
-山东教育,http://114.254.35.161:4021/rtp/239.3.1.52:4120
-山东教育卫视,http://222.209.122.86:4023/udp/239.93.1.196:5140
+BRTV纪实科教,http://123.117.36.163:4001/rtp/239.3.1.115:8000
+SCTV-科教,http://171.213.139.49:4022/udp/239.93.42.44:5140
+乐龄学堂,http://171.213.139.49:4022/udp/239.93.1.179:5140
+山东教育,http://123.117.36.163:4001/rtp/239.3.1.52:4120
+山东教育卫视,http://171.213.139.49:4022/udp/239.93.1.196:5140
 动画,#genre#
-BRTV卡酷少儿,http://114.254.35.161:4021/rtp/239.3.1.189:8000
-CCTV-少儿,http://222.209.122.86:4023/udp/239.93.1.29:6000
-中录动漫4K,http://222.209.122.86:4023/udp/239.93.1.188:5140
-优漫卡通,http://222.209.122.86:4023/udp/239.93.0.251:5140
-动画,http://114.254.35.161:4021/rtp/239.3.1.80:4120
-动画番剧,http://222.209.122.86:4023/udp/239.93.1.177:5140
-卡酷动画,http://222.209.122.86:4023/udp/239.93.0.208:5140
-嘉佳卡通,http://114.254.35.161:4021/rtp/239.3.1.147:9268
-四川妇女儿童,http://222.209.122.86:4023/udp/239.93.0.219:5140
-宝宝动画,http://222.209.122.86:4023/udp/239.93.0.147:5140
-少儿动画,http://114.254.35.161:4021/rtp/239.3.1.199:9000
-少儿天地,http://222.209.122.86:4023/udp/239.93.42.34:5140
-淘Baby,http://114.254.35.161:4021/rtp/239.3.1.238:8001
-炫动卡通,http://222.209.122.86:4023/udp/239.93.0.173:5140
-熊猫少儿,http://222.209.122.86:4023/udp/239.93.1.189:5140
-爱动漫,http://222.209.122.86:4023/udp/239.93.42.23:5140
-金熊猫卡通,http://222.209.122.86:4023/udp/239.93.1.172:5140
-金鹰卡通,http://114.254.35.161:4021/rtp/239.3.1.51:9252
-青春动漫,http://222.209.122.86:4023/udp/239.93.0.146:5140
+BRTV卡酷少儿,http://123.117.36.163:4001/rtp/239.3.1.189:8000
+CCTV-少儿,http://171.213.139.49:4022/udp/239.93.1.29:6000
+中录动漫4K,http://171.213.139.49:4022/udp/239.93.1.188:5140
+优漫卡通,http://171.213.139.49:4022/udp/239.93.0.251:5140
+动画,http://123.117.36.163:4001/rtp/239.3.1.80:4120
+动画番剧,http://171.213.139.49:4022/udp/239.93.1.177:5140
+卡酷动画,http://171.213.139.49:4022/udp/239.93.0.208:5140
+嘉佳卡通,http://123.117.36.163:4001/rtp/239.3.1.147:9268
+四川妇女儿童,http://171.213.139.49:4022/udp/239.93.0.219:5140
+宝宝动画,http://171.213.139.49:4022/udp/239.93.0.147:5140
+少儿动画,http://123.117.36.163:4001/rtp/239.3.1.199:9000
+少儿天地,http://171.213.139.49:4022/udp/239.93.42.34:5140
+淘Baby,http://123.117.36.163:4001/rtp/239.3.1.238:8001
+炫动卡通,http://171.213.139.49:4022/udp/239.93.0.173:5140
+熊猫少儿,http://171.213.139.49:4022/udp/239.93.1.189:5140
+爱动漫,http://171.213.139.49:4022/udp/239.93.42.23:5140
+金熊猫卡通,http://171.213.139.49:4022/udp/239.93.1.172:5140
+金鹰卡通,http://123.117.36.163:4001/rtp/239.3.1.51:9252
+青春动漫,http://171.213.139.49:4022/udp/239.93.0.146:5140
