@@ -38,7 +38,7 @@ grep -v "^#" $hosts_file >> $temp_file 2>/dev/null || :
 echo "# Timestamp: $(date)" > $hosts_file
 
 # 将临时文件内容写回原文件
-cat $temp_file >》 $hosts_file
+cat $temp_file >> $hosts_file
 
 # 删除临时文件
 rm $temp_file
