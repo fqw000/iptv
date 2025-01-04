@@ -15,25 +15,8 @@ jobs:
 
     - name: Run shell script
       run: |
-        # 将脚本内容写入 generate_hosts.sh 文件
-        echo '#!/bin/bash
-        domains=("cache.ott.ystenlive.itv.cmvideo.cn" "cache.ott.bestlive.itv.cmvideo.cn" "cache.ott.wasulive.itv.cmvideo.cn" "cache.ott.fifalive.itv.cmvideo.cn" "cache.ott.hnbblive.itv.cmvideo.cn")
-        hosts_file_content=""
-        for domain in "${domains[@]}"; do
-          response=$(curl -s "https://site.ip138.com/${domain}/")
-          ips=$(echo "$response" | grep -oP "(?<=<a href="/)[^/]*(?=/" target="_blank">)" | grep -v "^1\.1\.")
-          for ip in $ips; do
-            hosts_file_content+="$ip $domain\n"
-          done
-        done
-        echo -e "$hosts_file_content" > hosts
-        echo "Hosts file generated successfully:"
-        cat hosts' > generate_hosts.sh
-
-        # 给脚本添加执行权限并运行
-        chmod +x generate_hosts.sh
-        ./generate_hosts.sh
-
+        bash hostsitv.sh
+        
     - name: Update Results
       run: |
         cd $GITHUB_WORKSPACE
@@ -45,5 +28,5 @@ jobs:
     - name: Commit changes
       uses: stefanzweifel/git-auto-commit-action@v4
       with:
-        commit_message: "Update iptvhosts"
+        commit_message: "Update hostsitv"
         branch: main  # Commit to the main branch
