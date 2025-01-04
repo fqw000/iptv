@@ -15,7 +15,7 @@ jobs:
 
     - name: Run shell script
       run: |
-        bash hostsitv.sh
+        bash ./itvhosts/hostsitv.sh
         
     - name: Update Results
       run: |
