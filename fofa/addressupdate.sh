@@ -248,7 +248,7 @@ fi
 
 # domestic.txt频道处理
 
-if grep -q "http" domestic.txt; then
+if grep -q "http" domestic.txt && [ -s domestic.txt ]; then
     grep -vP '购|購物|单音轨|画中画|购物|测试|精选|#genre#|https?-' domestic.txt | sed 's/CCTV\([^-]\)/CCTV-\1/g' | sed -E 's/[[:space:]]*(高清|HD|\[高清\]|\[超清\]|\[HDR\])//g' | awk -F, '!seen[$1]++' | sort -t, -k1,1 -V >tmp.list
 
     # 异常处理
@@ -290,6 +290,8 @@ else
     echo “无有效文件，不执行更新”
     sed -i '1i  无有效文件，不执行更新！' msg.txt
 fi
+
+
 
 # bark通知
 # cat msg.txt
