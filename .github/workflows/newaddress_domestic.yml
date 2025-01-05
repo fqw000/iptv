@@ -37,5 +37,9 @@ jobs:
         git config --local user.name "GitHub Action"
         git add .
         git status
-        git commit -m "Update address in doemstic.txt "
-        git push
+        git commit -m "Update address in domestic.txt"
+        #  拉取远程仓库的最新更改，并合并到本地仓库
+        git pull --rebase origin main
+        # 推送本地更改到远程仓库
+        git push origin main
+
