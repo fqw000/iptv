@@ -13,7 +13,7 @@ domains=(
 speed_test() {
   local ip=$1
   local result
-  result=$(ping -c 1 -W 5 "$ip" | tail -1 | awk -F '/' '{print $5}')
+  result=$(ping -c 3 -W 5 "$ip" | tail -1 | awk -F '/' '{print $5}')
   if [ -z "$result" ]; then
     result=1000000  # 设置默认较高的时间
   fi
