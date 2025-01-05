@@ -2,9 +2,9 @@
 set -x
 # 使用fofa提取各省市组播源地址
 
-city_choice=(0)   # 执行全部
+# city_choice=(0)   # 执行全部
 
-# city_choice=(2 32) # 指定多个选项时使用
+city_choice=(2 32) # 指定多个选项时使用
 
 # 定义城市选项
 declare -A cities
