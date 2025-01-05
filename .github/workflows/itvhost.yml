@@ -15,7 +15,8 @@ jobs:
 
     - name: Run shell script
       run: |
-        bash ./itvhosts/ip138.sh
+        # bash ./itvhosts/ip138.sh
+        bash ./itvhosts/hosts.sh
         
     - name: Update Results
       run: |
