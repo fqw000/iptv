@@ -16,7 +16,9 @@ jobs:
     - name: Install dependencies
       run: |
         sudo apt-get update
-        sudo apt-get install -y speedtest-cli jq
+        sudo apt-get install -y jq
+        curl -s https://install.speedtest.net/app/cli/install.deb.sh | sudo bash
+        sudo apt-get install speedtest
 
     - name: Run Speedtest Script
       run: |
