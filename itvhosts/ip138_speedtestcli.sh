@@ -20,11 +20,12 @@ speed_test() {
 }
 
 # 创建hosts文件
-output_file="itvhosts"
+output_file="itvhosts/itvhosts"
 echo "#【openwrt】itv DNS Hosts file generated" > ${output_file}
 
 # 查找中国联通的服务器
 server_id=$(speedtest-cli --list | grep -i "China Unicom" | head -n 1 | awk '{print $1}')
+echo "$(speedtest-cli --list)"
 
 # 如果未找到中国联通服务器，则退出
 if [ -z "$server_id" ]; then
