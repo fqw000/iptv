@@ -27,8 +27,15 @@ jobs:
       run: |
         sudo apt-get update
         sudo apt-get install -y wget unzip
+        # 安装 Chrome 浏览器
         sudo apt-get install -y google-chrome-stable
-        wget -q https://chromedriver.storage.googleapis.com/$(wget -qO- https://chromedriver.storage.googleapis.com/LATEST_RELEASE)/chromedriver_linux64.zip
+        # 获取 Chrome 浏览器的版本号
+        CHROME_VERSION=$(google-chrome --version | awk '{print $3}' | cut -d '.' -f 1)
+        echo "Chrome version: $CHROME_VERSION"
+        # 下载与 Chrome 版本匹配的 ChromeDriver
+        DRIVER_VERSION=$(wget -qO- "https://chromedriver.storage.googleapis.com/LATEST_RELEASE_$CHROME_VERSION")
+        echo "ChromeDriver version: $DRIVER_VERSION"
+        wget -q "https://chromedriver.storage.googleapis.com/$DRIVER_VERSION/chromedriver_linux64.zip"
         unzip chromedriver_linux64.zip
         sudo mv chromedriver /usr/local/bin/
         rm chromedriver_linux64.zip
