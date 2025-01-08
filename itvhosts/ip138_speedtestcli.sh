@@ -20,7 +20,7 @@ speed_test() {
 }
 
 # 创建hosts文件
-output_file="iptvhost"
+output_file="itvhosts"
 echo "#【openwrt】itv DNS Hosts file generated" > ${output_file}
 
 # 查找中国联通的服务器
@@ -122,5 +122,5 @@ urlencode() {
 msg_urlencode=$(urlencode "$(cat ${output_file})")
 curl -s "https://api.day.app/X7a24UtJyBYFHt5Fma7jpP/github_actions/${msg_urlencode}?isArchive=1"
 
-#刷新dns,配置在openwrt时使用
+#刷新dns,配置openwrt时使用
 # /etc/init.d/dnsmasq restart
