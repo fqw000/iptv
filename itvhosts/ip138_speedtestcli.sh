@@ -38,7 +38,7 @@ for domain in "${domains[@]}"; do
   
   # 获取 IP 地址
   response=$(curl -s "https://site.ip138.com/domain/read.do?domain=${domain}" -H "User-Agent:Mozilla/5.0")
-  if [ $? -ne 0 ] || [ -z "$response" ]; then
+  if [ $? -ne 0 ] || [ -z "$response" ];then
     echo "Failed to fetch IPs for $domain or response is empty"
     continue
   fi
@@ -122,5 +122,5 @@ urlencode() {
 msg_urlencode=$(urlencode "$(cat ${output_file})")
 curl -s "https://api.day.app/X7a24UtJyBYFHt5Fma7jpP/github_actions/${msg_urlencode}?isArchive=1"
 
-#刷新dns,配置openwrt时使用
+# 刷新dns,配置openwrt时使用
 # /etc/init.d/dnsmasq restart
