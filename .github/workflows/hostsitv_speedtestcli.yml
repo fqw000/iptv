@@ -1,0 +1,38 @@
+name: process hostsitv_speedtestcli
+
+on:
+  schedule:
+    - cron: '0 */18 * * *'  # 每18小时运行一次
+  workflow_dispatch:
+
+jobs:
+  run-script:
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Checkout repository
+      uses: actions/checkout@v2
+    
+    - name: Install dependencies
+      run: |
+        sudo apt-get update
+        sudo apt-get install -y speedtest-cli jq
+
+    - name: Run Speedtest Script
+      run: |
+        chmod +x ./itvhosts/ip138_speedtestcli.sh
+        bash ./itvhosts/ip138_speedtestcli.sh
+        
+    - name: Update Results
+      run: |
+        cd $GITHUB_WORKSPACE
+        echo "Staging changes..."
+        git config --global user.email "action@github.com"
+        git config --global user.name "GitHub Action"
+        git add .
+
+    - name: Commit changes
+      uses: stefanzweifel/git-auto-commit-action@v4
+      with:
+        commit_message: "Update itvhosts"
+        branch: main  # Commit to the main branch
