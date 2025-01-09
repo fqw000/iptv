@@ -210,14 +210,14 @@ process_city() {
     echo "$template 已更新！"
     bash ../rtp2m3u.sh "$template"
     echo "$template m3u 已更新！"
-    cat "$template" >>domestic.txt
+    cat "$template" >>domestic_caches.txt
     updated_cities+=("$city")
     printf " %24s: %s\n" "${city}" "${ip1}" >> msg.txt
     # echo -e "${city}：${ip1}" >>msg.txt
 }
 
 # 初始化文件
-> domestic.txt
+> domestic_caches.txt          #不推荐直接对domestic.txt文件进行操作，当脚本没有提取到有效的ip时，本不应该对原有文件进行操作，这里却清空了原有文件。
 > msg.txt
 failed_cities=()
 updated_cities=()
@@ -240,15 +240,18 @@ else
             echo "选择无法匹配：请检查输入 $option。"
         fi
     done
-    
-    # 复制一个用来共享
-    cat ../multicastSource/BeiJing_unicom_145.m3u > ../rtp.m3u 2>/dev/null
-    
 fi
 
 # domestic.txt频道处理
 
 if grep -q "http" domestic.txt && [ -s domestic.txt ]; then
+
+    # 确保文件更新了以后，复制一个用来共享
+    cat ../multicastSource/BeiJing_unicom_145.m3u > ../rtp.m3u 2>/dev/null
+
+    # 对domestic.txt进行处理
+    cat domestic_caches.txt > domestic.txt
+    rm domestic_caches.txt
     grep -vP '购|購物|单音轨|画中画|购物|测试|精选|#genre#|https?-' domestic.txt | sed 's/CCTV\([^-]\)/CCTV-\1/g' | sed -E 's/[[:space:]]*(高清|HD|\[高清\]|\[超清\]|\[HDR\])//g' | awk -F, '!seen[$1]++' | sort -t, -k1,1 -V >tmp.list
 
     # 异常处理
