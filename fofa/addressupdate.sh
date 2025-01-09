@@ -512,10 +512,29 @@ main() {
         [37]="ZheJiang_telecom_320 udp/233.50.201.100:5140 浙江电信 'udpxy && country=\"CN\" && region=\"Zhejiang\" && org=\"Chinanet\" && protocol=\"http\"'"
     )
 
-    for city_entry in "${cities[@]}"; do
-        IFS=' ' read -r city stream name query <<<"$city_entry"
-        process_city "$city" "$stream" "$name" "$(urlencode "$query")"
-    done
+    # city_choice 数组，用于指定要处理的城市
+    city_choice=(2 32) # 可以根据需要修改此数组 
+    # city_choice=(0)    # 处理所有城市
+    # 处理选项
+    if [ ${#city_choice[@]} -eq 1 ] && [ ${city_choice[0]} -eq 0 ]; then
+        # 如果选择0，处理全部城市
+        for option in "${!cities[@]}"; do
+            IFS=' ' read -r city stream channel_key query <<<"${cities[$option]}"
+            url_fofa="https://en.fofa.info/result?qbase64=$(echo "$query" | tr -d "'" | base64 -w 0)"
+            process_city "$city" "$stream" "$channel_key" "$url_fofa"
+        done
+    else
+        # 处理指定的多个城市
+        for option in "${city_choice[@]}"; do
+            if [[ -n "${cities[$option]}" ]]; then
+                IFS=' ' read -r city stream channel_key query <<<"${cities[$option]}"
+                url_fofa="https://en.fofa.info/result?qbase64=$(echo "$query" | tr -d "'" | base64 -w 0)"
+                process_city "$city" "$stream" "$channel_key" "$url_fofa"
+            else
+                log_error "选择无法匹配：请检查输入 $option。"
+            fi
+        done
+    fi
 
     # 输出处理结果
     if [ ${#failed_cities[@]} -gt 0 ]; then
