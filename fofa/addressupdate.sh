@@ -314,31 +314,36 @@
 # rm -f msg.txt tmp.list
 
 
-
 #!/bin/bash
 
-# Set -x for debugging
-set -x
+# ----------------------------
+# 配置部分
+# ----------------------------
+time=$(date +%Y%m%d%H%M%S)
+output_dir="./ip"
+log_file="script.log"
+failed_cities=()
+updated_cities=()
 
-# Define city_choice for all or selected cities
-city_choice=(2 32) # Specify multiple cities, use 0 for all cities
+# 创建输出目录和日志文件
+mkdir -p "$output_dir"
+touch "$log_file"
 
-# Define cities mapping
-declare -A cities
-cities=(
-    [1]="AnHui_telecom_191 rtp/238.1.78.166:7200 安徽电信 'udpxy && country=\"CN\" && region=\"Anhui\" && org=\"Chinanet\" && protocol=\"http\"'"
-    [2]="BeiJing_unicom_145 rtp/239.3.1.129:8008 北京联通 'udpxy && country=\"CN\" && region=\"Beijing\" && org=\"China Unicom Beijing Province Network\" && protocol=\"http\"'"
-    [3]="ChongQing_telecom_161 rtp/235.254.196.249:1268 重庆电信 'udpxy && country=\"CN\" && region=\"Chongqing\" && org=\"Chinanet\" && protocol=\"http\"'"
-    #... More cities here...
-)
+# ----------------------------
+# 日志函数
+# ----------------------------
+log_info() {
+    echo "$(date +'%Y-%m-%d %H:%M:%S') [INFO] $1" | tee -a "$log_file"
+}
 
-# URL encode function for handling special characters in queries
+log_error() {
+    echo "$(date +'%Y-%m-%d %H:%M:%S') [ERROR] $1" | tee -a "$log_file"
+}
+
+# ----------------------------
+# URL 编码函数
+# ----------------------------
 urlencode() {
-    old_lang=$LANG
-    LANG=C
-    old_lc_collate=$LC_COLLATE
-    LC_COLLATE=C
-
     local length="${#1}"
     for ((i = 0; i < length; i++)); do
         local c="${1:i:1}"
@@ -347,178 +352,149 @@ urlencode() {
         *) printf '%%%02X' "'$c" ;;
         esac
     done
-
-    LANG=$old_lang
-    LC_COLLATE=$old_lc_collate
 }
 
-# Log function to handle both stdout and file logging
-log_message() {
-    local message="$1"
-    local log_file="$2"
-
-    # Print to stdout
-    echo "$message"
-    
-    # Append to log file if provided
-    if [ -n "$log_file" ]; then
-        echo "$message" >> "$log_file"
-    fi
+# ----------------------------
+# 并发控制初始化函数
+# ----------------------------
+init_concurrency() {
+    local max_procs=$1
+    fifo="/tmp/$$.fifo"
+    mkfifo "$fifo"
+    exec 3<>"$fifo"
+    rm -f "$fifo"
+    for ((i = 0; i < max_procs; i++)); do
+        echo
+    done >&3
 }
 
-# Function to process each city
+# ----------------------------
+# 清理并发控制资源
+# ----------------------------
+cleanup_concurrency() {
+    exec 3>&-
+}
+
+# ----------------------------
+# 处理城市函数
+# ----------------------------
 process_city() {
     local city=$1
     local stream=$2
     local channel_key=$3
     local url_fofa=$4
 
-    [ -d "./ip" ] || mkdir -p "./ip"    # Ensure directory exists
-    ipfile="ip/${city}_ip.txt"
-    validIP="ip/${city}_validIP.txt"
-    template="../multicastSource/${city}.txt"
-    rm -f $validIP 2>/dev/null
+    local ipfile="${output_dir}/${city}_ip.txt"
+    local validIP="${output_dir}/${city}_validIP.txt"
+    local result_file="${output_dir}/${city}_result.txt"
+    local template="../multicastSource/${city}.txt"
+    local temp_log="speedtest_${city}_$time.log"
 
-    # Fetch IP addresses from Fofa
-    log_message "=============== Fetching Fofa data for ${city} =================" "log.txt"
-    if ! curl -o search_result_${city}.html "$url_fofa"; then
-        log_message "ERROR: Unable to fetch Fofa data for ${city}" "log.txt"
+    log_info "开始处理城市：$city"
+    rm -f "$validIP" "$temp_log"
+
+    # 获取 FOFA 数据
+    log_info "正在获取 ${city} 的 FOFA 数据..."
+    if ! curl --silent -o "search_result_${city}.html" "$url_fofa"; then
+        log_error "无法获取 ${city} 的 FOFA 数据"
         failed_cities+=("$city")
         return
     fi
 
-    # Parse IP addresses from search result
-    grep -E '^\s*[0-9]+\.[0-9]+\.[0-9]+\.[0-9]+:[0-9]+$' search_result_${city}.html | grep -oE '[0-9]+\.[0-9]+\.[0-9]+\.[0-9]+:[0-9]+' > "$ipfile"
-    rm -f search_result_${city}.html
+    # 提取 IP 地址
+    grep -E '^\s*[0-9]+\.[0-9]+\.[0-9]+\.[0-9]+:[0-9]+$' "search_result_${city}.html" | grep -oE '[0-9]+\.[0-9]+\.[0-9]+:[0-9]+' >"$ipfile"
+    rm -f "search_result_${city}.html"
 
-    # Concurrent IP address testing
-    log_message "=============== Testing IPs =================" "log.txt"
-    test_ips_concurrently "$ipfile" "$validIP"
-
-    if [ ! -s "$validIP" ]; then
-        log_message "No valid IPs found for ${city}, skipping." "log.txt"
+    if [ ! -s "$ipfile" ]; then
+        log_info "${city} 没有可用 IP 地址"
         failed_cities+=("$city")
         return
     fi
 
-    # Perform speed test on valid IPs
-    speed_test "$validIP" "$template" "$city" "$stream"
-}
-
-# Function to test IPs concurrently
-test_ips_concurrently() {
-    local ipfile=$1
-    local validIP=$2
-    MAX_PROCS=10
-    fifo="/tmp/$$.fifo"
-    mkfifo "$fifo"
-    exec 3<>"$fifo"
-    rm -f "$fifo"
-
-    for ((i = 0; i < MAX_PROCS; i++)); do
-        echo
-    done >&3
-
+    # 测试 IP 连通性
+    log_info "测试 ${city} 的 IP 连通性..."
+    init_concurrency 10
     while IFS= read -r ip; do
         read -u 3
         {
             tmp_ip="${ip//:/ }"
-            output=$(nc -w 1 -v -z $tmp_ip 2>&1)
-            if [[ $output == *"succeeded"* ]]; then
-                echo "$ip" >> "$validIP"
+            if nc -w 1 -v -z $tmp_ip 2>&1 | grep -q "succeeded"; then
+                echo "$ip" >>"$validIP"
             fi
             echo >&3
         } &
-    done < "$ipfile"
+    done <"$ipfile"
     wait
-    exec 3>&-
-}
+    cleanup_concurrency
 
-# Function to perform speed testing on valid IPs
-speed_test() {
-    local validIP=$1
-    local template=$2
-    local city=$3
-    local stream=$4
-
-    log_message "=============== Speed testing valid IPs =================" "log.txt"
-    local time=$(date +%Y%m%d%H%M%S)
-    local valid_count=0
-
-    while IFS= read -r line; do
-        local ip="$line"
-        local url="http://$ip/$stream"
-        curl "$url" --connect-timeout 3 --max-time 10 -o /dev/null > fofa.tmp 2>&1
-        local speed=$(head -n 3 fofa.tmp | awk '{print $NF}' | tail -n 1)
-        echo "$ip $speed" >> "speedtest_${city}_$time.log"
-        if [[ $speed == *"M"* || $speed == *"k"* ]]; then
-            valid_count=$((valid_count + 1))
-        fi
-        if [ "$valid_count" -ge 10 ]; then
-            log_message "Found 10 valid IPs, stopping." "log.txt"
-            break
-        fi
-    done < "$validIP"
-
-    sort_and_save_speedtest "$city" "$time"
-}
-
-# Function to sort and save the top 10 IPs from the speed test results
-sort_and_save_speedtest() {
-    local city=$1
-    local time=$2
-    awk '/M|k/{print $2"  "$1}' "speedtest_${city}_$time.log" | sort -n -r | uniq | head -n 10 > "ip/${city}_result.txt"
-
-    cat "speedtest_${city}_$time.log"
-    cat "ip/${city}_result.txt"
-
-    local ip1=$(awk 'NR==1{print $2}' "ip/${city}_result.txt")
-    log_message "Best IP: $ip1" "log.txt"
-
-    if [ -z "$ip1" ]; then
-        log_message "No valid IPs found, skipping." "log.txt"
+    if [ ! -s "$validIP" ]; then
+        log_info "${city} 没有有效的 IP 地址"
         failed_cities+=("$city")
         return
     fi
 
-    sed -Ei "s|(https?://)[^/]*|\1$ip1|g" "$template"
-    log_message "$template has been updated!" "log.txt"
-    bash ../rtp2m3u.sh "$template"
-    log_message "$template m3u updated!" "log.txt"
+    # 测速
+    log_info "开始测速 ${city} 的有效 IP..."
+    local valid_count=0
+    while IFS= read -r ip; do
+        url="http://$ip/$stream"
+        speed=$(curl --silent --write-out '%{speed_download}' --connect-timeout 3 --max-time 10 -o /dev/null "$url")
+        echo "$ip $speed" >>"$temp_log"
+        if [[ $speed == *"M"* || $speed == *"k"* ]]; then
+            valid_count=$((valid_count + 1))
+        fi
+        if [ "$valid_count" -ge 10 ]; then
+            log_info "已找到10个有效 IP，提前结束测速"
+            break
+        fi
+    done <"$validIP"
 
-    # Append updated city to msg.txt
-    echo "$city: $ip1" >> msg.txt
-    updated_cities+=("$city")
+    # 提取前 10 个最快的 IP
+    if [ -s "$temp_log" ]; then
+        awk '/M|k/ {print $2" "$1}' "$temp_log" | sort -n -r | uniq | head -n 10 >"$result_file"
+        log_info "${city} 的测速结果已保存"
+        local best_ip=$(awk 'NR==1 {print $2}' "$result_file")
+        if [ -n "$best_ip" ]; then
+            sed -Ei "s|(https?://)[^/]*|\1$best_ip|g" "$template"
+            log_info "${city} 的模板已更新为最佳 IP：$best_ip"
+            updated_cities+=("$city")
+        fi
+    else
+        log_info "${city} 没有有效的测速结果"
+        failed_cities+=("$city")
+    fi
 }
 
-# Function to send a Bark notification
-send_bark_notification() {
-    local title="Multicast Update Status"
-    local message="Cities Updated: ${#updated_cities[@]}, Cities Failed: ${#failed_cities[@]}"
-    local bark_url="https://api.day.app/YOUR_BARK_KEY/$(urlencode "$title")/$(urlencode "$message")"
-    
-    curl -s "$bark_url" > /dev/null
-    log_message "Bark notification sent." "log.txt"
-}
+# ----------------------------
+# 主程序
+# ----------------------------
+main() {
+    log_info "脚本开始执行"
 
-# Initialize log files
-> domestic_caches.txt
-> msg.txt
-failed_cities=()
-updated_cities=()
+    # 定义城市列表
+    cities=(
+        "BeiJing_unicom_145 rtp/239.3.1.129:8008 北京联通 'udpxy && country=\"CN\" && region=\"Beijing\" && protocol=\"http\"'"
+        "SiChuan_telecom_333 udp/239.93.0.169:5140 四川电信 'udpxy && country=\"CN\" && region=\"Sichuan\" && protocol=\"http\"'"
+    )
 
-# Process selected cities
-if [ ${#city_choice[@]} -eq 1 ] && [ ${city_choice[0]} -eq 0 ]; then
-    # Process all cities
-    for option in "${!cities[@]}"; do
-        IFS=' ' read -r city stream channel_key query <<< "${cities[$option]}"
-        url_fofa="https://en.fofa.info/result?qbase64=$(echo "$query" | tr -d "'" | base64 -w 0)"
-        process_city "$city" "$stream" "$channel_key" "$url_fofa"
+    for city_entry in "${cities[@]}"; do
+        IFS=' ' read -r city stream name query <<<"$city_entry"
+        process_city "$city" "$stream" "$name" "$(urlencode "$query")"
     done
-else
-    # Process selected cities
-    for option in "${city_choice[@]}"; do
-        if [[ -n "${cities[$option]}" ]]; then
-            IFS=' ' read -r city stream channel_key query <<< "${cities[$option]}"
-            url_fofa="https://en.fofa.info/result?qbase64=$(echo "$query" | tr -d "'" | base64 -w 0)"
-            process_city "$city" "$stream" "$channel_key" "$url_fofa"
+
+    # 输出处理结果
+    if [ ${#failed_cities[@]} -gt 0 ]; then
+        log_info "以下城市处理失败：${failed_cities[*]}"
+    fi
+
+    if [ ${#updated_cities[@]} -gt 0 ]; then
+        log_info "以下城市成功更新：${updated_cities[*]}"
+    fi
+
+    log_info "脚本执行完成"
+}
+
+# ----------------------------
+# 执行主程序
+# ----------------------------
+main
