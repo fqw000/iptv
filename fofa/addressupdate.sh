@@ -313,8 +313,6 @@
 # curl "https://api.day.app/X7a24UtJyBYFHt5Fma7jpP/github_actions/${msg_urlencode}?isArchive=1"
 # rm -f msg.txt tmp.list
 
-
-
 #!/bin/bash
 
 # ----------------------------
@@ -472,8 +470,8 @@ process_city() {
 main() {
     log_info "脚本开始执行"
 
-# 定义城市选项
-declare -A cities
+    # 定义城市选项
+    declare -A cities
     cities=(
         [1]="AnHui_telecom_191 rtp/238.1.78.166:7200 安徽电信 'udpxy && country=\"CN\" && region=\"Anhui\" && org=\"Chinanet\" && protocol=\"http\"'"
         [2]="BeiJing_unicom_145 rtp/239.3.1.129:8008 北京联通 'udpxy && country=\"CN\" && region=\"Beijing\" && org=\"China Unicom Beijing Province Network\" && protocol=\"http\"'"
@@ -513,7 +511,7 @@ declare -A cities
         [36]="YunNan_telecom_175 udp/239.200.200.178:8884 云南电信 'udpxy && country=\"CN\" && region=\"Yunnan\" && org=\"Chinanet\" && protocol=\"http\"'"
         [37]="ZheJiang_telecom_320 udp/233.50.201.100:5140 浙江电信 'udpxy && country=\"CN\" && region=\"Zhejiang\" && org=\"Chinanet\" && protocol=\"http\"'"
     )
-    
+
     for city_entry in "${cities[@]}"; do
         IFS=' ' read -r city stream name query <<<"$city_entry"
         process_city "$city" "$stream" "$name" "$(urlencode "$query")"
@@ -529,6 +527,22 @@ declare -A cities
     fi
 
     log_info "脚本执行完成"
+
+    # bark通知
+    sed -i "1i\\
+ =========== 国内直播源 ===========\\
+   更新时间:$(TZ='Asia/Shanghai' date +%Y/%m/%d/%H:%M:%S)\\
+   \\n ${#updated_cities[@]}个省市数据已更新：" msg.txt
+
+    printf "\n%s个省市数据未更新: \n" "${#failed_cities[@]}" >> msg.txt
+    for city in "${failed_cities[@]}"; do
+        printf " %s | " "$city" >> msg.txt
+    done
+    sed -i 's/ | $//g' msg.txt
+
+    msg_urlencode=$(urlencode "$(cat msg.txt)")
+    curl "https://api.day.app/X7a24UtJyBYFHt5Fma7jpP/github_actions/${msg_urlencode}?isArchive=1"
+    rm -f msg.txt
 }
 
 # ----------------------------
