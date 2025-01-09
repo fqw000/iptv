@@ -121,3 +121,14 @@
 2025-01-09 16:41:02 [ERROR] 无法获取 HeNan_mobile_172 的 FOFA 数据
 2025-01-09 16:41:02 [INFO] 以下城市处理失败：TianJin_unicom_160 XinJiang_telecom_195 YunNan_telecom_175 ZheJiang_telecom_320 ShanXi_telecom_117 ShanXi_unicom_184 SiChuan_telecom_333 SiChuan_unicom_334 GuangDong_unicom_91 GuangDong_telecom_332 GuangDong_mobile_332 GanSu_telecom_105 FuJian_telecom_114 ChongQing_unicom_77 ChongQing_telecom_161 BeiJing_unicom_145 AnHui_telecom_191 ShanDong_unicom_98 QingHai_unicom_221 NeiMengGu_telecom_219 LiaoNing_unicom_133 JiLin_50 JiangXi_telecom_105 JiangSu_telecom_276 HuNan_telecom_282 ShaanXi_telecom_123 ShangHai_telecom_103 HeNan_unicom_172 HuBei_telecom_90 HeBei_telecom_310 HeBei_unicom_313 GuangXi_telecom_163 HaiNan_telecom_217 HeNan_mobile_327 HeNan_telecom_327 HeiLongJiang_178 HeNan_mobile_172
 2025-01-09 16:41:02 [INFO] 脚本执行完成
+2025-01-09 16:49:06 [INFO] 脚本开始执行
+2025-01-09 16:49:06 [INFO] 开始处理城市：BeiJing_unicom_145
+2025-01-09 16:49:06 [INFO] 正在获取 BeiJing_unicom_145 的 FOFA 数据...
+2025-01-09 16:49:09 [INFO] 测试 BeiJing_unicom_145 的 IP 连通性...
+2025-01-09 16:49:10 [INFO] BeiJing_unicom_145 没有有效的 IP 地址
+2025-01-09 16:49:10 [INFO] 开始处理城市：SiChuan_telecom_333
+2025-01-09 16:49:10 [INFO] 正在获取 SiChuan_telecom_333 的 FOFA 数据...
+2025-01-09 16:49:19 [INFO] 测试 SiChuan_telecom_333 的 IP 连通性...
+2025-01-09 16:49:20 [INFO] SiChuan_telecom_333 没有有效的 IP 地址
+2025-01-09 16:49:20 [INFO] 以下城市处理失败：BeiJing_unicom_145 SiChuan_telecom_333
+2025-01-09 16:49:20 [INFO] 脚本执行完成
