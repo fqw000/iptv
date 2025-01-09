@@ -1,0 +1,9 @@
+2025-01-09 16:00:56 [INFO] 脚本开始执行
+2025-01-09 16:00:56 [INFO] 开始处理城市：BeiJing_unicom_145
+2025-01-09 16:00:56 [INFO] 正在获取 BeiJing_unicom_145 的 FOFA 数据...
+2025-01-09 16:00:56 [ERROR] 无法获取 BeiJing_unicom_145 的 FOFA 数据
+2025-01-09 16:00:56 [INFO] 开始处理城市：SiChuan_telecom_333
+2025-01-09 16:00:56 [INFO] 正在获取 SiChuan_telecom_333 的 FOFA 数据...
+2025-01-09 16:00:56 [ERROR] 无法获取 SiChuan_telecom_333 的 FOFA 数据
+2025-01-09 16:00:56 [INFO] 以下城市处理失败：BeiJing_unicom_145 SiChuan_telecom_333
+2025-01-09 16:00:56 [INFO] 脚本执行完成
