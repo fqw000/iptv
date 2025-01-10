@@ -1,385 +1,385 @@
 #EXTM3U
 #EXTM3U x-tvg-url="https://live.fanmingming.com/e.xml"
-# Tue Nov  5 11:20:53 CST 2024
+# Fri Jan 10 19:30:58 CST 2025
 #EXTINF:-1 tvg-id="CCTV1HD" tvg-name="CCTV1HD" tvg-logo="https://live.fanmingming.com/tv/CCTV1HD.png" group-title="AnHui_telecom",CCTV-1HD
-http://114.107.2.142:2000/rtp/238.1.78.166:7200
+http://60.168.227.225:2000/rtp/238.1.78.166:7200
 #EXTINF:-1 tvg-id="CCTV2HD" tvg-name="CCTV2HD" tvg-logo="https://live.fanmingming.com/tv/CCTV2HD.png" group-title="AnHui_telecom",CCTV-2HD
-http://114.107.2.142:2000/rtp/238.1.78.235:7752
+http://60.168.227.225:2000/rtp/238.1.78.235:7752
 #EXTINF:-1 tvg-id="CCTV3HD" tvg-name="CCTV3HD" tvg-logo="https://live.fanmingming.com/tv/CCTV3HD.png" group-title="AnHui_telecom",CCTV-3HD
-http://114.107.2.142:2000/rtp/238.1.78.170:7232
+http://60.168.227.225:2000/rtp/238.1.78.170:7232
 #EXTINF:-1 tvg-id="CCTV4HD" tvg-name="CCTV4HD" tvg-logo="https://live.fanmingming.com/tv/CCTV4HD.png" group-title="AnHui_telecom",CCTV-4HD
-http://114.107.2.142:2000/rtp/238.1.78.236:7760
+http://60.168.227.225:2000/rtp/238.1.78.236:7760
 #EXTINF:-1 tvg-id="CCTV5HD" tvg-name="CCTV5HD" tvg-logo="https://live.fanmingming.com/tv/CCTV5HD.png" group-title="AnHui_telecom",CCTV-5HD
-http://114.107.2.142:2000/rtp/238.1.78.171:7240
+http://60.168.227.225:2000/rtp/238.1.78.171:7240
 #EXTINF:-1 tvg-id="CCTV5+HD" tvg-name="CCTV5+HD" tvg-logo="https://live.fanmingming.com/tv/CCTV5+HD.png" group-title="AnHui_telecom",CCTV-5+HD
-http://114.107.2.142:2000/rtp/238.1.78.237:7768
+http://60.168.227.225:2000/rtp/238.1.78.237:7768
 #EXTINF:-1 tvg-id="CCTV6HD" tvg-name="CCTV6HD" tvg-logo="https://live.fanmingming.com/tv/CCTV6HD.png" group-title="AnHui_telecom",CCTV-6HD
-http://114.107.2.142:2000/rtp/238.1.78.172:7248
+http://60.168.227.225:2000/rtp/238.1.78.172:7248
 #EXTINF:-1 tvg-id="CCTV7HD" tvg-name="CCTV7HD" tvg-logo="https://live.fanmingming.com/tv/CCTV7HD.png" group-title="AnHui_telecom",CCTV-7HD
-http://114.107.2.142:2000/rtp/238.1.78.239:7784
+http://60.168.227.225:2000/rtp/238.1.78.239:7784
 #EXTINF:-1 tvg-id="CCTV8HD" tvg-name="CCTV8HD" tvg-logo="https://live.fanmingming.com/tv/CCTV8HD.png" group-title="AnHui_telecom",CCTV-8HD
-http://114.107.2.142:2000/rtp/238.1.78.173:7256
+http://60.168.227.225:2000/rtp/238.1.78.173:7256
 #EXTINF:-1 tvg-id="CCTV9HD" tvg-name="CCTV9HD" tvg-logo="https://live.fanmingming.com/tv/CCTV9HD.png" group-title="AnHui_telecom",CCTV-9HD
-http://114.107.2.142:2000/rtp/238.1.78.240:7792
+http://60.168.227.225:2000/rtp/238.1.78.240:7792
 #EXTINF:-1 tvg-id="CCTV10HD" tvg-name="CCTV10HD" tvg-logo="https://live.fanmingming.com/tv/CCTV10HD.png" group-title="AnHui_telecom",CCTV-10HD
-http://114.107.2.142:2000/rtp/238.1.78.241:7800
+http://60.168.227.225:2000/rtp/238.1.78.241:7800
 #EXTINF:-1 tvg-id="CCTV11HD" tvg-name="CCTV11HD" tvg-logo="https://live.fanmingming.com/tv/CCTV11HD.png" group-title="AnHui_telecom",CCTV-11HD
-http://114.107.2.142:2000/rtp/238.1.78.206:7502
+http://60.168.227.225:2000/rtp/238.1.78.206:7502
 #EXTINF:-1 tvg-id="CCTV12HD" tvg-name="CCTV12HD" tvg-logo="https://live.fanmingming.com/tv/CCTV12HD.png" group-title="AnHui_telecom",CCTV-12HD
-http://114.107.2.142:2000/rtp/238.1.78.242:7808
+http://60.168.227.225:2000/rtp/238.1.78.242:7808
 #EXTINF:-1 tvg-id="CCTV13HD" tvg-name="CCTV13HD" tvg-logo="https://live.fanmingming.com/tv/CCTV13HD.png" group-title="AnHui_telecom",CCTV-13HD
-http://114.107.2.142:2000/rtp/238.1.79.35:4392
+http://60.168.227.225:2000/rtp/238.1.79.35:4392
 #EXTINF:-1 tvg-id="CCTV14HD" tvg-name="CCTV14HD" tvg-logo="https://live.fanmingming.com/tv/CCTV14HD.png" group-title="AnHui_telecom",CCTV-14HD
-http://114.107.2.142:2000/rtp/238.1.78.243:7816
+http://60.168.227.225:2000/rtp/238.1.78.243:7816
 #EXTINF:-1 tvg-id="CCTV15HD" tvg-name="CCTV15HD" tvg-logo="https://live.fanmingming.com/tv/CCTV15HD.png" group-title="AnHui_telecom",CCTV-15HD
-http://114.107.2.142:2000/rtp/238.1.78.222:7648
+http://60.168.227.225:2000/rtp/238.1.78.222:7648
 #EXTINF:-1 tvg-id="CCTV17HD" tvg-name="CCTV17HD" tvg-logo="https://live.fanmingming.com/tv/CCTV17HD.png" group-title="AnHui_telecom",CCTV-17HD
-http://114.107.2.142:2000/rtp/238.1.78.178:7296
+http://60.168.227.225:2000/rtp/238.1.78.178:7296
 #EXTINF:-1 tvg-id="CGTN" tvg-name="CGTN" tvg-logo="https://live.fanmingming.com/tv/CGTN.png" group-title="AnHui_telecom",CGTN
-http://114.107.2.142:2000/rtp/238.1.78.50:6272
+http://60.168.227.225:2000/rtp/238.1.78.50:6272
 #EXTINF:-1 tvg-id="CCTV电视指南HD" tvg-name="CCTV电视指南HD" tvg-logo="https://live.fanmingming.com/tv/CCTV电视指南HD.png" group-title="AnHui_telecom",CCTV电视指南HD
-http://114.107.2.142:2000/rtp/238.1.79.53:4560
+http://60.168.227.225:2000/rtp/238.1.79.53:4560
 #EXTINF:-1 tvg-id="CCTV央视文化精品HD" tvg-name="CCTV央视文化精品HD" tvg-logo="https://live.fanmingming.com/tv/CCTV央视文化精品HD.png" group-title="AnHui_telecom",CCTV央视文化精品HD
-http://114.107.2.142:2000/rtp/238.1.79.54:4568
+http://60.168.227.225:2000/rtp/238.1.79.54:4568
 #EXTINF:-1 tvg-id="CCTV女性时尚HD" tvg-name="CCTV女性时尚HD" tvg-logo="https://live.fanmingming.com/tv/CCTV女性时尚HD.png" group-title="AnHui_telecom",CCTV女性时尚HD
-http://114.107.2.142:2000/rtp/238.1.79.55:4576
+http://60.168.227.225:2000/rtp/238.1.79.55:4576
 #EXTINF:-1 tvg-id="CCTV兵器科技HD" tvg-name="CCTV兵器科技HD" tvg-logo="https://live.fanmingming.com/tv/CCTV兵器科技HD.png" group-title="AnHui_telecom",CCTV兵器科技HD
-http://114.107.2.142:2000/rtp/238.1.79.56:4584
+http://60.168.227.225:2000/rtp/238.1.79.56:4584
 #EXTINF:-1 tvg-id="CCTV风云足球HD" tvg-name="CCTV风云足球HD" tvg-logo="https://live.fanmingming.com/tv/CCTV风云足球HD.png" group-title="AnHui_telecom",CCTV风云足球HD
-http://114.107.2.142:2000/rtp/238.1.79.57:4592
+http://60.168.227.225:2000/rtp/238.1.79.57:4592
 #EXTINF:-1 tvg-id="CCTV世界地理HD" tvg-name="CCTV世界地理HD" tvg-logo="https://live.fanmingming.com/tv/CCTV世界地理HD.png" group-title="AnHui_telecom",CCTV世界地理HD
-http://114.107.2.142:2000/rtp/238.1.79.60:4616
+http://60.168.227.225:2000/rtp/238.1.79.60:4616
 #EXTINF:-1 tvg-id="CCTV怀旧剧场HD" tvg-name="CCTV怀旧剧场HD" tvg-logo="https://live.fanmingming.com/tv/CCTV怀旧剧场HD.png" group-title="AnHui_telecom",CCTV怀旧剧场HD
-http://114.107.2.142:2000/rtp/238.1.79.61:4624
+http://60.168.227.225:2000/rtp/238.1.79.61:4624
 #EXTINF:-1 tvg-id="CCTV风云剧场HD" tvg-name="CCTV风云剧场HD" tvg-logo="https://live.fanmingming.com/tv/CCTV风云剧场HD.png" group-title="AnHui_telecom",CCTV风云剧场HD
-http://114.107.2.142:2000/rtp/238.1.79.62:4632
+http://60.168.227.225:2000/rtp/238.1.79.62:4632
 #EXTINF:-1 tvg-id="CCTV第一剧场HD" tvg-name="CCTV第一剧场HD" tvg-logo="https://live.fanmingming.com/tv/CCTV第一剧场HD.png" group-title="AnHui_telecom",CCTV第一剧场HD
-http://114.107.2.142:2000/rtp/238.1.79.63:4640
+http://60.168.227.225:2000/rtp/238.1.79.63:4640
 #EXTINF:-1 tvg-id="CCTV风云音乐HD" tvg-name="CCTV风云音乐HD" tvg-logo="https://live.fanmingming.com/tv/CCTV风云音乐HD.png" group-title="AnHui_telecom",CCTV风云音乐HD
-http://114.107.2.142:2000/rtp/238.1.79.64:4648
+http://60.168.227.225:2000/rtp/238.1.79.64:4648
 #EXTINF:-1 tvg-id="CCTV高尔夫网球HD" tvg-name="CCTV高尔夫网球HD" tvg-logo="https://live.fanmingming.com/tv/CCTV高尔夫网球HD.png" group-title="AnHui_telecom",CCTV高尔夫网球HD
-http://114.107.2.142:2000/rtp/238.1.79.58:4600
+http://60.168.227.225:2000/rtp/238.1.79.58:4600
 #EXTINF:-1 tvg-id="CCTV央视台球HD" tvg-name="CCTV央视台球HD" tvg-logo="https://live.fanmingming.com/tv/CCTV央视台球HD.png" group-title="AnHui_telecom",CCTV央视台球HD
-http://114.107.2.142:2000/rtp/238.1.79.59:4608
+http://60.168.227.225:2000/rtp/238.1.79.59:4608
 #EXTINF:-1 tvg-id="中国教育CETV1HD" tvg-name="中国教育CETV1HD" tvg-logo="https://live.fanmingming.com/tv/中国教育CETV1HD.png" group-title="AnHui_telecom",中国教育CETV-1HD
-http://114.107.2.142:2000/rtp/238.1.78.158:7136
+http://60.168.227.225:2000/rtp/238.1.78.158:7136
 #EXTINF:-1 tvg-id="中国教育CETV2" tvg-name="中国教育CETV2" tvg-logo="https://live.fanmingming.com/tv/中国教育CETV2.png" group-title="AnHui_telecom",中国教育CETV-2
-http://114.107.2.142:2000/rtp/238.1.78.106:6720
+http://60.168.227.225:2000/rtp/238.1.78.106:6720
 #EXTINF:-1 tvg-id="空中课堂CETV4" tvg-name="空中课堂CETV4" tvg-logo="https://live.fanmingming.com/tv/空中课堂CETV4.png" group-title="AnHui_telecom",空中课堂CETV-4
-http://114.107.2.142:2000/rtp/238.1.78.107:6728
+http://60.168.227.225:2000/rtp/238.1.78.107:6728
 #EXTINF:-1 tvg-id="安徽卫视HD" tvg-name="安徽卫视HD" tvg-logo="https://live.fanmingming.com/tv/安徽卫视HD.png" group-title="AnHui_telecom",安徽卫视HD
-http://114.107.2.142:2000/rtp/238.1.79.27:4328
+http://60.168.227.225:2000/rtp/238.1.79.27:4328
 #EXTINF:-1 tvg-id="安徽经济生活HD" tvg-name="安徽经济生活HD" tvg-logo="https://live.fanmingming.com/tv/安徽经济生活HD.png" group-title="AnHui_telecom",安徽经济生活HD
-http://114.107.2.142:2000/rtp/238.1.79.44:4464
+http://60.168.227.225:2000/rtp/238.1.79.44:4464
 #EXTINF:-1 tvg-id="安徽影视频道HD" tvg-name="安徽影视频道HD" tvg-logo="https://live.fanmingming.com/tv/安徽影视频道HD.png" group-title="AnHui_telecom",安徽影视频道HD
-http://114.107.2.142:2000/rtp/238.1.79.42:4448
+http://60.168.227.225:2000/rtp/238.1.79.42:4448
 #EXTINF:-1 tvg-id="安徽公共频道HD" tvg-name="安徽公共频道HD" tvg-logo="https://live.fanmingming.com/tv/安徽公共频道HD.png" group-title="AnHui_telecom",安徽公共频道HD
-http://114.107.2.142:2000/rtp/238.1.79.43:4456
+http://60.168.227.225:2000/rtp/238.1.79.43:4456
 #EXTINF:-1 tvg-id="安徽综艺体育HD" tvg-name="安徽综艺体育HD" tvg-logo="https://live.fanmingming.com/tv/安徽综艺体育HD.png" group-title="AnHui_telecom",安徽综艺体育HD
-http://114.107.2.142:2000/rtp/238.1.79.41:4440
+http://60.168.227.225:2000/rtp/238.1.79.41:4440
 #EXTINF:-1 tvg-id="安徽农业科教HD" tvg-name="安徽农业科教HD" tvg-logo="https://live.fanmingming.com/tv/安徽农业科教HD.png" group-title="AnHui_telecom",安徽农业科教HD
-http://114.107.2.142:2000/rtp/238.1.79.40:4432
+http://60.168.227.225:2000/rtp/238.1.79.40:4432
 #EXTINF:-1 tvg-id="安徽人物频道HD" tvg-name="安徽人物频道HD" tvg-logo="https://live.fanmingming.com/tv/安徽人物频道HD.png" group-title="AnHui_telecom",安徽人物频道HD
-http://114.107.2.142:2000/rtp/238.1.79.45:4472
+http://60.168.227.225:2000/rtp/238.1.79.45:4472
 #EXTINF:-1 tvg-id="安徽国际频道" tvg-name="安徽国际频道" tvg-logo="https://live.fanmingming.com/tv/安徽国际频道.png" group-title="AnHui_telecom",安徽国际频道
-http://114.107.2.142:2000/rtp/238.1.78.61:6360
+http://60.168.227.225:2000/rtp/238.1.78.61:6360
 #EXTINF:-1 tvg-id="安徽导视频道" tvg-name="安徽导视频道" tvg-logo="https://live.fanmingming.com/tv/安徽导视频道.png" group-title="AnHui_telecom",安徽导视频道
-http://114.107.2.142:2000/rtp/238.1.79.66:4664
+http://60.168.227.225:2000/rtp/238.1.79.66:4664
 #EXTINF:-1 tvg-id="海豚生活HD" tvg-name="海豚生活HD" tvg-logo="https://live.fanmingming.com/tv/海豚生活HD.png" group-title="AnHui_telecom",海豚生活HD
-http://114.107.2.142:2000/rtp/238.1.79.50:4512
+http://60.168.227.225:2000/rtp/238.1.79.50:4512
 #EXTINF:-1 tvg-id="海豚少儿HD" tvg-name="海豚少儿HD" tvg-logo="https://live.fanmingming.com/tv/海豚少儿HD.png" group-title="AnHui_telecom",海豚少儿HD
-http://114.107.2.142:2000/rtp/238.1.79.32:4368
+http://60.168.227.225:2000/rtp/238.1.79.32:4368
 #EXTINF:-1 tvg-id="海豚健康HD" tvg-name="海豚健康HD" tvg-logo="https://live.fanmingming.com/tv/海豚健康HD.png" group-title="AnHui_telecom",海豚健康HD
-http://114.107.2.142:2000/rtp/238.1.79.33:4376
+http://60.168.227.225:2000/rtp/238.1.79.33:4376
 #EXTINF:-1 tvg-id="海豚影视HD" tvg-name="海豚影视HD" tvg-logo="https://live.fanmingming.com/tv/海豚影视HD.png" group-title="AnHui_telecom",海豚影视HD
-http://114.107.2.142:2000/rtp/238.1.79.34:4384
+http://60.168.227.225:2000/rtp/238.1.79.34:4384
 #EXTINF:-1 tvg-id="家家购物" tvg-name="家家购物" tvg-logo="https://live.fanmingming.com/tv/家家购物.png" group-title="AnHui_telecom",家家购物
-http://114.107.2.142:2000/rtp/238.1.78.32:6184
+http://60.168.227.225:2000/rtp/238.1.78.32:6184
 #EXTINF:-1 tvg-id="北京卫视HD" tvg-name="北京卫视HD" tvg-logo="https://live.fanmingming.com/tv/北京卫视HD.png" group-title="AnHui_telecom",北京卫视HD
-http://114.107.2.142:2000/rtp/238.1.78.162:7168
+http://60.168.227.225:2000/rtp/238.1.78.162:7168
 #EXTINF:-1 tvg-id="天津卫视HD" tvg-name="天津卫视HD" tvg-logo="https://live.fanmingming.com/tv/天津卫视HD.png" group-title="AnHui_telecom",天津卫视HD
-http://114.107.2.142:2000/rtp/238.1.78.20:6088
+http://60.168.227.225:2000/rtp/238.1.78.20:6088
 #EXTINF:-1 tvg-id="重庆卫视HD" tvg-name="重庆卫视HD" tvg-logo="https://live.fanmingming.com/tv/重庆卫视HD.png" group-title="AnHui_telecom",重庆卫视HD
-http://114.107.2.142:2000/rtp/238.1.78.31:6176
+http://60.168.227.225:2000/rtp/238.1.78.31:6176
 #EXTINF:-1 tvg-id="东方卫视HD" tvg-name="东方卫视HD" tvg-logo="https://live.fanmingming.com/tv/东方卫视HD.png" group-title="AnHui_telecom",东方卫视HD
-http://114.107.2.142:2000/rtp/238.1.78.163:7176
+http://60.168.227.225:2000/rtp/238.1.78.163:7176
 #EXTINF:-1 tvg-id="安徽卫视HD" tvg-name="安徽卫视HD" tvg-logo="https://live.fanmingming.com/tv/安徽卫视HD.png" group-title="AnHui_telecom",安徽卫视HD
-http://114.107.2.142:2000/rtp/238.1.78.150:7072
+http://60.168.227.225:2000/rtp/238.1.78.150:7072
 #EXTINF:-1 tvg-id="江苏卫视HD" tvg-name="江苏卫视HD" tvg-logo="https://live.fanmingming.com/tv/江苏卫视HD.png" group-title="AnHui_telecom",江苏卫视HD
-http://114.107.2.142:2000/rtp/238.1.78.165:7192
+http://60.168.227.225:2000/rtp/238.1.78.165:7192
 #EXTINF:-1 tvg-id="浙江卫视HD" tvg-name="浙江卫视HD" tvg-logo="https://live.fanmingming.com/tv/浙江卫视HD.png" group-title="AnHui_telecom",浙江卫视HD
-http://114.107.2.142:2000/rtp/238.1.78.164:7184
+http://60.168.227.225:2000/rtp/238.1.78.164:7184
 #EXTINF:-1 tvg-id="黑龙江卫视HD" tvg-name="黑龙江卫视HD" tvg-logo="https://live.fanmingming.com/tv/黑龙江卫视HD.png" group-title="AnHui_telecom",黑龙江卫视HD
-http://114.107.2.142:2000/rtp/238.1.78.159:7144
+http://60.168.227.225:2000/rtp/238.1.78.159:7144
 #EXTINF:-1 tvg-id="吉林卫视HD" tvg-name="吉林卫视HD" tvg-logo="https://live.fanmingming.com/tv/吉林卫视HD.png" group-title="AnHui_telecom",吉林卫视HD
-http://114.107.2.142:2000/rtp/238.1.79.48:4496
+http://60.168.227.225:2000/rtp/238.1.79.48:4496
 #EXTINF:-1 tvg-id="辽宁卫视HD" tvg-name="辽宁卫视HD" tvg-logo="https://live.fanmingming.com/tv/辽宁卫视HD.png" group-title="AnHui_telecom",辽宁卫视HD
-http://114.107.2.142:2000/rtp/238.1.78.21:6096
+http://60.168.227.225:2000/rtp/238.1.78.21:6096
 #EXTINF:-1 tvg-id="东南卫视HD" tvg-name="东南卫视HD" tvg-logo="https://live.fanmingming.com/tv/东南卫视HD.png" group-title="AnHui_telecom",东南卫视HD
-http://114.107.2.142:2000/rtp/238.1.78.22:6104
+http://60.168.227.225:2000/rtp/238.1.78.22:6104
 #EXTINF:-1 tvg-id="四川卫视HD" tvg-name="四川卫视HD" tvg-logo="https://live.fanmingming.com/tv/四川卫视HD.png" group-title="AnHui_telecom",四川卫视HD
-http://114.107.2.142:2000/rtp/238.1.78.30:6168
+http://60.168.227.225:2000/rtp/238.1.78.30:6168
 #EXTINF:-1 tvg-id="江西卫视HD" tvg-name="江西卫视HD" tvg-logo="https://live.fanmingming.com/tv/江西卫视HD.png" group-title="AnHui_telecom",江西卫视HD
-http://114.107.2.142:2000/rtp/238.1.78.26:6136
+http://60.168.227.225:2000/rtp/238.1.78.26:6136
 #EXTINF:-1 tvg-id="广东卫视HD" tvg-name="广东卫视HD" tvg-logo="https://live.fanmingming.com/tv/广东卫视HD.png" group-title="AnHui_telecom",广东卫视HD
-http://114.107.2.142:2000/rtp/238.1.78.161:7160
+http://60.168.227.225:2000/rtp/238.1.78.161:7160
 #EXTINF:-1 tvg-id="海南卫视HD" tvg-name="海南卫视HD" tvg-logo="https://live.fanmingming.com/tv/海南卫视HD.png" group-title="AnHui_telecom",海南卫视HD
-http://114.107.2.142:2000/rtp/238.1.79.49:4504
+http://60.168.227.225:2000/rtp/238.1.79.49:4504
 #EXTINF:-1 tvg-id="湖北卫视HD" tvg-name="湖北卫视HD" tvg-logo="https://live.fanmingming.com/tv/湖北卫视HD.png" group-title="AnHui_telecom",湖北卫视HD
-http://114.107.2.142:2000/rtp/238.1.78.168:7216
+http://60.168.227.225:2000/rtp/238.1.78.168:7216
 #EXTINF:-1 tvg-id="湖南卫视HD" tvg-name="湖南卫视HD" tvg-logo="https://live.fanmingming.com/tv/湖南卫视HD.png" group-title="AnHui_telecom",湖南卫视HD
-http://114.107.2.142:2000/rtp/238.1.78.160:7152
+http://60.168.227.225:2000/rtp/238.1.78.160:7152
 #EXTINF:-1 tvg-id="贵州卫视HD" tvg-name="贵州卫视HD" tvg-logo="https://live.fanmingming.com/tv/贵州卫视HD.png" group-title="AnHui_telecom",贵州卫视HD
-http://114.107.2.142:2000/rtp/238.1.78.244:7824
+http://60.168.227.225:2000/rtp/238.1.78.244:7824
 #EXTINF:-1 tvg-id="河北卫视HD" tvg-name="河北卫视HD" tvg-logo="https://live.fanmingming.com/tv/河北卫视HD.png" group-title="AnHui_telecom",河北卫视HD
-http://114.107.2.142:2000/rtp/238.1.78.245:7832
+http://60.168.227.225:2000/rtp/238.1.78.245:7832
 #EXTINF:-1 tvg-id="河南卫视HD" tvg-name="河南卫视HD" tvg-logo="https://live.fanmingming.com/tv/河南卫视HD.png" group-title="AnHui_telecom",河南卫视HD
-http://114.107.2.142:2000/rtp/238.1.79.65:4632
+http://60.168.227.225:2000/rtp/238.1.79.65:4632
 #EXTINF:-1 tvg-id="山东卫视HD" tvg-name="山东卫视HD" tvg-logo="https://live.fanmingming.com/tv/山东卫视HD.png" group-title="AnHui_telecom",山东卫视HD
-http://114.107.2.142:2000/rtp/238.1.78.169:7224
+http://60.168.227.225:2000/rtp/238.1.78.169:7224
 #EXTINF:-1 tvg-id="甘肃卫视HD" tvg-name="甘肃卫视HD" tvg-logo="https://live.fanmingming.com/tv/甘肃卫视HD.png" group-title="AnHui_telecom",甘肃卫视HD
-http://114.107.2.142:2000/rtp/238.1.79.36:4400
+http://60.168.227.225:2000/rtp/238.1.79.36:4400
 #EXTINF:-1 tvg-id="陕西卫视" tvg-name="陕西卫视" tvg-logo="https://live.fanmingming.com/tv/陕西卫视.png" group-title="AnHui_telecom",陕西卫视
-http://114.107.2.142:2000/rtp/238.1.78.88:6576
+http://60.168.227.225:2000/rtp/238.1.78.88:6576
 #EXTINF:-1 tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="https://live.fanmingming.com/tv/云南卫视.png" group-title="AnHui_telecom",云南卫视
-http://114.107.2.142:2000/rtp/238.1.78.89:6584
+http://60.168.227.225:2000/rtp/238.1.78.89:6584
 #EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="https://live.fanmingming.com/tv/山西卫视.png" group-title="AnHui_telecom",山西卫视
-http://114.107.2.142:2000/rtp/238.1.78.95:6632
+http://60.168.227.225:2000/rtp/238.1.78.95:6632
 #EXTINF:-1 tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="https://live.fanmingming.com/tv/青海卫视.png" group-title="AnHui_telecom",青海卫视
-http://114.107.2.142:2000/rtp/238.1.78.102:6688
+http://60.168.227.225:2000/rtp/238.1.78.102:6688
 #EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://live.fanmingming.com/tv/广西卫视.png" group-title="AnHui_telecom",广西卫视
-http://114.107.2.142:2000/rtp/238.1.78.70:6432
+http://60.168.227.225:2000/rtp/238.1.78.70:6432
 #EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://live.fanmingming.com/tv/内蒙古卫视.png" group-title="AnHui_telecom",内蒙古卫视
-http://114.107.2.142:2000/rtp/238.1.78.103:6696
+http://60.168.227.225:2000/rtp/238.1.78.103:6696
 #EXTINF:-1 tvg-id="宁夏卫视" tvg-name="宁夏卫视" tvg-logo="https://live.fanmingming.com/tv/宁夏卫视.png" group-title="AnHui_telecom",宁夏卫视
-http://114.107.2.142:2000/rtp/238.1.78.109:6744
+http://60.168.227.225:2000/rtp/238.1.78.109:6744
 #EXTINF:-1 tvg-id="新疆卫视" tvg-name="新疆卫视" tvg-logo="https://live.fanmingming.com/tv/新疆卫视.png" group-title="AnHui_telecom",新疆卫视
-http://114.107.2.142:2000/rtp/238.1.78.110:6752
+http://60.168.227.225:2000/rtp/238.1.78.110:6752
 #EXTINF:-1 tvg-id="西藏卫视" tvg-name="西藏卫视" tvg-logo="https://live.fanmingming.com/tv/西藏卫视.png" group-title="AnHui_telecom",西藏卫视
-http://114.107.2.142:2000/rtp/238.1.78.101:6680
+http://60.168.227.225:2000/rtp/238.1.78.101:6680
 #EXTINF:-1 tvg-id="深圳卫视HD" tvg-name="深圳卫视HD" tvg-logo="https://live.fanmingming.com/tv/深圳卫视HD.png" group-title="AnHui_telecom",深圳卫视HD
-http://114.107.2.142:2000/rtp/238.1.78.156:7120
+http://60.168.227.225:2000/rtp/238.1.78.156:7120
 #EXTINF:-1 tvg-id="兵团卫视" tvg-name="兵团卫视" tvg-logo="https://live.fanmingming.com/tv/兵团卫视.png" group-title="AnHui_telecom",兵团卫视
-http://114.107.2.142:2000/rtp/238.1.78.104:6704
+http://60.168.227.225:2000/rtp/238.1.78.104:6704
 #EXTINF:-1 tvg-id="三沙卫视" tvg-name="三沙卫视" tvg-logo="https://live.fanmingming.com/tv/三沙卫视.png" group-title="AnHui_telecom",三沙卫视
-http://114.107.2.142:2000/rtp/238.1.78.27:6144
+http://60.168.227.225:2000/rtp/238.1.78.27:6144
 #EXTINF:-1 tvg-id="厦门卫视" tvg-name="厦门卫视" tvg-logo="https://live.fanmingming.com/tv/厦门卫视.png" group-title="AnHui_telecom",厦门卫视
-http://114.107.2.142:2000/rtp/238.1.78.246:7840
+http://60.168.227.225:2000/rtp/238.1.78.246:7840
 #EXTINF:-1 tvg-id="陶瓷HD" tvg-name="陶瓷HD" tvg-logo="https://live.fanmingming.com/tv/陶瓷HD.png" group-title="AnHui_telecom",陶瓷HD
-http://114.107.2.142:2000/rtp/238.1.78.157:7128
+http://60.168.227.225:2000/rtp/238.1.78.157:7128
 #EXTINF:-1 tvg-id="全纪实HD" tvg-name="全纪实HD" tvg-logo="https://live.fanmingming.com/tv/全纪实HD.png" group-title="AnHui_telecom",全纪实HD
-http://114.107.2.142:2000/rtp/238.1.78.151:7080
+http://60.168.227.225:2000/rtp/238.1.78.151:7080
 #EXTINF:-1 tvg-id="纪实人文HD" tvg-name="纪实人文HD" tvg-logo="https://live.fanmingming.com/tv/纪实人文HD.png" group-title="AnHui_telecom",纪实人文HD
-http://114.107.2.142:2000/rtp/238.1.78.153:7096
+http://60.168.227.225:2000/rtp/238.1.78.153:7096
 #EXTINF:-1 tvg-id="动漫秀场HD" tvg-name="动漫秀场HD" tvg-logo="https://live.fanmingming.com/tv/动漫秀场HD.png" group-title="AnHui_telecom",动漫秀场HD
-http://114.107.2.142:2000/rtp/238.1.78.154:7104
+http://60.168.227.225:2000/rtp/238.1.78.154:7104
 #EXTINF:-1 tvg-id="金鹰纪实HD" tvg-name="金鹰纪实HD" tvg-logo="https://live.fanmingming.com/tv/金鹰纪实HD.png" group-title="AnHui_telecom",金鹰纪实HD
-http://114.107.2.142:2000/rtp/238.1.79.9:4184
+http://60.168.227.225:2000/rtp/238.1.79.9:4184
 #EXTINF:-1 tvg-id="茶频道HD" tvg-name="茶频道HD" tvg-logo="https://live.fanmingming.com/tv/茶频道HD.png" group-title="AnHui_telecom",茶频道HD
-http://114.107.2.142:2000/rtp/238.1.79.30:4352
+http://60.168.227.225:2000/rtp/238.1.79.30:4352
 #EXTINF:-1 tvg-id="快乐垂钓HD" tvg-name="快乐垂钓HD" tvg-logo="https://live.fanmingming.com/tv/快乐垂钓HD.png" group-title="AnHui_telecom",快乐垂钓HD
-http://114.107.2.142:2000/rtp/238.1.79.31:4360
+http://60.168.227.225:2000/rtp/238.1.79.31:4360
 #EXTINF:-1 tvg-id="生活时尚HD" tvg-name="生活时尚HD" tvg-logo="https://live.fanmingming.com/tv/生活时尚HD.png" group-title="AnHui_telecom",生活时尚HD
-http://114.107.2.142:2000/rtp/238.1.78.155:7112
+http://60.168.227.225:2000/rtp/238.1.78.155:7112
 #EXTINF:-1 tvg-id="体育赛事HD" tvg-name="体育赛事HD" tvg-logo="https://live.fanmingming.com/tv/体育赛事HD.png" group-title="AnHui_telecom",体育赛事HD
-http://114.107.2.142:2000/rtp/238.1.78.33:6192
+http://60.168.227.225:2000/rtp/238.1.78.33:6192
 #EXTINF:-1 tvg-id="中甲联赛HD" tvg-name="中甲联赛HD" tvg-logo="https://live.fanmingming.com/tv/中甲联赛HD.png" group-title="AnHui_telecom",中甲联赛HD
-http://114.107.2.142:2000/rtp/238.1.79.39:4424
+http://60.168.227.225:2000/rtp/238.1.79.39:4424
 #EXTINF:-1 tvg-id="卡酷少儿" tvg-name="卡酷少儿" tvg-logo="https://live.fanmingming.com/tv/卡酷少儿.png" group-title="AnHui_telecom",卡酷少儿
-http://114.107.2.142:2000/rtp/238.1.78.97:6648
+http://60.168.227.225:2000/rtp/238.1.78.97:6648
 #EXTINF:-1 tvg-id="哈哈炫动" tvg-name="哈哈炫动" tvg-logo="https://live.fanmingming.com/tv/哈哈炫动.png" group-title="AnHui_telecom",哈哈炫动
-http://114.107.2.142:2000/rtp/238.1.78.82:6528
+http://60.168.227.225:2000/rtp/238.1.78.82:6528
 #EXTINF:-1 tvg-id="金鹰卡通" tvg-name="金鹰卡通" tvg-logo="https://live.fanmingming.com/tv/金鹰卡通.png" group-title="AnHui_telecom",金鹰卡通
-http://114.107.2.142:2000/rtp/238.1.78.100:6672
+http://60.168.227.225:2000/rtp/238.1.78.100:6672
 #EXTINF:-1 tvg-id="山东教育卫视" tvg-name="山东教育卫视" tvg-logo="https://live.fanmingming.com/tv/山东教育卫视.png" group-title="AnHui_telecom",山东教育卫视
-http://114.107.2.142:2000/rtp/238.1.78.254:7904
+http://60.168.227.225:2000/rtp/238.1.78.254:7904
 #EXTINF:-1 tvg-id="财富天下" tvg-name="财富天下" tvg-logo="https://live.fanmingming.com/tv/财富天下.png" group-title="AnHui_telecom",财富天下
-http://114.107.2.142:2000/rtp/238.1.78.25:6128
+http://60.168.227.225:2000/rtp/238.1.78.25:6128
 #EXTINF:-1 tvg-id="东方财*浦东" tvg-name="东方财*浦东" tvg-logo="https://live.fanmingming.com/tv/东方财*浦东.png" group-title="AnHui_telecom",东方财*浦东
-http://114.107.2.142:2000/rtp/238.1.78.73:6456
+http://60.168.227.225:2000/rtp/238.1.78.73:6456
 #EXTINF:-1 tvg-id="都市剧场" tvg-name="都市剧场" tvg-logo="https://live.fanmingming.com/tv/都市剧场.png" group-title="AnHui_telecom",都市剧场
-http://114.107.2.142:2000/rtp/238.1.78.74:6464
+http://60.168.227.225:2000/rtp/238.1.78.74:6464
 #EXTINF:-1 tvg-id="金色频道" tvg-name="金色频道" tvg-logo="https://live.fanmingming.com/tv/金色频道.png" group-title="AnHui_telecom",金色频道
-http://114.107.2.142:2000/rtp/238.1.78.76:6480
+http://60.168.227.225:2000/rtp/238.1.78.76:6480
 #EXTINF:-1 tvg-id="游戏风云" tvg-name="游戏风云" tvg-logo="https://live.fanmingming.com/tv/游戏风云.png" group-title="AnHui_telecom",游戏风云
-http://114.107.2.142:2000/rtp/238.1.78.81:6520
+http://60.168.227.225:2000/rtp/238.1.78.81:6520
 #EXTINF:-1 tvg-id="法治天地" tvg-name="法治天地" tvg-logo="https://live.fanmingming.com/tv/法治天地.png" group-title="AnHui_telecom",法治天地
-http://114.107.2.142:2000/rtp/238.1.78.84:6544
+http://60.168.227.225:2000/rtp/238.1.78.84:6544
 #EXTINF:-1 tvg-id="七彩戏剧" tvg-name="七彩戏剧" tvg-logo="https://live.fanmingming.com/tv/七彩戏剧.png" group-title="AnHui_telecom",七彩戏剧
-http://114.107.2.142:2000/rtp/238.1.78.85:6552
+http://60.168.227.225:2000/rtp/238.1.78.85:6552
 #EXTINF:-1 tvg-id="合肥新闻频道" tvg-name="合肥新闻频道" tvg-logo="https://live.fanmingming.com/tv/合肥新闻频道.png" group-title="AnHui_telecom",合肥新闻频道
-http://114.107.2.142:2000/rtp/238.1.78.111:6760
+http://60.168.227.225:2000/rtp/238.1.78.111:6760
 #EXTINF:-1 tvg-id="肥东新闻综合" tvg-name="肥东新闻综合" tvg-logo="https://live.fanmingming.com/tv/肥东新闻综合.png" group-title="AnHui_telecom",肥东新闻综合
-http://114.107.2.142:2000/rtp/238.1.78.183:7336
+http://60.168.227.225:2000/rtp/238.1.78.183:7336
 #EXTINF:-1 tvg-id="肥东经济生活" tvg-name="肥东经济生活" tvg-logo="https://live.fanmingming.com/tv/肥东经济生活.png" group-title="AnHui_telecom",肥东经济生活
-http://114.107.2.142:2000/rtp/238.1.78.184:7344
+http://60.168.227.225:2000/rtp/238.1.78.184:7344
 #EXTINF:-1 tvg-id="肥西新闻综合" tvg-name="肥西新闻综合" tvg-logo="https://live.fanmingming.com/tv/肥西新闻综合.png" group-title="AnHui_telecom",肥西新闻综合
-http://114.107.2.142:2000/rtp/238.1.78.185:7352
+http://60.168.227.225:2000/rtp/238.1.78.185:7352
 #EXTINF:-1 tvg-id="长丰电视台" tvg-name="长丰电视台" tvg-logo="https://live.fanmingming.com/tv/长丰电视台.png" group-title="AnHui_telecom",长丰电视台
-http://114.107.2.142:2000/rtp/238.1.78.182:7328
+http://60.168.227.225:2000/rtp/238.1.78.182:7328
 #EXTINF:-1 tvg-id="滁州新闻综合" tvg-name="滁州新闻综合" tvg-logo="https://live.fanmingming.com/tv/滁州新闻综合.png" group-title="AnHui_telecom",滁州新闻综合
-http://114.107.2.142:2000/rtp/238.1.78.132:6928
+http://60.168.227.225:2000/rtp/238.1.78.132:6928
 #EXTINF:-1 tvg-id="滁州公共频道" tvg-name="滁州公共频道" tvg-logo="https://live.fanmingming.com/tv/滁州公共频道.png" group-title="AnHui_telecom",滁州公共频道
-http://114.107.2.142:2000/rtp/238.1.78.133:6936
+http://60.168.227.225:2000/rtp/238.1.78.133:6936
 #EXTINF:-1 tvg-id="滁州科教频道" tvg-name="滁州科教频道" tvg-logo="https://live.fanmingming.com/tv/滁州科教频道.png" group-title="AnHui_telecom",滁州科教频道
-http://114.107.2.142:2000/rtp/238.1.78.134:6944
+http://60.168.227.225:2000/rtp/238.1.78.134:6944
 #EXTINF:-1 tvg-id="全椒综合频道" tvg-name="全椒综合频道" tvg-logo="https://live.fanmingming.com/tv/全椒综合频道.png" group-title="AnHui_telecom",全椒综合频道
-http://114.107.2.142:2000/rtp/238.1.78.203:7496
+http://60.168.227.225:2000/rtp/238.1.78.203:7496
 #EXTINF:-1 tvg-id="来安新闻综合" tvg-name="来安新闻综合" tvg-logo="https://live.fanmingming.com/tv/来安新闻综合.png" group-title="AnHui_telecom",来安新闻综合
-http://114.107.2.142:2000/rtp/238.1.78.204:7504
+http://60.168.227.225:2000/rtp/238.1.78.204:7504
 #EXTINF:-1 tvg-id="定远新闻综合" tvg-name="定远新闻综合" tvg-logo="https://live.fanmingming.com/tv/定远新闻综合.png" group-title="AnHui_telecom",定远新闻综合
-http://114.107.2.142:2000/rtp/238.1.78.205:7512
+http://60.168.227.225:2000/rtp/238.1.78.205:7512
 #EXTINF:-1 tvg-id="凤阳新闻频道" tvg-name="凤阳新闻频道" tvg-logo="https://live.fanmingming.com/tv/凤阳新闻频道.png" group-title="AnHui_telecom",凤阳新闻频道
-http://114.107.2.142:2000/rtp/238.1.78.207:7528
+http://60.168.227.225:2000/rtp/238.1.78.207:7528
 #EXTINF:-1 tvg-id="明光综合频道" tvg-name="明光综合频道" tvg-logo="https://live.fanmingming.com/tv/明光综合频道.png" group-title="AnHui_telecom",明光综合频道
-http://114.107.2.142:2000/rtp/238.1.78.208:7536
+http://60.168.227.225:2000/rtp/238.1.78.208:7536
 #EXTINF:-1 tvg-id="芜湖新闻综合" tvg-name="芜湖新闻综合" tvg-logo="https://live.fanmingming.com/tv/芜湖新闻综合.png" group-title="AnHui_telecom",芜湖新闻综合
-http://114.107.2.142:2000/rtp/238.1.78.112:6768
+http://60.168.227.225:2000/rtp/238.1.78.112:6768
 #EXTINF:-1 tvg-id="芜湖公共频道" tvg-name="芜湖公共频道" tvg-logo="https://live.fanmingming.com/tv/芜湖公共频道.png" group-title="AnHui_telecom",芜湖公共频道
-http://114.107.2.142:2000/rtp/238.1.78.80:6512
+http://60.168.227.225:2000/rtp/238.1.78.80:6512
 #EXTINF:-1 tvg-id="芜湖生活频道" tvg-name="芜湖生活频道" tvg-logo="https://live.fanmingming.com/tv/芜湖生活频道.png" group-title="AnHui_telecom",芜湖生活频道
-http://114.107.2.142:2000/rtp/238.1.78.152:7088
+http://60.168.227.225:2000/rtp/238.1.78.152:7088
 #EXTINF:-1 tvg-id="芜湖教育频道" tvg-name="芜湖教育频道" tvg-logo="https://live.fanmingming.com/tv/芜湖教育频道.png" group-title="AnHui_telecom",芜湖教育频道
-http://114.107.2.142:2000/rtp/238.1.78.167:7208
+http://60.168.227.225:2000/rtp/238.1.78.167:7208
 #EXTINF:-1 tvg-id="湾沚新闻综合" tvg-name="湾沚新闻综合" tvg-logo="https://live.fanmingming.com/tv/湾沚新闻综合.png" group-title="AnHui_telecom",湾沚新闻综合
-http://114.107.2.142:2000/rtp/238.1.78.187:7368
+http://60.168.227.225:2000/rtp/238.1.78.187:7368
 #EXTINF:-1 tvg-id="繁昌新闻综合" tvg-name="繁昌新闻综合" tvg-logo="https://live.fanmingming.com/tv/繁昌新闻综合.png" group-title="AnHui_telecom",繁昌新闻综合
-http://114.107.2.142:2000/rtp/238.1.78.190:7392
+http://60.168.227.225:2000/rtp/238.1.78.190:7392
 #EXTINF:-1 tvg-id="无为新闻频道" tvg-name="无为新闻频道" tvg-logo="https://live.fanmingming.com/tv/无为新闻频道.png" group-title="AnHui_telecom",无为新闻频道
-http://114.107.2.142:2000/rtp/238.1.78.188:7376
+http://60.168.227.225:2000/rtp/238.1.78.188:7376
 #EXTINF:-1 tvg-id="南陵新闻综合" tvg-name="南陵新闻综合" tvg-logo="https://live.fanmingming.com/tv/南陵新闻综合.png" group-title="AnHui_telecom",南陵新闻综合
-http://114.107.2.142:2000/rtp/238.1.78.189:7384
+http://60.168.227.225:2000/rtp/238.1.78.189:7384
 #EXTINF:-1 tvg-id="马鞍山新闻综合" tvg-name="马鞍山新闻综合" tvg-logo="https://live.fanmingming.com/tv/马鞍山新闻综合.png" group-title="AnHui_telecom",马鞍山新闻综合
-http://114.107.2.142:2000/rtp/238.1.79.15:4232
+http://60.168.227.225:2000/rtp/238.1.79.15:4232
 #EXTINF:-1 tvg-id="马鞍山公共频道" tvg-name="马鞍山公共频道" tvg-logo="https://live.fanmingming.com/tv/马鞍山公共频道.png" group-title="AnHui_telecom",马鞍山公共频道
-http://114.107.2.142:2000/rtp/238.1.78.77:6488
+http://60.168.227.225:2000/rtp/238.1.78.77:6488
 #EXTINF:-1 tvg-id="安庆新闻综合" tvg-name="安庆新闻综合" tvg-logo="https://live.fanmingming.com/tv/安庆新闻综合.png" group-title="AnHui_telecom",安庆新闻综合
-http://114.107.2.142:2000/rtp/238.1.78.117:6808
+http://60.168.227.225:2000/rtp/238.1.78.117:6808
 #EXTINF:-1 tvg-id="安庆公共频道" tvg-name="安庆公共频道" tvg-logo="https://live.fanmingming.com/tv/安庆公共频道.png" group-title="AnHui_telecom",安庆公共频道
-http://114.107.2.142:2000/rtp/238.1.78.118:6816
+http://60.168.227.225:2000/rtp/238.1.78.118:6816
 #EXTINF:-1 tvg-id="安庆教育频道" tvg-name="安庆教育频道" tvg-logo="https://live.fanmingming.com/tv/安庆教育频道.png" group-title="AnHui_telecom",安庆教育频道
-http://114.107.2.142:2000/rtp/238.1.78.120:6832
+http://60.168.227.225:2000/rtp/238.1.78.120:6832
 #EXTINF:-1 tvg-id="潜山综合频道" tvg-name="潜山综合频道" tvg-logo="https://live.fanmingming.com/tv/潜山综合频道.png" group-title="AnHui_telecom",潜山综合频道
-http://114.107.2.142:2000/rtp/238.1.78.192:7408
+http://60.168.227.225:2000/rtp/238.1.78.192:7408
 #EXTINF:-1 tvg-id="桐城综合频道" tvg-name="桐城综合频道" tvg-logo="https://live.fanmingming.com/tv/桐城综合频道.png" group-title="AnHui_telecom",桐城综合频道
-http://114.107.2.142:2000/rtp/238.1.78.28:6152
+http://60.168.227.225:2000/rtp/238.1.78.28:6152
 #EXTINF:-1 tvg-id="太湖新闻综合" tvg-name="太湖新闻综合" tvg-logo="https://live.fanmingming.com/tv/太湖新闻综合.png" group-title="AnHui_telecom",太湖新闻综合
-http://114.107.2.142:2000/rtp/238.1.79.12:4208
+http://60.168.227.225:2000/rtp/238.1.79.12:4208
 #EXTINF:-1 tvg-id="黄山新闻综合" tvg-name="黄山新闻综合" tvg-logo="https://live.fanmingming.com/tv/黄山新闻综合.png" group-title="AnHui_telecom",黄山新闻综合
-http://114.107.2.142:2000/rtp/238.1.78.130:6912
+http://60.168.227.225:2000/rtp/238.1.78.130:6912
 #EXTINF:-1 tvg-id="黄山公共频道" tvg-name="黄山公共频道" tvg-logo="https://live.fanmingming.com/tv/黄山公共频道.png" group-title="AnHui_telecom",黄山公共频道
-http://114.107.2.142:2000/rtp/238.1.78.131:6920
+http://60.168.227.225:2000/rtp/238.1.78.131:6920
 #EXTINF:-1 tvg-id="徽州新闻频道" tvg-name="徽州新闻频道" tvg-logo="https://live.fanmingming.com/tv/徽州新闻频道.png" group-title="AnHui_telecom",徽州新闻频道
-http://114.107.2.142:2000/rtp/238.1.78.138:6976
+http://60.168.227.225:2000/rtp/238.1.78.138:6976
 #EXTINF:-1 tvg-id="太平电视台" tvg-name="太平电视台" tvg-logo="https://live.fanmingming.com/tv/太平电视台.png" group-title="AnHui_telecom",太平电视台
-http://114.107.2.142:2000/rtp/238.1.78.199:7464
+http://60.168.227.225:2000/rtp/238.1.78.199:7464
 #EXTINF:-1 tvg-id="歙县综合频道" tvg-name="歙县综合频道" tvg-logo="https://live.fanmingming.com/tv/歙县综合频道.png" group-title="AnHui_telecom",歙县综合频道
-http://114.107.2.142:2000/rtp/238.1.78.200:7472
+http://60.168.227.225:2000/rtp/238.1.78.200:7472
 #EXTINF:-1 tvg-id="休宁新闻综合" tvg-name="休宁新闻综合" tvg-logo="https://live.fanmingming.com/tv/休宁新闻综合.png" group-title="AnHui_telecom",休宁新闻综合
-http://114.107.2.142:2000/rtp/238.1.79.20:4272
+http://60.168.227.225:2000/rtp/238.1.79.20:4272
 #EXTINF:-1 tvg-id="祁门综合频道" tvg-name="祁门综合频道" tvg-logo="https://live.fanmingming.com/tv/祁门综合频道.png" group-title="AnHui_telecom",祁门综合频道
-http://114.107.2.142:2000/rtp/238.1.79.14:4224
+http://60.168.227.225:2000/rtp/238.1.79.14:4224
 #EXTINF:-1 tvg-id="黟县新闻综合" tvg-name="黟县新闻综合" tvg-logo="https://live.fanmingming.com/tv/黟县新闻综合.png" group-title="AnHui_telecom",黟县新闻综合
-http://114.107.2.142:2000/rtp/238.1.78.149:7064
+http://60.168.227.225:2000/rtp/238.1.78.149:7064
 #EXTINF:-1 tvg-id="宣城综合频道" tvg-name="宣城综合频道" tvg-logo="https://live.fanmingming.com/tv/宣城综合频道.png" group-title="AnHui_telecom",宣城综合频道
-http://114.107.2.142:2000/rtp/238.1.78.142:7008
+http://60.168.227.225:2000/rtp/238.1.78.142:7008
 #EXTINF:-1 tvg-id="宣城公共频道" tvg-name="宣城公共频道" tvg-logo="https://live.fanmingming.com/tv/宣城公共频道.png" group-title="AnHui_telecom",宣城公共频道
-http://114.107.2.142:2000/rtp/238.1.78.143:7016
+http://60.168.227.225:2000/rtp/238.1.78.143:7016
 #EXTINF:-1 tvg-id="广德新闻综合" tvg-name="广德新闻综合" tvg-logo="https://live.fanmingming.com/tv/广德新闻综合.png" group-title="AnHui_telecom",广德新闻综合
-http://114.107.2.142:2000/rtp/238.1.78.212:7568
+http://60.168.227.225:2000/rtp/238.1.78.212:7568
 #EXTINF:-1 tvg-id="广德生活频道" tvg-name="广德生活频道" tvg-logo="https://live.fanmingming.com/tv/广德生活频道.png" group-title="AnHui_telecom",广德生活频道
-http://114.107.2.142:2000/rtp/238.1.78.213:7576
+http://60.168.227.225:2000/rtp/238.1.78.213:7576
 #EXTINF:-1 tvg-id="郎溪新闻频道" tvg-name="郎溪新闻频道" tvg-logo="https://live.fanmingming.com/tv/郎溪新闻频道.png" group-title="AnHui_telecom",郎溪新闻频道
-http://114.107.2.142:2000/rtp/238.1.78.214:7584
+http://60.168.227.225:2000/rtp/238.1.78.214:7584
 #EXTINF:-1 tvg-id="旌德新闻综合" tvg-name="旌德新闻综合" tvg-logo="https://live.fanmingming.com/tv/旌德新闻综合.png" group-title="AnHui_telecom",旌德新闻综合
-http://114.107.2.142:2000/rtp/238.1.78.215:7592
+http://60.168.227.225:2000/rtp/238.1.78.215:7592
 #EXTINF:-1 tvg-id="宁国新闻综合" tvg-name="宁国新闻综合" tvg-logo="https://live.fanmingming.com/tv/宁国新闻综合.png" group-title="AnHui_telecom",宁国新闻综合
-http://114.107.2.142:2000/rtp/238.1.78.216:7600
+http://60.168.227.225:2000/rtp/238.1.78.216:7600
 #EXTINF:-1 tvg-id="绩溪新闻频道" tvg-name="绩溪新闻频道" tvg-logo="https://live.fanmingming.com/tv/绩溪新闻频道.png" group-title="AnHui_telecom",绩溪新闻频道
-http://114.107.2.142:2000/rtp/238.1.78.218:7616
+http://60.168.227.225:2000/rtp/238.1.78.218:7616
 #EXTINF:-1 tvg-id="池州新闻综合" tvg-name="池州新闻综合" tvg-logo="https://live.fanmingming.com/tv/池州新闻综合.png" group-title="AnHui_telecom",池州新闻综合
-http://114.107.2.142:2000/rtp/238.1.78.147:7048
+http://60.168.227.225:2000/rtp/238.1.78.147:7048
 #EXTINF:-1 tvg-id="池州公共频道" tvg-name="池州公共频道" tvg-logo="https://live.fanmingming.com/tv/池州公共频道.png" group-title="AnHui_telecom",池州公共频道
-http://114.107.2.142:2000/rtp/238.1.78.148:7056
+http://60.168.227.225:2000/rtp/238.1.78.148:7056
 #EXTINF:-1 tvg-id="石台综合频道" tvg-name="石台综合频道" tvg-logo="https://live.fanmingming.com/tv/石台综合频道.png" group-title="AnHui_telecom",石台综合频道
-http://114.107.2.142:2000/rtp/238.1.78.221:7640
+http://60.168.227.225:2000/rtp/238.1.78.221:7640
 #EXTINF:-1 tvg-id="东至综合频道" tvg-name="东至综合频道" tvg-logo="https://live.fanmingming.com/tv/东至综合频道.png" group-title="AnHui_telecom",东至综合频道
-http://114.107.2.142:2000/rtp/238.1.79.13:4216
+http://60.168.227.225:2000/rtp/238.1.79.13:4216
 #EXTINF:-1 tvg-id="铜陵新闻综合" tvg-name="铜陵新闻综合" tvg-logo="https://live.fanmingming.com/tv/铜陵新闻综合.png" group-title="AnHui_telecom",铜陵新闻综合
-http://114.107.2.142:2000/rtp/238.1.78.139:6984
+http://60.168.227.225:2000/rtp/238.1.78.139:6984
 #EXTINF:-1 tvg-id="铜陵公共频道" tvg-name="铜陵公共频道" tvg-logo="https://live.fanmingming.com/tv/铜陵公共频道.png" group-title="AnHui_telecom",铜陵公共频道
-http://114.107.2.142:2000/rtp/238.1.78.140:6992
+http://60.168.227.225:2000/rtp/238.1.78.140:6992
 #EXTINF:-1 tvg-id="铜陵科教频道" tvg-name="铜陵科教频道" tvg-logo="https://live.fanmingming.com/tv/铜陵科教频道.png" group-title="AnHui_telecom",铜陵科教频道
-http://114.107.2.142:2000/rtp/238.1.78.141:7000
+http://60.168.227.225:2000/rtp/238.1.78.141:7000
 #EXTINF:-1 tvg-id="义安新闻综合" tvg-name="义安新闻综合" tvg-logo="https://live.fanmingming.com/tv/义安新闻综合.png" group-title="AnHui_telecom",义安新闻综合
-http://114.107.2.142:2000/rtp/238.1.78.211:7560
+http://60.168.227.225:2000/rtp/238.1.78.211:7560
 #EXTINF:-1 tvg-id="枞阳电视台" tvg-name="枞阳电视台" tvg-logo="https://live.fanmingming.com/tv/枞阳电视台.png" group-title="AnHui_telecom",枞阳电视台
-http://114.107.2.142:2000/rtp/238.1.78.210:7552
+http://60.168.227.225:2000/rtp/238.1.78.210:7552
 #EXTINF:-1 tvg-id="六安综合频道" tvg-name="六安综合频道" tvg-logo="https://live.fanmingming.com/tv/六安综合频道.png" group-title="AnHui_telecom",六安综合频道
-http://114.107.2.142:2000/rtp/238.1.78.144:7024
+http://60.168.227.225:2000/rtp/238.1.78.144:7024
 #EXTINF:-1 tvg-id="六安公共频道" tvg-name="六安公共频道" tvg-logo="https://live.fanmingming.com/tv/六安公共频道.png" group-title="AnHui_telecom",六安公共频道
-http://114.107.2.142:2000/rtp/238.1.78.145:7032
+http://60.168.227.225:2000/rtp/238.1.78.145:7032
 #EXTINF:-1 tvg-id="霍山综合频道" tvg-name="霍山综合频道" tvg-logo="https://live.fanmingming.com/tv/霍山综合频道.png" group-title="AnHui_telecom",霍山综合频道
-http://114.107.2.142:2000/rtp/238.1.78.220:7632
+http://60.168.227.225:2000/rtp/238.1.78.220:7632
 #EXTINF:-1 tvg-id="霍邱新闻综合" tvg-name="霍邱新闻综合" tvg-logo="https://live.fanmingming.com/tv/霍邱新闻综合.png" group-title="AnHui_telecom",霍邱新闻综合
-http://114.107.2.142:2000/rtp/238.1.78.119:6824
+http://60.168.227.225:2000/rtp/238.1.78.119:6824
 #EXTINF:-1 tvg-id="金寨综合频道" tvg-name="金寨综合频道" tvg-logo="https://live.fanmingming.com/tv/金寨综合频道.png" group-title="AnHui_telecom",金寨综合频道
-http://114.107.2.142:2000/rtp/238.1.79.21:4280
+http://60.168.227.225:2000/rtp/238.1.79.21:4280
 #EXTINF:-1 tvg-id="淮南新闻综合" tvg-name="淮南新闻综合" tvg-logo="https://live.fanmingming.com/tv/淮南新闻综合.png" group-title="AnHui_telecom",淮南新闻综合
-http://114.107.2.142:2000/rtp/238.1.78.113:6776
+http://60.168.227.225:2000/rtp/238.1.78.113:6776
 #EXTINF:-1 tvg-id="淮南公共频道" tvg-name="淮南公共频道" tvg-logo="https://live.fanmingming.com/tv/淮南公共频道.png" group-title="AnHui_telecom",淮南公共频道
-http://114.107.2.142:2000/rtp/238.1.78.114:6784
+http://60.168.227.225:2000/rtp/238.1.78.114:6784
 #EXTINF:-1 tvg-id="寿县新闻综合" tvg-name="寿县新闻综合" tvg-logo="https://live.fanmingming.com/tv/寿县新闻综合.png" group-title="AnHui_telecom",寿县新闻综合
-http://114.107.2.142:2000/rtp/238.1.78.146:7040
+http://60.168.227.225:2000/rtp/238.1.78.146:7040
 #EXTINF:-1 tvg-id="淮北新闻综合" tvg-name="淮北新闻综合" tvg-logo="https://live.fanmingming.com/tv/淮北新闻综合.png" group-title="AnHui_telecom",淮北新闻综合
-http://114.107.2.142:2000/rtp/238.1.78.135:6952
+http://60.168.227.225:2000/rtp/238.1.78.135:6952
 #EXTINF:-1 tvg-id="淮北公共频道" tvg-name="淮北公共频道" tvg-logo="https://live.fanmingming.com/tv/淮北公共频道.png" group-title="AnHui_telecom",淮北公共频道
-http://114.107.2.142:2000/rtp/238.1.78.136:6960
+http://60.168.227.225:2000/rtp/238.1.78.136:6960
 #EXTINF:-1 tvg-id="淮北教育频道" tvg-name="淮北教育频道" tvg-logo="https://live.fanmingming.com/tv/淮北教育频道.png" group-title="AnHui_telecom",淮北教育频道
-http://114.107.2.142:2000/rtp/238.1.78.137:6968
+http://60.168.227.225:2000/rtp/238.1.78.137:6968
 #EXTINF:-1 tvg-id="濉溪新闻频道" tvg-name="濉溪新闻频道" tvg-logo="https://live.fanmingming.com/tv/濉溪新闻频道.png" group-title="AnHui_telecom",濉溪新闻频道
-http://114.107.2.142:2000/rtp/238.1.78.209:7544
+http://60.168.227.225:2000/rtp/238.1.78.209:7544
 #EXTINF:-1 tvg-id="宿州新闻综合" tvg-name="宿州新闻综合" tvg-logo="https://live.fanmingming.com/tv/宿州新闻综合.png" group-title="AnHui_telecom",宿州新闻综合
-http://114.107.2.142:2000/rtp/238.1.78.121:6840
+http://60.168.227.225:2000/rtp/238.1.78.121:6840
 #EXTINF:-1 tvg-id="宿州公共频道" tvg-name="宿州公共频道" tvg-logo="https://live.fanmingming.com/tv/宿州公共频道.png" group-title="AnHui_telecom",宿州公共频道
-http://114.107.2.142:2000/rtp/238.1.78.122:6848
+http://60.168.227.225:2000/rtp/238.1.78.122:6848
 #EXTINF:-1 tvg-id="宿州科教频道" tvg-name="宿州科教频道" tvg-logo="https://live.fanmingming.com/tv/宿州科教频道.png" group-title="AnHui_telecom",宿州科教频道
-http://114.107.2.142:2000/rtp/238.1.78.123:6856
+http://60.168.227.225:2000/rtp/238.1.78.123:6856
 #EXTINF:-1 tvg-id="萧县新闻综合" tvg-name="萧县新闻综合" tvg-logo="https://live.fanmingming.com/tv/萧县新闻综合.png" group-title="AnHui_telecom",萧县新闻综合
-http://114.107.2.142:2000/rtp/238.1.79.46:4480
+http://60.168.227.225:2000/rtp/238.1.79.46:4480
 #EXTINF:-1 tvg-id="泗县新闻频道" tvg-name="泗县新闻频道" tvg-logo="https://live.fanmingming.com/tv/泗县新闻频道.png" group-title="AnHui_telecom",泗县新闻频道
-http://114.107.2.142:2000/rtp/238.1.78.193:7416
+http://60.168.227.225:2000/rtp/238.1.78.193:7416
 #EXTINF:-1 tvg-id="蚌埠新闻综合" tvg-name="蚌埠新闻综合" tvg-logo="https://live.fanmingming.com/tv/蚌埠新闻综合.png" group-title="AnHui_telecom",蚌埠新闻综合
-http://114.107.2.142:2000/rtp/238.1.78.180:7312
+http://60.168.227.225:2000/rtp/238.1.78.180:7312
 #EXTINF:-1 tvg-id="蚌埠公共频道" tvg-name="蚌埠公共频道" tvg-logo="https://live.fanmingming.com/tv/蚌埠公共频道.png" group-title="AnHui_telecom",蚌埠公共频道
-http://114.107.2.142:2000/rtp/238.1.78.181:7320
+http://60.168.227.225:2000/rtp/238.1.78.181:7320
 #EXTINF:-1 tvg-id="五河新闻综合" tvg-name="五河新闻综合" tvg-logo="https://live.fanmingming.com/tv/五河新闻综合.png" group-title="AnHui_telecom",五河新闻综合
-http://114.107.2.142:2000/rtp/238.1.79.52:4528
+http://60.168.227.225:2000/rtp/238.1.79.52:4528
 #EXTINF:-1 tvg-id="固镇新闻综合" tvg-name="固镇新闻综合" tvg-logo="https://live.fanmingming.com/tv/固镇新闻综合.png" group-title="AnHui_telecom",固镇新闻综合
-http://114.107.2.142:2000/rtp/238.1.79.47:4488
+http://60.168.227.225:2000/rtp/238.1.79.47:4488
 #EXTINF:-1 tvg-id="阜阳新闻综合" tvg-name="阜阳新闻综合" tvg-logo="https://live.fanmingming.com/tv/阜阳新闻综合.png" group-title="AnHui_telecom",阜阳新闻综合
-http://114.107.2.142:2000/rtp/238.1.78.124:6864
+http://60.168.227.225:2000/rtp/238.1.78.124:6864
 #EXTINF:-1 tvg-id="阜阳公共频道" tvg-name="阜阳公共频道" tvg-logo="https://live.fanmingming.com/tv/阜阳公共频道.png" group-title="AnHui_telecom",阜阳公共频道
-http://114.107.2.142:2000/rtp/238.1.78.125:6872
+http://60.168.227.225:2000/rtp/238.1.78.125:6872
 #EXTINF:-1 tvg-id="阜阳教育频道" tvg-name="阜阳教育频道" tvg-logo="https://live.fanmingming.com/tv/阜阳教育频道.png" group-title="AnHui_telecom",阜阳教育频道
-http://114.107.2.142:2000/rtp/238.1.78.126:6880
+http://60.168.227.225:2000/rtp/238.1.78.126:6880
 #EXTINF:-1 tvg-id="阜阳都市频道" tvg-name="阜阳都市频道" tvg-logo="https://live.fanmingming.com/tv/阜阳都市频道.png" group-title="AnHui_telecom",阜阳都市频道
-http://114.107.2.142:2000/rtp/238.1.78.127:6888
+http://60.168.227.225:2000/rtp/238.1.78.127:6888
 #EXTINF:-1 tvg-id="颍上新闻综合" tvg-name="颍上新闻综合" tvg-logo="https://live.fanmingming.com/tv/颍上新闻综合.png" group-title="AnHui_telecom",颍上新闻综合
-http://114.107.2.142:2000/rtp/238.1.78.194:7424
+http://60.168.227.225:2000/rtp/238.1.78.194:7424
 #EXTINF:-1 tvg-id="界首综合频道" tvg-name="界首综合频道" tvg-logo="https://live.fanmingming.com/tv/界首综合频道.png" group-title="AnHui_telecom",界首综合频道
-http://114.107.2.142:2000/rtp/238.1.78.195:7432
+http://60.168.227.225:2000/rtp/238.1.78.195:7432
 #EXTINF:-1 tvg-id="临泉新闻频道" tvg-name="临泉新闻频道" tvg-logo="https://live.fanmingming.com/tv/临泉新闻频道.png" group-title="AnHui_telecom",临泉新闻频道
-http://114.107.2.142:2000/rtp/238.1.78.29:6160
+http://60.168.227.225:2000/rtp/238.1.78.29:6160
 #EXTINF:-1 tvg-id="阜南新闻综合" tvg-name="阜南新闻综合" tvg-logo="https://live.fanmingming.com/tv/阜南新闻综合.png" group-title="AnHui_telecom",阜南新闻综合
-http://114.107.2.142:2000/rtp/238.1.79.11:4200
+http://60.168.227.225:2000/rtp/238.1.79.11:4200
 #EXTINF:-1 tvg-id="亳州综合频道" tvg-name="亳州综合频道" tvg-logo="https://live.fanmingming.com/tv/亳州综合频道.png" group-title="AnHui_telecom",亳州综合频道
-http://114.107.2.142:2000/rtp/238.1.78.128:6896
+http://60.168.227.225:2000/rtp/238.1.78.128:6896
 #EXTINF:-1 tvg-id="亳州农村频道" tvg-name="亳州农村频道" tvg-logo="https://live.fanmingming.com/tv/亳州农村频道.png" group-title="AnHui_telecom",亳州农村频道
-http://114.107.2.142:2000/rtp/238.1.78.129:6904
+http://60.168.227.225:2000/rtp/238.1.78.129:6904
 #EXTINF:-1 tvg-id="利辛新闻综合" tvg-name="利辛新闻综合" tvg-logo="https://live.fanmingming.com/tv/利辛新闻综合.png" group-title="AnHui_telecom",利辛新闻综合
-http://114.107.2.142:2000/rtp/238.1.78.196:7440
+http://60.168.227.225:2000/rtp/238.1.78.196:7440
 #EXTINF:-1 tvg-id="涡阳新闻综合" tvg-name="涡阳新闻综合" tvg-logo="https://live.fanmingming.com/tv/涡阳新闻综合.png" group-title="AnHui_telecom",涡阳新闻综合
-http://114.107.2.142:2000/rtp/238.1.78.197:7448
+http://60.168.227.225:2000/rtp/238.1.78.197:7448
 #EXTINF:-1 tvg-id="蒙城新闻频道" tvg-name="蒙城新闻频道" tvg-logo="https://live.fanmingming.com/tv/蒙城新闻频道.png" group-title="AnHui_telecom",蒙城新闻频道
-http://114.107.2.142:2000/rtp/238.1.79.19:4264
+http://60.168.227.225:2000/rtp/238.1.79.19:4264

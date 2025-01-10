@@ -1,249 +1,249 @@
 #EXTM3U
 #EXTM3U x-tvg-url="https://live.fanmingming.com/e.xml"
-# Fri Nov  1 22:52:01 CST 2024
+# Fri Jan 10 19:35:27 CST 2025
 #EXTINF:-1 tvg-id="CCTV1" tvg-name="CCTV1" tvg-logo="https://live.fanmingming.com/tv/CCTV1.png" group-title="ShaanXi_telecom",CCTV1
-http://host.gaoxincloud.cn:4000/rtp/239.112.205.59:5140
+http://1.82.144.50:9898/rtp/239.112.205.59:5140
 #EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV2" tvg-logo="https://live.fanmingming.com/tv/CCTV2.png" group-title="ShaanXi_telecom",CCTV2
-http://host.gaoxincloud.cn:4000/rtp/239.112.205.78:5140
+http://1.82.144.50:9898/rtp/239.112.205.78:5140
 #EXTINF:-1 tvg-id="CCTV3" tvg-name="CCTV3" tvg-logo="https://live.fanmingming.com/tv/CCTV3.png" group-title="ShaanXi_telecom",CCTV3
-http://host.gaoxincloud.cn:4000/rtp/239.112.205.221:5140
+http://1.82.144.50:9898/rtp/239.112.205.221:5140
 #EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV4" tvg-logo="https://live.fanmingming.com/tv/CCTV4.png" group-title="ShaanXi_telecom",CCTV4
-http://host.gaoxincloud.cn:4000/rtp/239.112.205.202:5140
+http://1.82.144.50:9898/rtp/239.112.205.202:5140
 #EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV5" tvg-logo="https://live.fanmingming.com/tv/CCTV5.png" group-title="ShaanXi_telecom",CCTV5
-http://host.gaoxincloud.cn:4000/rtp/239.112.205.222:5140
+http://1.82.144.50:9898/rtp/239.112.205.222:5140
 #EXTINF:-1 tvg-id="CCTV5+" tvg-name="CCTV5+" tvg-logo="https://live.fanmingming.com/tv/CCTV5+.png" group-title="ShaanXi_telecom",CCTV5+
-http://host.gaoxincloud.cn:4000/rtp/239.111.205.13:5140
+http://1.82.144.50:9898/rtp/239.111.205.13:5140
 #EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV6" tvg-logo="https://live.fanmingming.com/tv/CCTV6.png" group-title="ShaanXi_telecom",CCTV6
-http://host.gaoxincloud.cn:4000/rtp/239.112.205.223:5140
+http://1.82.144.50:9898/rtp/239.112.205.223:5140
 #EXTINF:-1 tvg-id="CCTV7" tvg-name="CCTV7" tvg-logo="https://live.fanmingming.com/tv/CCTV7.png" group-title="ShaanXi_telecom",CCTV7
-http://host.gaoxincloud.cn:4000/rtp/239.112.205.83:5140
+http://1.82.144.50:9898/rtp/239.112.205.83:5140
 #EXTINF:-1 tvg-id="CCTV8" tvg-name="CCTV8" tvg-logo="https://live.fanmingming.com/tv/CCTV8.png" group-title="ShaanXi_telecom",CCTV8
-http://host.gaoxincloud.cn:4000/rtp/239.112.205.224:5140
+http://1.82.144.50:9898/rtp/239.112.205.224:5140
 #EXTINF:-1 tvg-id="CCTV9" tvg-name="CCTV9" tvg-logo="https://live.fanmingming.com/tv/CCTV9.png" group-title="ShaanXi_telecom",CCTV9
-http://host.gaoxincloud.cn:4000/rtp/239.112.205.85:5140
+http://1.82.144.50:9898/rtp/239.112.205.85:5140
 #EXTINF:-1 tvg-id="CCTV10" tvg-name="CCTV10" tvg-logo="https://live.fanmingming.com/tv/CCTV10.png" group-title="ShaanXi_telecom",CCTV10
-http://host.gaoxincloud.cn:4000/rtp/239.112.205.86:5140
+http://1.82.144.50:9898/rtp/239.112.205.86:5140
 #EXTINF:-1 tvg-id="CCTV11" tvg-name="CCTV11" tvg-logo="https://live.fanmingming.com/tv/CCTV11.png" group-title="ShaanXi_telecom",CCTV11
-http://host.gaoxincloud.cn:4000/rtp/239.112.205.213:5140
+http://1.82.144.50:9898/rtp/239.112.205.213:5140
 #EXTINF:-1 tvg-id="CCTV12" tvg-name="CCTV12" tvg-logo="https://live.fanmingming.com/tv/CCTV12.png" group-title="ShaanXi_telecom",CCTV12
-http://host.gaoxincloud.cn:4000/rtp/239.112.205.88:5140
+http://1.82.144.50:9898/rtp/239.112.205.88:5140
 #EXTINF:-1 tvg-id="CCTV14" tvg-name="CCTV14" tvg-logo="https://live.fanmingming.com/tv/CCTV14.png" group-title="ShaanXi_telecom",CCTV14
-http://host.gaoxincloud.cn:4000/rtp/239.112.205.91:5140
+http://1.82.144.50:9898/rtp/239.112.205.91:5140
 #EXTINF:-1 tvg-id="CCTV15" tvg-name="CCTV15" tvg-logo="https://live.fanmingming.com/tv/CCTV15.png" group-title="ShaanXi_telecom",CCTV15
-http://host.gaoxincloud.cn:4000/rtp/239.112.205.214:5140
+http://1.82.144.50:9898/rtp/239.112.205.214:5140
 #EXTINF:-1 tvg-id="CCTV16" tvg-name="CCTV16" tvg-logo="https://live.fanmingming.com/tv/CCTV16.png" group-title="ShaanXi_telecom",CCTV16
-http://host.gaoxincloud.cn:4000/rtp/239.111.205.134:5140
+http://1.82.144.50:9898/rtp/239.111.205.134:5140
 #EXTINF:-1 tvg-id="CCTV17" tvg-name="CCTV17" tvg-logo="https://live.fanmingming.com/tv/CCTV17.png" group-title="ShaanXi_telecom",CCTV17
-http://host.gaoxincloud.cn:4000/rtp/239.112.205.211:5140
+http://1.82.144.50:9898/rtp/239.112.205.211:5140
 #EXTINF:-1 tvg-id="CGTN" tvg-name="CGTN" tvg-logo="https://live.fanmingming.com/tv/CGTN.png" group-title="ShaanXi_telecom",CGTN
-http://host.gaoxincloud.cn:4000/rtp/239.111.205.32:5140
+http://1.82.144.50:9898/rtp/239.111.205.32:5140
 #EXTINF:-1 tvg-id="CGTNespsnol" tvg-name="CGTNespsnol" tvg-logo="https://live.fanmingming.com/tv/CGTNespsnol.png" group-title="ShaanXi_telecom",CGTN espsnol
-http://host.gaoxincloud.cn:4000/rtp/239.111.205.33:5140
+http://1.82.144.50:9898/rtp/239.111.205.33:5140
 #EXTINF:-1 tvg-id="CGTNfrancais" tvg-name="CGTNfrancais" tvg-logo="https://live.fanmingming.com/tv/CGTNfrancais.png" group-title="ShaanXi_telecom",CGTN francais
-http://host.gaoxincloud.cn:4000/rtp/239.111.205.34:5140
+http://1.82.144.50:9898/rtp/239.111.205.34:5140
 #EXTINF:-1 tvg-id="陕视直播" tvg-name="陕视直播" tvg-logo="https://live.fanmingming.com/tv/陕视直播.png" group-title="ShaanXi_telecom",陕视直播
-http://host.gaoxincloud.cn:4000/rtp/239.112.205.217:5140
+http://1.82.144.50:9898/rtp/239.112.205.217:5140
 #EXTINF:-1 tvg-id="陕西卫视" tvg-name="陕西卫视" tvg-logo="https://live.fanmingming.com/tv/陕西卫视.png" group-title="ShaanXi_telecom",陕西卫视
-http://host.gaoxincloud.cn:4000/rtp/239.111.205.35:5140
+http://1.82.144.50:9898/rtp/239.111.205.35:5140
 #EXTINF:-1 tvg-id="农林卫视" tvg-name="农林卫视" tvg-logo="https://live.fanmingming.com/tv/农林卫视.png" group-title="ShaanXi_telecom",农林卫视
-http://host.gaoxincloud.cn:4000/rtp/239.112.205.27:5140
+http://1.82.144.50:9898/rtp/239.112.205.27:5140
 #EXTINF:-1 tvg-id="新闻资讯" tvg-name="新闻资讯" tvg-logo="https://live.fanmingming.com/tv/新闻资讯.png" group-title="ShaanXi_telecom",新闻资讯
-http://host.gaoxincloud.cn:4000/rtp/239.111.205.28:5140
+http://1.82.144.50:9898/rtp/239.111.205.28:5140
 #EXTINF:-1 tvg-id="都市青春" tvg-name="都市青春" tvg-logo="https://live.fanmingming.com/tv/都市青春.png" group-title="ShaanXi_telecom",都市青春
-http://host.gaoxincloud.cn:4000/rtp/239.111.205.42:5140
+http://1.82.144.50:9898/rtp/239.111.205.42:5140
 #EXTINF:-1 tvg-id="陕西生活" tvg-name="陕西生活" tvg-logo="https://live.fanmingming.com/tv/陕西生活.png" group-title="ShaanXi_telecom",陕西生活
-http://host.gaoxincloud.cn:4000/rtp/239.112.205.20:5140
+http://1.82.144.50:9898/rtp/239.112.205.20:5140
 #EXTINF:-1 tvg-id="陕西影视" tvg-name="陕西影视" tvg-logo="https://live.fanmingming.com/tv/陕西影视.png" group-title="ShaanXi_telecom",陕西影视
-http://host.gaoxincloud.cn:4000/rtp/239.112.205.21:5140
+http://1.82.144.50:9898/rtp/239.112.205.21:5140
 #EXTINF:-1 tvg-id="陕西公共" tvg-name="陕西公共" tvg-logo="https://live.fanmingming.com/tv/陕西公共.png" group-title="ShaanXi_telecom",陕西公共
-http://host.gaoxincloud.cn:4000/rtp/239.112.205.22:5140
+http://1.82.144.50:9898/rtp/239.112.205.22:5140
 #EXTINF:-1 tvg-id="体育休闲" tvg-name="体育休闲" tvg-logo="https://live.fanmingming.com/tv/体育休闲.png" group-title="ShaanXi_telecom",体育休闲
-http://host.gaoxincloud.cn:4000/rtp/239.111.205.36:5140
+http://1.82.144.50:9898/rtp/239.111.205.36:5140
 #EXTINF:-1 tvg-id="西部电影" tvg-name="西部电影" tvg-logo="https://live.fanmingming.com/tv/西部电影.png" group-title="ShaanXi_telecom",西部电影
-http://host.gaoxincloud.cn:4000/rtp/239.111.205.41:5140
+http://1.82.144.50:9898/rtp/239.111.205.41:5140
 #EXTINF:-1 tvg-id="乐家购物" tvg-name="乐家购物" tvg-logo="https://live.fanmingming.com/tv/乐家购物.png" group-title="ShaanXi_telecom",乐家购物
-http://host.gaoxincloud.cn:4000/rtp/239.112.205.23:5140
+http://1.82.144.50:9898/rtp/239.112.205.23:5140
 #EXTINF:-1 tvg-id="新闻综合" tvg-name="新闻综合" tvg-logo="https://live.fanmingming.com/tv/新闻综合.png" group-title="ShaanXi_telecom",新闻综合
-http://host.gaoxincloud.cn:4000/rtp/239.111.205.242:5140
+http://1.82.144.50:9898/rtp/239.111.205.242:5140
 #EXTINF:-1 tvg-id="都市频道" tvg-name="都市频道" tvg-logo="https://live.fanmingming.com/tv/都市频道.png" group-title="ShaanXi_telecom",都市频道
-http://host.gaoxincloud.cn:4000/rtp/239.111.205.243:5140
+http://1.82.144.50:9898/rtp/239.111.205.243:5140
 #EXTINF:-1 tvg-id="商务资讯" tvg-name="商务资讯" tvg-logo="https://live.fanmingming.com/tv/商务资讯.png" group-title="ShaanXi_telecom",商务资讯
-http://host.gaoxincloud.cn:4000/rtp/239.112.205.174:5140
+http://1.82.144.50:9898/rtp/239.112.205.174:5140
 #EXTINF:-1 tvg-id="影视频道" tvg-name="影视频道" tvg-logo="https://live.fanmingming.com/tv/影视频道.png" group-title="ShaanXi_telecom",影视频道
-http://host.gaoxincloud.cn:4000/rtp/239.112.205.175:5140
+http://1.82.144.50:9898/rtp/239.112.205.175:5140
 #EXTINF:-1 tvg-id="丝路频道" tvg-name="丝路频道" tvg-logo="https://live.fanmingming.com/tv/丝路频道.png" group-title="ShaanXi_telecom",丝路频道
-http://host.gaoxincloud.cn:4000/rtp/239.112.205.176:5140
+http://1.82.144.50:9898/rtp/239.112.205.176:5140
 #EXTINF:-1 tvg-id="西安教育" tvg-name="西安教育" tvg-logo="https://live.fanmingming.com/tv/西安教育.png" group-title="ShaanXi_telecom",西安教育
-http://host.gaoxincloud.cn:4000/rtp/239.112.205.142:5140
+http://1.82.144.50:9898/rtp/239.112.205.142:5140
 #EXTINF:-1 tvg-id="圆点导视" tvg-name="圆点导视" tvg-logo="https://live.fanmingming.com/tv/圆点导视.png" group-title="ShaanXi_telecom",圆点导视
-http://host.gaoxincloud.cn:4000/rtp/239.112.205.237:5140
+http://1.82.144.50:9898/rtp/239.112.205.237:5140
 #EXTINF:-1 tvg-id="圆点生活" tvg-name="圆点生活" tvg-logo="https://live.fanmingming.com/tv/圆点生活.png" group-title="ShaanXi_telecom",圆点生活
-http://host.gaoxincloud.cn:4000/rtp/239.111.205.15:5140
+http://1.82.144.50:9898/rtp/239.111.205.15:5140
 #EXTINF:-1 tvg-id="圆点影视" tvg-name="圆点影视" tvg-logo="https://live.fanmingming.com/tv/圆点影视.png" group-title="ShaanXi_telecom",圆点影视
-http://host.gaoxincloud.cn:4000/rtp/239.111.205.64:5140
+http://1.82.144.50:9898/rtp/239.111.205.64:5140
 #EXTINF:-1 tvg-id="悦美生活" tvg-name="悦美生活" tvg-logo="https://live.fanmingming.com/tv/悦美生活.png" group-title="ShaanXi_telecom",悦美生活
-http://host.gaoxincloud.cn:4000/rtp/239.111.205.30:5140
+http://1.82.144.50:9898/rtp/239.111.205.30:5140
 #EXTINF:-1 tvg-id="曲艺大观" tvg-name="曲艺大观" tvg-logo="https://live.fanmingming.com/tv/曲艺大观.png" group-title="ShaanXi_telecom",曲艺大观
-http://host.gaoxincloud.cn:4000/rtp/239.111.205.31:5140
+http://1.82.144.50:9898/rtp/239.111.205.31:5140
 #EXTINF:-1 tvg-id="睛彩三秦" tvg-name="睛彩三秦" tvg-logo="https://live.fanmingming.com/tv/睛彩三秦.png" group-title="ShaanXi_telecom",睛彩三秦
-http://host.gaoxincloud.cn:4000/rtp/239.112.205.26:5140
+http://1.82.144.50:9898/rtp/239.112.205.26:5140
 #EXTINF:-1 tvg-id="家有购物" tvg-name="家有购物" tvg-logo="https://live.fanmingming.com/tv/家有购物.png" group-title="ShaanXi_telecom",家有购物
-http://host.gaoxincloud.cn:4000/rtp/239.112.205.155:5140
+http://1.82.144.50:9898/rtp/239.112.205.155:5140
 #EXTINF:-1 tvg-id="好享购物" tvg-name="好享购物" tvg-logo="https://live.fanmingming.com/tv/好享购物.png" group-title="ShaanXi_telecom",好享购物
-http://host.gaoxincloud.cn:4000/rtp/239.112.205.156:5140
+http://1.82.144.50:9898/rtp/239.112.205.156:5140
 #EXTINF:-1 tvg-id="风尚购物" tvg-name="风尚购物" tvg-logo="https://live.fanmingming.com/tv/风尚购物.png" group-title="ShaanXi_telecom",风尚购物
-http://host.gaoxincloud.cn:4000/rtp/239.112.205.212:5140
+http://1.82.144.50:9898/rtp/239.112.205.212:5140
 #EXTINF:-1 tvg-id="生态环境" tvg-name="生态环境" tvg-logo="https://live.fanmingming.com/tv/生态环境.png" group-title="ShaanXi_telecom",生态环境
-http://host.gaoxincloud.cn:4000/rtp/239.111.205.60:5140
+http://1.82.144.50:9898/rtp/239.111.205.60:5140
 #EXTINF:-1 tvg-id="环球旅游" tvg-name="环球旅游" tvg-logo="https://live.fanmingming.com/tv/环球旅游.png" group-title="ShaanXi_telecom",环球旅游
-http://host.gaoxincloud.cn:4000/rtp/239.111.205.61:5140
+http://1.82.144.50:9898/rtp/239.111.205.61:5140
 #EXTINF:-1 tvg-id="优优宝贝" tvg-name="优优宝贝" tvg-logo="https://live.fanmingming.com/tv/优优宝贝.png" group-title="ShaanXi_telecom",优优宝贝
-http://host.gaoxincloud.cn:4000/rtp/239.111.205.62:5140
+http://1.82.144.50:9898/rtp/239.111.205.62:5140
 #EXTINF:-1 tvg-id="车迷频道" tvg-name="车迷频道" tvg-logo="https://live.fanmingming.com/tv/车迷频道.png" group-title="ShaanXi_telecom",车迷频道
-http://host.gaoxincloud.cn:4000/rtp/239.111.205.63:5140
+http://1.82.144.50:9898/rtp/239.111.205.63:5140
 #EXTINF:-1 tvg-id="全纪实" tvg-name="全纪实" tvg-logo="https://live.fanmingming.com/tv/全纪实.png" group-title="ShaanXi_telecom",全纪实
-http://host.gaoxincloud.cn:4000/rtp/239.111.205.3:5140
+http://1.82.144.50:9898/rtp/239.111.205.3:5140
 #EXTINF:-1 tvg-id="纪实人文" tvg-name="纪实人文" tvg-logo="https://live.fanmingming.com/tv/纪实人文.png" group-title="ShaanXi_telecom",纪实人文
-http://host.gaoxincloud.cn:4000/rtp/239.112.205.204:5140
+http://1.82.144.50:9898/rtp/239.112.205.204:5140
 #EXTINF:-1 tvg-id="都市剧场" tvg-name="都市剧场" tvg-logo="https://live.fanmingming.com/tv/都市剧场.png" group-title="ShaanXi_telecom",都市剧场
-http://host.gaoxincloud.cn:4000/rtp/239.111.205.2:5140
+http://1.82.144.50:9898/rtp/239.111.205.2:5140
 #EXTINF:-1 tvg-id="欢笑剧场" tvg-name="欢笑剧场" tvg-logo="https://live.fanmingming.com/tv/欢笑剧场.png" group-title="ShaanXi_telecom",欢笑剧场
-http://host.gaoxincloud.cn:4000/rtp/239.112.205.236:5140
+http://1.82.144.50:9898/rtp/239.112.205.236:5140
 #EXTINF:-1 tvg-id="游戏风云" tvg-name="游戏风云" tvg-logo="https://live.fanmingming.com/tv/游戏风云.png" group-title="ShaanXi_telecom",游戏风云
-http://host.gaoxincloud.cn:4000/rtp/239.111.205.4:5140
+http://1.82.144.50:9898/rtp/239.111.205.4:5140
 #EXTINF:-1 tvg-id="CHC家庭影院" tvg-name="CHC家庭影院" tvg-logo="https://live.fanmingming.com/tv/CHC家庭影院.png" group-title="ShaanXi_telecom",CHC家庭影院
-http://host.gaoxincloud.cn:4000/rtp/239.112.205.205:5140
+http://1.82.144.50:9898/rtp/239.112.205.205:5140
 #EXTINF:-1 tvg-id="CHC高清电影" tvg-name="CHC高清电影" tvg-logo="https://live.fanmingming.com/tv/CHC高清电影.png" group-title="ShaanXi_telecom",CHC高清电影
-http://host.gaoxincloud.cn:4000/rtp/239.112.205.206:5140
+http://1.82.144.50:9898/rtp/239.112.205.206:5140
 #EXTINF:-1 tvg-id="CHC动作电影" tvg-name="CHC动作电影" tvg-logo="https://live.fanmingming.com/tv/CHC动作电影.png" group-title="ShaanXi_telecom",CHC动作电影
-http://host.gaoxincloud.cn:4000/rtp/239.112.205.207:5140
+http://1.82.144.50:9898/rtp/239.112.205.207:5140
 #EXTINF:-1 tvg-id="第一剧场" tvg-name="第一剧场" tvg-logo="https://live.fanmingming.com/tv/第一剧场.png" group-title="ShaanXi_telecom",第一剧场
-http://host.gaoxincloud.cn:4000/rtp/239.111.205.65:5140
+http://1.82.144.50:9898/rtp/239.111.205.65:5140
 #EXTINF:-1 tvg-id="风云剧场" tvg-name="风云剧场" tvg-logo="https://live.fanmingming.com/tv/风云剧场.png" group-title="ShaanXi_telecom",风云剧场
-http://host.gaoxincloud.cn:4000/rtp/239.111.205.66:5140
+http://1.82.144.50:9898/rtp/239.111.205.66:5140
 #EXTINF:-1 tvg-id="怀旧剧场" tvg-name="怀旧剧场" tvg-logo="https://live.fanmingming.com/tv/怀旧剧场.png" group-title="ShaanXi_telecom",怀旧剧场
-http://host.gaoxincloud.cn:4000/rtp/239.111.205.67:5140
+http://1.82.144.50:9898/rtp/239.111.205.67:5140
 #EXTINF:-1 tvg-id="风云足球" tvg-name="风云足球" tvg-logo="https://live.fanmingming.com/tv/风云足球.png" group-title="ShaanXi_telecom",风云足球
-http://host.gaoxincloud.cn:4000/rtp/239.111.205.68:5140
+http://1.82.144.50:9898/rtp/239.111.205.68:5140
 #EXTINF:-1 tvg-id="风云音乐" tvg-name="风云音乐" tvg-logo="https://live.fanmingming.com/tv/风云音乐.png" group-title="ShaanXi_telecom",风云音乐
-http://host.gaoxincloud.cn:4000/rtp/239.111.205.69:5140
+http://1.82.144.50:9898/rtp/239.111.205.69:5140
 #EXTINF:-1 tvg-id="央视台球" tvg-name="央视台球" tvg-logo="https://live.fanmingming.com/tv/央视台球.png" group-title="ShaanXi_telecom",央视台球
-http://host.gaoxincloud.cn:4000/rtp/239.111.205.70:5140
+http://1.82.144.50:9898/rtp/239.111.205.70:5140
 #EXTINF:-1 tvg-id="世界地理" tvg-name="世界地理" tvg-logo="https://live.fanmingming.com/tv/世界地理.png" group-title="ShaanXi_telecom",世界地理
-http://host.gaoxincloud.cn:4000/rtp/239.111.205.71:5140
+http://1.82.144.50:9898/rtp/239.111.205.71:5140
 #EXTINF:-1 tvg-id="女性时尚" tvg-name="女性时尚" tvg-logo="https://live.fanmingming.com/tv/女性时尚.png" group-title="ShaanXi_telecom",女性时尚
-http://host.gaoxincloud.cn:4000/rtp/239.111.205.72:5140
+http://1.82.144.50:9898/rtp/239.111.205.72:5140
 #EXTINF:-1 tvg-id="高尔夫网球" tvg-name="高尔夫网球" tvg-logo="https://live.fanmingming.com/tv/高尔夫网球.png" group-title="ShaanXi_telecom",高尔夫网球
-http://host.gaoxincloud.cn:4000/rtp/239.111.205.73:5140
+http://1.82.144.50:9898/rtp/239.111.205.73:5140
 #EXTINF:-1 tvg-id="兵器科技" tvg-name="兵器科技" tvg-logo="https://live.fanmingming.com/tv/兵器科技.png" group-title="ShaanXi_telecom",兵器科技
-http://host.gaoxincloud.cn:4000/rtp/239.111.205.74:5140
+http://1.82.144.50:9898/rtp/239.111.205.74:5140
 #EXTINF:-1 tvg-id="央视文化精品" tvg-name="央视文化精品" tvg-logo="https://live.fanmingming.com/tv/央视文化精品.png" group-title="ShaanXi_telecom",央视文化精品
-http://host.gaoxincloud.cn:4000/rtp/239.111.205.75:5140
+http://1.82.144.50:9898/rtp/239.111.205.75:5140
 #EXTINF:-1 tvg-id="CETV1" tvg-name="CETV1" tvg-logo="https://live.fanmingming.com/tv/CETV1.png" group-title="ShaanXi_telecom",CETV1
-http://host.gaoxincloud.cn:4000/rtp/239.109.205.47:8312
+http://1.82.144.50:9898/rtp/239.109.205.47:8312
 #EXTINF:-1 tvg-id="CETV2" tvg-name="CETV2" tvg-logo="https://live.fanmingming.com/tv/CETV2.png" group-title="ShaanXi_telecom",CETV2
-http://host.gaoxincloud.cn:4000/rtp/239.109.205.48:8320
+http://1.82.144.50:9898/rtp/239.109.205.48:8320
 #EXTINF:-1 tvg-id="CETV4" tvg-name="CETV4" tvg-logo="https://live.fanmingming.com/tv/CETV4.png" group-title="ShaanXi_telecom",CETV4
-http://host.gaoxincloud.cn:4000/rtp/239.109.205.49:8328
+http://1.82.144.50:9898/rtp/239.109.205.49:8328
 #EXTINF:-1 tvg-id="CETV1" tvg-name="CETV1" tvg-logo="https://live.fanmingming.com/tv/CETV1.png" group-title="ShaanXi_telecom",CETV1
-http://host.gaoxincloud.cn:4000/rtp/239.112.205.137:5140
+http://1.82.144.50:9898/rtp/239.112.205.137:5140
 #EXTINF:-1 tvg-id="CETV4" tvg-name="CETV4" tvg-logo="https://live.fanmingming.com/tv/CETV4.png" group-title="ShaanXi_telecom",CETV4
-http://host.gaoxincloud.cn:4000/rtp/239.111.205.169:5140
+http://1.82.144.50:9898/rtp/239.111.205.169:5140
 #EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" tvg-logo="https://live.fanmingming.com/tv/东方卫视.png" group-title="ShaanXi_telecom",东方卫视
-http://host.gaoxincloud.cn:4000/rtp/239.112.205.61:5140
+http://1.82.144.50:9898/rtp/239.112.205.61:5140
 #EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="https://live.fanmingming.com/tv/湖南卫视.png" group-title="ShaanXi_telecom",湖南卫视
-http://host.gaoxincloud.cn:4000/rtp/239.112.205.62:5140
+http://1.82.144.50:9898/rtp/239.112.205.62:5140
 #EXTINF:-1 tvg-id="金鹰纪实" tvg-name="金鹰纪实" tvg-logo="https://live.fanmingming.com/tv/金鹰纪实.png" group-title="ShaanXi_telecom",金鹰纪实
-http://host.gaoxincloud.cn:4000/rtp/239.112.205.203:5140
+http://1.82.144.50:9898/rtp/239.112.205.203:5140
 #EXTINF:-1 tvg-id="金鹰卡通" tvg-name="金鹰卡通" tvg-logo="https://live.fanmingming.com/tv/金鹰卡通.png" group-title="ShaanXi_telecom",金鹰卡通
-http://host.gaoxincloud.cn:4000/rtp/239.112.205.136:5140
+http://1.82.144.50:9898/rtp/239.112.205.136:5140
 #EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" tvg-logo="https://live.fanmingming.com/tv/江苏卫视.png" group-title="ShaanXi_telecom",江苏卫视
-http://host.gaoxincloud.cn:4000/rtp/239.112.205.63:5140
+http://1.82.144.50:9898/rtp/239.112.205.63:5140
 #EXTINF:-1 tvg-id="优漫卡通" tvg-name="优漫卡通" tvg-logo="https://live.fanmingming.com/tv/优漫卡通.png" group-title="ShaanXi_telecom",优漫卡通
-http://host.gaoxincloud.cn:4000/rtp/239.112.205.185:5140
+http://1.82.144.50:9898/rtp/239.112.205.185:5140
 #EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://live.fanmingming.com/tv/浙江卫视.png" group-title="ShaanXi_telecom",浙江卫视
-http://host.gaoxincloud.cn:4000/rtp/239.112.205.64:5140
+http://1.82.144.50:9898/rtp/239.112.205.64:5140
 #EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" tvg-logo="https://live.fanmingming.com/tv/北京卫视.png" group-title="ShaanXi_telecom",北京卫视
-http://host.gaoxincloud.cn:4000/rtp/239.112.205.65:5140
+http://1.82.144.50:9898/rtp/239.112.205.65:5140
 #EXTINF:-1 tvg-id="卡酷动画" tvg-name="卡酷动画" tvg-logo="https://live.fanmingming.com/tv/卡酷动画.png" group-title="ShaanXi_telecom",卡酷动画
-http://host.gaoxincloud.cn:4000/rtp/239.112.205.138:5140
+http://1.82.144.50:9898/rtp/239.112.205.138:5140
 #EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://live.fanmingming.com/tv/广东卫视.png" group-title="ShaanXi_telecom",广东卫视
-http://host.gaoxincloud.cn:4000/rtp/239.112.205.66:5140
+http://1.82.144.50:9898/rtp/239.112.205.66:5140
 #EXTINF:-1 tvg-id="嘉佳卡通" tvg-name="嘉佳卡通" tvg-logo="https://live.fanmingming.com/tv/嘉佳卡通.png" group-title="ShaanXi_telecom",嘉佳卡通
-http://host.gaoxincloud.cn:4000/rtp/239.112.205.135:5140
+http://1.82.144.50:9898/rtp/239.112.205.135:5140
 #EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-logo="https://live.fanmingming.com/tv/深圳卫视.png" group-title="ShaanXi_telecom",深圳卫视
-http://host.gaoxincloud.cn:4000/rtp/239.112.205.67:5140
+http://1.82.144.50:9898/rtp/239.112.205.67:5140
 #EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" tvg-logo="https://live.fanmingming.com/tv/黑龙江卫视.png" group-title="ShaanXi_telecom",黑龙江卫视
-http://host.gaoxincloud.cn:4000/rtp/239.112.205.68:5140
+http://1.82.144.50:9898/rtp/239.112.205.68:5140
 #EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="https://live.fanmingming.com/tv/湖北卫视.png" group-title="ShaanXi_telecom",湖北卫视
-http://host.gaoxincloud.cn:4000/rtp/239.112.205.69:5140
+http://1.82.144.50:9898/rtp/239.112.205.69:5140
 #EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="https://live.fanmingming.com/tv/山东卫视.png" group-title="ShaanXi_telecom",山东卫视
-http://host.gaoxincloud.cn:4000/rtp/239.112.205.70:5140
+http://1.82.144.50:9898/rtp/239.112.205.70:5140
 #EXTINF:-1 tvg-id="山东教育" tvg-name="山东教育" tvg-logo="https://live.fanmingming.com/tv/山东教育.png" group-title="ShaanXi_telecom",山东教育
-http://host.gaoxincloud.cn:4000/rtp/239.109.205.91:8664
+http://1.82.144.50:9898/rtp/239.109.205.91:8664
 #EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://live.fanmingming.com/tv/四川卫视.png" group-title="ShaanXi_telecom",四川卫视
-http://host.gaoxincloud.cn:4000/rtp/239.112.205.184:5140
+http://1.82.144.50:9898/rtp/239.112.205.184:5140
 #EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="https://live.fanmingming.com/tv/安徽卫视.png" group-title="ShaanXi_telecom",安徽卫视
-http://host.gaoxincloud.cn:4000/rtp/239.112.205.72:5140
+http://1.82.144.50:9898/rtp/239.112.205.72:5140
 #EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" tvg-logo="https://live.fanmingming.com/tv/重庆卫视.png" group-title="ShaanXi_telecom",重庆卫视
-http://host.gaoxincloud.cn:4000/rtp/239.112.205.179:5140
+http://1.82.144.50:9898/rtp/239.112.205.179:5140
 #EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="https://live.fanmingming.com/tv/天津卫视.png" group-title="ShaanXi_telecom",天津卫视
-http://host.gaoxincloud.cn:4000/rtp/239.112.205.74:5140
+http://1.82.144.50:9898/rtp/239.112.205.74:5140
 #EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" tvg-logo="https://live.fanmingming.com/tv/东南卫视.png" group-title="ShaanXi_telecom",东南卫视
-http://host.gaoxincloud.cn:4000/rtp/239.112.205.182:5140
+http://1.82.144.50:9898/rtp/239.112.205.182:5140
 #EXTINF:-1 tvg-id="厦门卫视" tvg-name="厦门卫视" tvg-logo="https://live.fanmingming.com/tv/厦门卫视.png" group-title="ShaanXi_telecom",厦门卫视
-http://host.gaoxincloud.cn:4000/rtp/239.112.205.60:5140
+http://1.82.144.50:9898/rtp/239.112.205.60:5140
 #EXTINF:-1 tvg-id="河南卫视" tvg-name="河南卫视" tvg-logo="https://live.fanmingming.com/tv/河南卫视.png" group-title="ShaanXi_telecom",河南卫视
-http://host.gaoxincloud.cn:4000/rtp/239.112.205.180:5140
+http://1.82.144.50:9898/rtp/239.112.205.180:5140
 #EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="https://live.fanmingming.com/tv/江西卫视.png" group-title="ShaanXi_telecom",江西卫视
-http://host.gaoxincloud.cn:4000/rtp/239.111.205.16:5140
+http://1.82.144.50:9898/rtp/239.111.205.16:5140
 #EXTINF:-1 tvg-id="吉林卫视" tvg-name="吉林卫视" tvg-logo="https://live.fanmingming.com/tv/吉林卫视.png" group-title="ShaanXi_telecom",吉林卫视
-http://host.gaoxincloud.cn:4000/rtp/239.112.205.183:5140
+http://1.82.144.50:9898/rtp/239.112.205.183:5140
 #EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://live.fanmingming.com/tv/贵州卫视.png" group-title="ShaanXi_telecom",贵州卫视
-http://host.gaoxincloud.cn:4000/rtp/239.112.205.178:5140
+http://1.82.144.50:9898/rtp/239.112.205.178:5140
 #EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" tvg-logo="https://live.fanmingming.com/tv/辽宁卫视.png" group-title="ShaanXi_telecom",辽宁卫视
-http://host.gaoxincloud.cn:4000/rtp/239.112.205.73:5140
+http://1.82.144.50:9898/rtp/239.112.205.73:5140
 #EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" tvg-logo="https://live.fanmingming.com/tv/河北卫视.png" group-title="ShaanXi_telecom",河北卫视
-http://host.gaoxincloud.cn:4000/rtp/239.112.205.200:5140
+http://1.82.144.50:9898/rtp/239.112.205.200:5140
 #EXTINF:-1 tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="https://live.fanmingming.com/tv/云南卫视.png" group-title="ShaanXi_telecom",云南卫视
-http://host.gaoxincloud.cn:4000/rtp/239.112.205.58:5140
+http://1.82.144.50:9898/rtp/239.112.205.58:5140
 #EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="https://live.fanmingming.com/tv/山西卫视.png" group-title="ShaanXi_telecom",山西卫视
-http://host.gaoxincloud.cn:4000/rtp/239.112.205.46:5140
+http://1.82.144.50:9898/rtp/239.112.205.46:5140
 #EXTINF:-1 tvg-id="甘肃卫视" tvg-name="甘肃卫视" tvg-logo="https://live.fanmingming.com/tv/甘肃卫视.png" group-title="ShaanXi_telecom",甘肃卫视
-http://host.gaoxincloud.cn:4000/rtp/239.112.205.48:5140
+http://1.82.144.50:9898/rtp/239.112.205.48:5140
 #EXTINF:-1 tvg-id="宁夏卫视" tvg-name="宁夏卫视" tvg-logo="https://live.fanmingming.com/tv/宁夏卫视.png" group-title="ShaanXi_telecom",宁夏卫视
-http://host.gaoxincloud.cn:4000/rtp/239.112.205.49:5140
+http://1.82.144.50:9898/rtp/239.112.205.49:5140
 #EXTINF:-1 tvg-id="海南卫视" tvg-name="海南卫视" tvg-logo="https://live.fanmingming.com/tv/海南卫视.png" group-title="ShaanXi_telecom",海南卫视
-http://host.gaoxincloud.cn:4000/rtp/239.112.205.50:5140
+http://1.82.144.50:9898/rtp/239.112.205.50:5140
 #EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://live.fanmingming.com/tv/广西卫视.png" group-title="ShaanXi_telecom",广西卫视
-http://host.gaoxincloud.cn:4000/rtp/239.112.205.51:5140
+http://1.82.144.50:9898/rtp/239.112.205.51:5140
 #EXTINF:-1 tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="https://live.fanmingming.com/tv/青海卫视.png" group-title="ShaanXi_telecom",青海卫视
-http://host.gaoxincloud.cn:4000/rtp/239.112.205.53:5140
+http://1.82.144.50:9898/rtp/239.112.205.53:5140
 #EXTINF:-1 tvg-id="西藏卫视" tvg-name="西藏卫视" tvg-logo="https://live.fanmingming.com/tv/西藏卫视.png" group-title="ShaanXi_telecom",西藏卫视
-http://host.gaoxincloud.cn:4000/rtp/239.112.205.54:5140
+http://1.82.144.50:9898/rtp/239.112.205.54:5140
 #EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://live.fanmingming.com/tv/内蒙古卫视.png" group-title="ShaanXi_telecom",内蒙古卫视
-http://host.gaoxincloud.cn:4000/rtp/239.112.205.55:5140
+http://1.82.144.50:9898/rtp/239.112.205.55:5140
 #EXTINF:-1 tvg-id="新疆卫视" tvg-name="新疆卫视" tvg-logo="https://live.fanmingming.com/tv/新疆卫视.png" group-title="ShaanXi_telecom",新疆卫视
-http://host.gaoxincloud.cn:4000/rtp/239.112.205.56:5140
+http://1.82.144.50:9898/rtp/239.112.205.56:5140
 #EXTINF:-1 tvg-id="兵团卫视" tvg-name="兵团卫视" tvg-logo="https://live.fanmingming.com/tv/兵团卫视.png" group-title="ShaanXi_telecom",兵团卫视
-http://host.gaoxincloud.cn:4000/rtp/239.112.205.198:5140
+http://1.82.144.50:9898/rtp/239.112.205.198:5140
 #EXTINF:-1 tvg-id="百事直播" tvg-name="百事直播" tvg-logo="https://live.fanmingming.com/tv/百事直播.png" group-title="ShaanXi_telecom",百事直播
-http://host.gaoxincloud.cn:4000/rtp/239.111.205.20:5140
+http://1.82.144.50:9898/rtp/239.111.205.20:5140
 #EXTINF:-1 tvg-id="百事直播" tvg-name="百事直播" tvg-logo="https://live.fanmingming.com/tv/百事直播.png" group-title="ShaanXi_telecom",百事直播
-http://host.gaoxincloud.cn:4000/rtp/239.111.205.21:5140
+http://1.82.144.50:9898/rtp/239.111.205.21:5140
 #EXTINF:-1 tvg-id="百事直播" tvg-name="百事直播" tvg-logo="https://live.fanmingming.com/tv/百事直播.png" group-title="ShaanXi_telecom",百事直播
-http://host.gaoxincloud.cn:4000/rtp/239.111.205.22:5140
+http://1.82.144.50:9898/rtp/239.111.205.22:5140
 #EXTINF:-1 tvg-id="百事直播" tvg-name="百事直播" tvg-logo="https://live.fanmingming.com/tv/百事直播.png" group-title="ShaanXi_telecom",百事直播
-http://host.gaoxincloud.cn:4000/rtp/239.111.205.23:5140
+http://1.82.144.50:9898/rtp/239.111.205.23:5140
 #EXTINF:-1 tvg-id="百事直播" tvg-name="百事直播" tvg-logo="https://live.fanmingming.com/tv/百事直播.png" group-title="ShaanXi_telecom",百事直播
-http://host.gaoxincloud.cn:4000/rtp/239.111.205.25:5140
+http://1.82.144.50:9898/rtp/239.111.205.25:5140
 #EXTINF:-1 tvg-id="百事直播" tvg-name="百事直播" tvg-logo="https://live.fanmingming.com/tv/百事直播.png" group-title="ShaanXi_telecom",百事直播
-http://host.gaoxincloud.cn:4000/rtp/239.111.205.43:5140
+http://1.82.144.50:9898/rtp/239.111.205.43:5140
 #EXTINF:-1 tvg-id="百事直播" tvg-name="百事直播" tvg-logo="https://live.fanmingming.com/tv/百事直播.png" group-title="ShaanXi_telecom",百事直播
-http://host.gaoxincloud.cn:4000/rtp/239.111.205.47:5140
+http://1.82.144.50:9898/rtp/239.111.205.47:5140
 #EXTINF:-1 tvg-id="百事直播" tvg-name="百事直播" tvg-logo="https://live.fanmingming.com/tv/百事直播.png" group-title="ShaanXi_telecom",百事直播
-http://host.gaoxincloud.cn:4000/rtp/239.111.205.49:5140
+http://1.82.144.50:9898/rtp/239.111.205.49:5140
 #EXTINF:-1 tvg-id="百事直播" tvg-name="百事直播" tvg-logo="https://live.fanmingming.com/tv/百事直播.png" group-title="ShaanXi_telecom",百事直播
-http://host.gaoxincloud.cn:4000/rtp/239.111.205.202:5140
+http://1.82.144.50:9898/rtp/239.111.205.202:5140
 #EXTINF:-1 tvg-id="百事直播" tvg-name="百事直播" tvg-logo="https://live.fanmingming.com/tv/百事直播.png" group-title="ShaanXi_telecom",百事直播
-http://host.gaoxincloud.cn:4000/rtp/239.111.205.203:5140
+http://1.82.144.50:9898/rtp/239.111.205.203:5140
