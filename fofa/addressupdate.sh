@@ -90,8 +90,19 @@ process_city() {
         return
     fi
 
-    echo "$ipfile"
+    # 检查文件内容是否包含 errorPage,读取报错读取 HTML 文件并检查错误文本
+    if grep -q "errorPage" "search_result_${city}.html"; then
+        # error_message=$(awk '/<p class="error-text" data-v-8c570cea>/,/<\/p>/' search_result_${city}.html | sed 's/<[^>]*>//g'
+        error_message=$(awk '/<p class="error-text"/,/<\/p>/' search_result_${city}.html | sed -n '2P')
+        echo "错误：${city} fofa数据包含错误信息:$error_message "
+        failed_cities+=("$city") # 存储获取失败的城市列表
+        return
+    fi
+
     grep -E '^\s*[0-9]+\.[0-9]+\.[0-9]+\.[0-9]+:[0-9]+$' search_result_${city}.html | grep -oE '[0-9]+\.[0-9]+\.[0-9]+\.[0-9]+:[0-9]+' >"$ipfile"
+    echo "ip提取完成。$ipfile"
+    echo "-------------------------"
+    cat $ipfile
     rm -f search_result_${city}.html
 
     # 遍历 IP 地址并测试
@@ -144,10 +155,10 @@ process_city() {
         return
     fi
 
+    # 对提取的有效ip进行测速
     echo "============= 检索到有效ip,开始测速 ==============="
-    ipinuse="$(grep -oPm 1 'http://\K[\d.]+:\d+' $template)"
-
     # 将当前在用ip加入测速队列
+    ipinuse="$(grep -oPm 1 'http://\K[\d.]+:\d+' $template)"            # 提取原文件中现有的ip加入测速队列，防止被负更新
     if [ -z "$ipinuse" ]; then
         echo "ipinuse 为空，直接测试新ip。"
     else
@@ -158,6 +169,7 @@ process_city() {
     linescount=$(wc -l <"$validIP")
     echo "[$validIP]有效ip有 $linescount 个"
 
+    # 开始测速
     time=$(date +%Y%m%d%H%M%S)
     i=0
     valid_count=0 # 记录有效IP的计数
@@ -227,6 +239,7 @@ if [ ${#city_choice[@]} -eq 1 ] && [ ${city_choice[0]} -eq 0 ]; then
     for option in "${!cities[@]}"; do
         IFS=' ' read -r city stream channel_key query <<<"${cities[$option]}"
         url_fofa="https://en.fofa.info/result?qbase64=$(echo "$query" | tr -d "'" | base64 -w 0)"
+        # url_fofa="https://en.fofa.info/result?qbase64=$(echo "$query" | tr -d "'" | base64 | tr -d '\n')"
         process_city "$city" "$stream" "$channel_key" "$url_fofa"
     done
 else
@@ -244,14 +257,13 @@ fi
 
 # domestic.txt频道处理
 
-if grep -q "http" domestic.txt && [ -s domestic.txt ]; then
+if grep -q "http" domestic_caches.txt && [ -s domestic_caches.txt ]; then
 
     # 确保文件更新了以后，复制一个用来共享
     cat ../multicastSource/BeiJing_unicom_145.m3u > ../rtp.m3u 2>/dev/null
 
     # 对domestic.txt进行处理
     cat domestic_caches.txt > domestic.txt
-    rm domestic_caches.txt
     grep -vP '购|購物|单音轨|画中画|购物|测试|精选|#genre#|https?-' domestic.txt | sed 's/CCTV\([^-]\)/CCTV-\1/g' | sed -E 's/[[:space:]]*(高清|HD|\[高清\]|\[超清\]|\[HDR\])//g' | awk -F, '!seen[$1]++' | sort -t, -k1,1 -V >tmp.list
 
     # 异常处理
@@ -294,7 +306,7 @@ else
     sed -i '1i  无有效文件，不执行更新！' msg.txt
 fi
 
-
+    rm domestic_caches.txt 2>/dev/null
 
 # bark通知
 # cat msg.txt
