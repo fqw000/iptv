@@ -301,6 +301,8 @@ if grep -q "http" domestic_caches.txt && [ -s domestic_caches.txt ]; then
     grep -iE '动画|动漫|少儿|儿童|卡通|炫动|baby|disney|nick|boomerang|cartoon|discovery-?family' tmp.list >> output.list
 
     mv output.list domestic.txt
+    grep -vE '^#EXTM3U$' ../4gtv.txt >> domestic.m3u         # 这里使用pixman的4gtv补充gangaotai
+
 else
     echo “无有效文件，不执行更新”
     sed -i '1i  无有效文件，不执行更新！' msg.txt
