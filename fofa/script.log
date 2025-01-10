@@ -132,3 +132,14 @@
 2025-01-09 16:49:20 [INFO] SiChuan_telecom_333 没有有效的 IP 地址
 2025-01-09 16:49:20 [INFO] 以下城市处理失败：BeiJing_unicom_145 SiChuan_telecom_333
 2025-01-09 16:49:20 [INFO] 脚本执行完成
+2025-01-10 02:26:01 [INFO] 脚本开始执行
+2025-01-10 02:26:01 [INFO] 开始处理城市：BeiJing_unicom_145
+2025-01-10 02:26:01 [INFO] 正在获取 BeiJing_unicom_145 的 FOFA 数据...
+2025-01-10 02:26:04 [INFO] 测试 BeiJing_unicom_145 的 IP 连通性...
+2025-01-10 02:26:05 [INFO] BeiJing_unicom_145 没有有效的 IP 地址
+2025-01-10 02:26:05 [INFO] 开始处理城市：SiChuan_telecom_333
+2025-01-10 02:26:05 [INFO] 正在获取 SiChuan_telecom_333 的 FOFA 数据...
+2025-01-10 02:26:08 [INFO] 测试 SiChuan_telecom_333 的 IP 连通性...
+2025-01-10 02:26:09 [INFO] SiChuan_telecom_333 没有有效的 IP 地址
+2025-01-10 02:26:09 [INFO] 以下城市处理失败：BeiJing_unicom_145 SiChuan_telecom_333
+2025-01-10 02:26:09 [INFO] 脚本执行完成
