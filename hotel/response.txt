@@ -101,7 +101,7 @@ a {
  		width: 100%;
 		/*height: 0;
 		padding-bottom: 56.25%;*/
-		background: url(images/13.gif) no-repeat; 
+		background: url(images/8.gif) no-repeat; 
 		text-align: center;
 		background-size: 100% 100%;
 		
@@ -231,7 +231,7 @@ a {
 	<div style="font-size:28px; text-align: center">	
 		<!--<form id="form1" name="form1" method="post" action="/iptvsearch/">-->
 		
-			<input style="border-radius: 8px;font-size: 18px;line-height: 30px;width:90%; max-width: 400px; padding: 6px;" name="00928" id="search" type="text" value="" οnfοcus= "cc()" />
+			<input style="border-radius: 8px;font-size: 18px;line-height: 30px;width:90%; max-width: 400px; padding: 6px;" name="562ef" id="search" type="text" value="" οnfοcus= "cc()" />
 
 			<input type="submit" name="Submit" value=" " style='background-image: url("search-1.png"); height: 22px; width: 22px; margin-left: -40px; line-height: 30px; border: 0px; background-color: #fff;' />
 			<div style="font-size: 12px;">可输入所在省市区、频道名称、域名、IP等查询酒店源和组播源</div>
@@ -260,32 +260,32 @@ a {
 	
 	
 	<span class="sh" style="background-color: #fff;max-width: 132px;" >
-		<a href="hoteliptv.php?s=175.171.100.157" style="color:#000;">175.171.100.157</a>
+		<a href="hoteliptv.php?s=110.52.8.134" style="color:#000;">110.52.8.134</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;max-width: 132px;" >
-		<a href="hoteliptv.php?s=110.52.8.142" style="color:#000;">110.52.8.142</a>
+		<a href="hoteliptv.php?s=119.123.77.41" style="color:#000;">119.123.77.41</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;max-width: 132px;" >
-		<a href="hoteliptv.php?s=a.sunyajie.cn" style="color:#000;">a.sunyajie.cn</a>
+		<a href="hoteliptv.php?s=121.19.134.200" style="color:#000;">121.19.134.200</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;max-width: 132px;" >
-		<a href="hoteliptv.php?s=b.sunyajie.cn" style="color:#000;">b.sunyajie.cn</a>
+		<a href="hoteliptv.php?s=27.41.248.171" style="color:#000;">27.41.248.171</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;max-width: 132px;" >
-		<a href="hoteliptv.php?s=123.139.57.170" style="color:#000;">123.139.57.170</a>
+		<a href="hoteliptv.php?s=139.129.231.228" style="color:#000;">139.129.231.228</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;max-width: 132px;" >
-		<a href="hoteliptv.php?s=211.142.224.62" style="color:#000;">211.142.224.62</a>
+		<a href="hoteliptv.php?s=223.166.234.51" style="color:#000;">223.166.234.51</a>
 	</span>
 	
 	<div style="clear: both"></div>
@@ -306,7 +306,17 @@ a {
 	
 	
 	<span class="sh" style="background-color: #fff;max-width: 132px;" >
-		<a href="hoteliptv.php?s=219.128.36.215" style="color:#000;">219.128.36.215</a>
+		<a href="hoteliptv.php?s=171.213.135.84" style="color:#000;">171.213.135.84</a>
+	</span>
+	
+	
+	<span class="sh" style="background-color: #fff;max-width: 132px;" >
+		<a href="hoteliptv.php?s=110.184.186.68" style="color:#000;">110.184.186.68</a>
+	</span>
+	
+	
+	<span class="sh" style="background-color: #fff;max-width: 132px;" >
+		<a href="hoteliptv.php?s=124.163.103.55" style="color:#000;">124.163.103.55</a>
 	</span>
 	
 	
@@ -316,22 +326,12 @@ a {
 	
 	
 	<span class="sh" style="background-color: #fff;max-width: 132px;" >
-		<a href="hoteliptv.php?s=178.163.34.253" style="color:#000;">178.163.34.253</a>
+		<a href="hoteliptv.php?s=115.222.142.233" style="color:#000;">115.222.142.233</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;max-width: 132px;" >
-		<a href="hoteliptv.php?s=115.171.80.152" style="color:#000;">115.171.80.152</a>
-	</span>
-	
-	
-	<span class="sh" style="background-color: #fff;max-width: 132px;" >
-		<a href="hoteliptv.php?s=27.10.211.12" style="color:#000;">27.10.211.12</a>
-	</span>
-	
-	
-	<span class="sh" style="background-color: #fff;max-width: 132px;" >
-		<a href="hoteliptv.php?s=178.49.93.23" style="color:#000;">178.49.93.23</a>
+		<a href="hoteliptv.php?s=180.107.144.147" style="color:#000;">180.107.144.147</a>
 	</span>
 	
 	<div style="clear: both"></div>
