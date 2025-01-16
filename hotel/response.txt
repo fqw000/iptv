@@ -101,7 +101,7 @@ a {
  		width: 100%;
 		/*height: 0;
 		padding-bottom: 56.25%;*/
-		background: url(images/6.gif) no-repeat; 
+		background: url(images/13.gif) no-repeat; 
 		text-align: center;
 		background-size: 100% 100%;
 		
@@ -231,7 +231,7 @@ a {
 	<div style="font-size:28px; text-align: center">	
 		<!--<form id="form1" name="form1" method="post" action="/iptvsearch/">-->
 		
-			<input style="border-radius: 8px;font-size: 18px;line-height: 30px;width:90%; max-width: 400px; padding: 6px;" name="06b17" id="search" type="text" value="" οnfοcus= "cc()" />
+			<input style="border-radius: 8px;font-size: 18px;line-height: 30px;width:90%; max-width: 400px; padding: 6px;" name="d3e70" id="search" type="text" value="" οnfοcus= "cc()" />
 
 			<input type="submit" name="Submit" value=" " style='background-image: url("search-1.png"); height: 22px; width: 22px; margin-left: -40px; line-height: 30px; border: 0px; background-color: #fff;' />
 			<div style="font-size: 12px;">可输入所在省市区、频道名称、域名、IP等查询酒店源和组播源</div>
@@ -250,37 +250,27 @@ a {
 	<div style="margin-top: -30px; margin-left: 20px; background-color: #fff; width: 120px; font-size: 22px; padding-left: 5px;"> Hotel IPTV </div>
 	
 	<span class="sh" style="background-color: #fff;max-width: 132px;" >
-		<a href="hoteliptv.php?s=110.185.11.13" style="color:#000;">110.185.11.13</a>
+		<a href="hoteliptv.php?s=113.64.147.185" style="color:#000;">113.64.147.185</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;max-width: 132px;" >
-		<a href="hoteliptv.php?s=110.183.54.106" style="color:#000;">110.183.54.106</a>
+		<a href="hoteliptv.php?s=123.101.157.82" style="color:#000;">123.101.157.82</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;max-width: 132px;" >
-		<a href="hoteliptv.php?s=111.112.254.14" style="color:#000;">111.112.254.14</a>
+		<a href="hoteliptv.php?s=58.17.116.69" style="color:#000;">58.17.116.69</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;max-width: 132px;" >
-		<a href="hoteliptv.php?s=27.41.248.171" style="color:#000;">27.41.248.171</a>
+		<a href="hoteliptv.php?s=116.11.156.137" style="color:#000;">116.11.156.137</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;max-width: 132px;" >
-		<a href="hoteliptv.php?s=42.84.220.66" style="color:#000;">42.84.220.66</a>
-	</span>
-	
-	
-	<span class="sh" style="background-color: #fff;max-width: 132px;" >
-		<a href="hoteliptv.php?s=111.61.236.247" style="color:#000;">111.61.236.247</a>
-	</span>
-	
-	
-	<span class="sh" style="background-color: #fff;max-width: 132px;" >
-		<a href="hoteliptv.php?s=112.102.172.203" style="color:#000;">112.102.172.203</a>
+		<a href="hoteliptv.php?s=113.64.147.152" style="color:#000;">113.64.147.152</a>
 	</span>
 	
 	<div style="clear: both"></div>
@@ -301,17 +291,17 @@ a {
 	
 	
 	<span class="sh" style="background-color: #fff;max-width: 132px;" >
-		<a href="hoteliptv.php?s=218.1.186.100" style="color:#000;">218.1.186.100</a>
+		<a href="hoteliptv.php?s=123.101.98.65" style="color:#000;">123.101.98.65</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;max-width: 132px;" >
-		<a href="hoteliptv.php?s=222.184.194.118" style="color:#000;">222.184.194.118</a>
+		<a href="hoteliptv.php?s=60.223.72.59" style="color:#000;">60.223.72.59</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;max-width: 132px;" >
-		<a href="hoteliptv.php?s=106.111.244.8" style="color:#000;">106.111.244.8</a>
+		<a href="hoteliptv.php?s=113.90.45.208" style="color:#000;">113.90.45.208</a>
 	</span>
 	
 	
@@ -321,12 +311,12 @@ a {
 	
 	
 	<span class="sh" style="background-color: #fff;max-width: 132px;" >
-		<a href="hoteliptv.php?s=60.7.56.33" style="color:#000;">60.7.56.33</a>
+		<a href="hoteliptv.php?s=123.57.1.16" style="color:#000;">123.57.1.16</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;max-width: 132px;" >
-		<a href="hoteliptv.php?s=27.11.249.135" style="color:#000;">27.11.249.135</a>
+		<a href="hoteliptv.php?s=114.252.238.87" style="color:#000;">114.252.238.87</a>
 	</span>
 	
 	<div style="clear: both"></div>
