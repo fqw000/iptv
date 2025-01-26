@@ -84,12 +84,16 @@ process_city() {
 
     # 搜索最新 IP
     echo "=============== fofa查找 ${city} 当前可用ip ================="
-    if ! curl -o search_result_${city}.html "$url_fofa" -H "Cookie: befor_router=; isRedirectLang=1; is_mobile=pc; __fcd=OLTOTFGNGIVPNBFZ415C91256F2E8CE3; fofa_token=eyJhbGciOiJIUzUxMiIsImtpZCI6Ik5XWTVZakF4TVRkalltSTJNRFZsWXpRM05EWXdaakF3TURVMlkyWTNZemd3TUdRd1pUTmpZUT09IiwidHlwIjoiSldUIn0.eyJpZCI6NDUxNTA2LCJtaWQiOjEwMDI1OTg2OSwidXNlcm5hbWUiOiJ6ZXBoeXJ1czB4MDAiLCJwYXJlbnRfaWQiOjAsImV4cCI6MTczNjc0MjM5NH0.cIbqKNL6Hhqx0LptbTPJo31xreA4zVyHJqyUWEuE1NxKaHvjXPVqsFEkMrJmlxI8HmDVr4sYrsqPKLKI_wAqIw; user=%7B%22id%22%3A451506%2C%22mid%22%3A100259869%2C%22is_admin%22%3Afalse%2C%22username%22%3A%22zephyrus0x00%22%2C%22nickname%22%3A%22zephyrus0x00%22%2C%22email%22%3A%22wang_zi_mo%40163.com%22%2C%22avatar_medium%22%3A%22https%3A%2F%2Fnosec.org%2Fmissing.jpg%22%2C%22avatar_thumb%22%3A%22https%3A%2F%2Fnosec.org%2Fmissing.jpg%22%2C%22key%22%3A%221dc3b06b502f8413af23b595d8b03595%22%2C%22category%22%3A%22user%22%2C%22rank_avatar%22%3A%22%22%2C%22rank_level%22%3A0%2C%22rank_name%22%3A%22Registered%20User%22%2C%22company_name%22%3A%22zephyrus0x00%22%2C%22coins%22%3A0%2C%22can_pay_coins%22%3A0%2C%22fofa_point%22%3A0%2C%22credits%22%3A1%2C%22expiration%22%3A%22-%22%2C%22login_at%22%3A0%2C%22data_limit%22%3A%7B%22web_query%22%3A300%2C%22web_data%22%3A3000%2C%22api_query%22%3A0%2C%22api_data%22%3A0%2C%22data%22%3A-1%2C%22query%22%3A-1%7D%2C%22expiration_notice%22%3Afalse%2C%22remain_giveaway%22%3A1000%2C%22fpoint_upgrade%22%3Afalse%2C%22account_status%22%3A%22%22%2C%22parents_id%22%3A0%2C%22parents_email%22%3A%22%22%2C%22parents_fpoint%22%3A0%7D; is_flag_login=1; baseShowChange=false; viewOneHundredData=false"; then
+    if ! curl -o search_result_${city}.html "$url_fofa" -H "Cookie: befor_router=; isRedirectLang=1; is_mobile=pc; baseShowChange=false; viewOneHundredData=false; __fcd=X2E8CZ9FXFR1NI0BADA621EF2EC2E8D7"; then
         echo "错误：当前无法获取 ${city} fofa数据"
         failed_cities+=("$city")
         return
     fi
-
+    if [[ ! -s search_result_${city}.html ]]; then
+        echo "错误：返回内容为空，无法获取 ${city} fofa数据"
+        failed_cities+=("$city")
+        return
+    fi
     # 检查文件内容是否包含 errorPage,读取报错读取 HTML 文件并检查错误文本
     if grep -q "errorPage" "search_result_${city}.html"; then
         # error_message=$(awk '/<p class="error-text" data-v-8c570cea>/,/<\/p>/' search_result_${city}.html | sed 's/<[^>]*>//g'
