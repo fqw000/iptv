@@ -103,7 +103,7 @@ process_city() {
     echo "ip提取完成。$ipfile"
     echo "-------------------------"
     cat $ipfile
-    rm -f search_result_${city}.html
+    # rm -f search_result_${city}.html
 
     # 遍历 IP 地址并测试
     # while IFS= read -r ip; do
