@@ -1,9 +1,9 @@
 ========= taiwan ===测速日志==========
 [generic] Extracting URL: https://ktpremium.com:443/M919HR/5577/515019?c=台湾
 [generic] 515019?c=台湾: Downloading webpage
-[redirect] Following redirect to http://ww7.ktpremium.com/M919HR/5577/515019?c=%E5%8F%B0%E6%B9%BE&usid=18&utid=30049509266
-[generic] Extracting URL: http://ww7.ktpremium.com/M919HR/5577/515019?c=%E5%8F%B0%E6%B9%BE&usid=18&utid=30049509266
-[generic] 515019?c=台湾&usid=18&utid=30049509266: Downloading webpage
+[redirect] Following redirect to http://ww7.ktpremium.com/M919HR/5577/515019?c=%E5%8F%B0%E6%B9%BE&usid=26&utid=10945497799
+[generic] Extracting URL: http://ww7.ktpremium.com/M919HR/5577/515019?c=%E5%8F%B0%E6%B9%BE&usid=26&utid=10945497799
+[generic] 515019?c=台湾&usid=26&utid=10945497799: Downloading webpage
 WARNING: [generic] Falling back on generic information extractor
-[generic] 515019?c=台湾&usid=18&utid=30049509266: Extracting information
-ERROR: Unsupported URL: http://ww7.ktpremium.com/M919HR/5577/515019?c=%E5%8F%B0%E6%B9%BE&usid=18&utid=30049509266
+[generic] 515019?c=台湾&usid=26&utid=10945497799: Extracting information
+ERROR: Unsupported URL: http://ww7.ktpremium.com/M919HR/5577/515019?c=%E5%8F%B0%E6%B9%BE&usid=26&utid=10945497799
