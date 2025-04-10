@@ -1,8 +1,8 @@
 [generic] Extracting URL: https://ktpremium.com:443/M919HR/5577/515019?c=台湾
 [generic] 515019?c=台湾: Downloading webpage
-[redirect] Following redirect to http://ww12.ktpremium.com/M919HR/5577/515019?c=%E5%8F%B0%E6%B9%BE&usid=15&utid=33755212932
-[generic] Extracting URL: http://ww12.ktpremium.com/M919HR/5577/515019?c=%E5%8F%B0%E6%B9%BE&usid=15&utid=33755212932
-[generic] 515019?c=台湾&usid=15&utid=33755212932: Downloading webpage
+[redirect] Following redirect to http://ww12.ktpremium.com/M919HR/5577/515019?c=%E5%8F%B0%E6%B9%BE&usid=27&utid=12020356618
+[generic] Extracting URL: http://ww12.ktpremium.com/M919HR/5577/515019?c=%E5%8F%B0%E6%B9%BE&usid=27&utid=12020356618
+[generic] 515019?c=台湾&usid=27&utid=12020356618: Downloading webpage
 WARNING: [generic] Falling back on generic information extractor
-[generic] 515019?c=台湾&usid=15&utid=33755212932: Extracting information
-ERROR: Unsupported URL: http://ww12.ktpremium.com/M919HR/5577/515019?c=%E5%8F%B0%E6%B9%BE&usid=15&utid=33755212932
+[generic] 515019?c=台湾&usid=27&utid=12020356618: Extracting information
+ERROR: Unsupported URL: http://ww12.ktpremium.com/M919HR/5577/515019?c=%E5%8F%B0%E6%B9%BE&usid=27&utid=12020356618
