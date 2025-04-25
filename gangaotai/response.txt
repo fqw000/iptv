@@ -68,7 +68,7 @@ a {
 	background-color: #1a73e8;
 	color: #fff;
 	}
-	.shlew {
+	.xgfir {
 		table-layout:fixed; width: 100%; overflow: hidden;
 
 		border-spacing: 0px;
@@ -90,7 +90,7 @@ a {
  		width: 100%;
 		/*height: 0;
 		padding-bottom: 56.25%;*/
-		background: url(images/6.gif) no-repeat; 
+		background: url(images/12.gif) no-repeat; 
 		text-align: center;
 		background-size: 100% 100%;
 		
@@ -139,7 +139,7 @@ a {
 		line-height: 24px;
 		font-weight: var(--font-bold);
 	}
-	.gaxgfi {
+	.hlewqj {
 		margin-top: 6px;
 		overflow: hidden;
 	}
@@ -155,7 +155,7 @@ a {
 		vertical-align: middle;
 	}
 @media (max-width: 800px) {
-	.shlew {
+	.xgfir {
 		font-size: 12px;
 	}
 	.ad1 {
@@ -227,7 +227,7 @@ a {
 	<div class="resultplus">
 		<div class="channel">
 			About 104 results&nbsp;&nbsp;&nbsp;&nbsp;
-			<span style='color: #0B87E1; font-size: 10.5pt; font-family: "Microsoft YaHei", "微软雅黑", STXihei, "华文细黑", serif'><b>正在播出: </b>墨雨云间第23集&nbsp;&nbsp;&nbsp;<b>即將播出: </b>庆馀年第23集 (22:00)</span>
+			<span style='color: #0B87E1; font-size: 10.5pt; font-family: "Microsoft YaHei", "微软雅黑", STXihei, "华文细黑", serif'></span>
 		</div>
 	</div>
 	<div class="tables" >
@@ -244,8 +244,8 @@ a {
 							</div>
 							<div style="display: none;"><img style="cursor:pointer;" onclick=copyto("stealok!")>https://foodieguide.com/iptvsearch/donotsteal.m3u8</div>
 							<div></div><div></div>
-							<div class="gaxgfi">
-								<table width="100" border="0" class="shlew">
+							<div class="hlewqj">
+								<table width="100" border="0" class="xgfir">
 								<!-- <td class="imgw"><div class="imgw"><img style="cursor:pointer;" onclick=copyto("欢迎访问https://foodieguide.com/iptvsearch搜索最新直播源") src="copy.png" width="100%" title="copy to clip"/></div></td><td style="padding-left: 6px;"> 欢迎访问https://foodieguide.com/iptvsearch搜索最新直播源</td>-->
 								<tba class="imgw"><div class="imgw"><img style="cursor:pointer;" onclick=copyto("https://ktpremium.com:443/M919HR/5577/515019?c=台湾") src="copy.png" width="100%" title="copy to clip"/></div></tba><tba style="padding-left: 6px;"  > https://ktpremium.com:443/M919HR/5577/515019?c=台湾</tba>
 								</table>
@@ -269,8 +269,8 @@ a {
 							</div>
 							<div style="display: none;"><img style="cursor:pointer;" onclick=copyto("stealok!")>https://foodieguide.com/iptvsearch/donotsteal.m3u8</div>
 							<div></div><div></div>
-							<div class="gaxgfi">
-								<table width="100" border="0" class="shlew">
+							<div class="hlewqj">
+								<table width="100" border="0" class="xgfir">
 								<!-- <td class="imgw"><div class="imgw"><img style="cursor:pointer;" onclick=copyto("欢迎访问https://foodieguide.com/iptvsearch搜索最新直播源") src="copy.png" width="100%" title="copy to clip"/></div></td><td style="padding-left: 6px;"> 欢迎访问https://foodieguide.com/iptvsearch搜索最新直播源</td>-->
 								<tba class="imgw"><div class="imgw"><img style="cursor:pointer;" onclick=copyto("http://162.19.247.76:22222/live/zhongshi/index.m3u8") src="copy.png" width="100%" title="copy to clip"/></div></tba><tba style="padding-left: 6px;"  > http://162.19.247.76:22222/live/zhongshi/index.m3u8</tba>
 								</table>
@@ -294,8 +294,8 @@ a {
 							</div>
 							<div style="display: none;"><img style="cursor:pointer;" onclick=copyto("stealok!")>https://foodieguide.com/iptvsearch/donotsteal.m3u8</div>
 							<div></div><div></div>
-							<div class="gaxgfi">
-								<table width="100" border="0" class="shlew">
+							<div class="hlewqj">
+								<table width="100" border="0" class="xgfir">
 								<!-- <td class="imgw"><div class="imgw"><img style="cursor:pointer;" onclick=copyto("欢迎访问https://foodieguide.com/iptvsearch搜索最新直播源") src="copy.png" width="100%" title="copy to clip"/></div></td><td style="padding-left: 6px;"> 欢迎访问https://foodieguide.com/iptvsearch搜索最新直播源</td>-->
 								<tba class="imgw"><div class="imgw"><img style="cursor:pointer;" onclick=copyto("https://epg.pw/stream/4868f3c2ae2971b2e2280606399ac8827b7310440a7e34de3fbc9ebfbe669b15.m3u8") src="copy.png" width="100%" title="copy to clip"/></div></tba><tba style="padding-left: 6px;"  > https://epg.pw/stream/4868f3c2ae2971b2e2280606399ac8827b7310440a7e34de3fbc9ebfbe669b15.m3u8</tba>
 								</table>
@@ -368,227 +368,227 @@ a {
 	<div style="margin-top: -30px; margin-left: 20px; background-color: #fff; width: 120px; font-size: 22px; padding-left: 5px;"> Hot Search </div>
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=无线新闻&l=24be4ab837" style="color:#000;">无线新闻</a>
+		<a href="?iptv=浙江卫视&l=7d4107fb00" style="color:#000;">浙江卫视</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=大爱&l=6ff6163f40" style="color:#000;">大爱</a>
+		<a href="?iptv=兵团卫视&l=02a4a49d98" style="color:#000;">兵团卫视</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=cnbc&l=f232f809c9" style="color:#000;">cnbc</a>
+		<a href="?iptv=重庆卫视&l=2740e814a0" style="color:#000;">重庆卫视</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=广东珠江&l=04eadb46fc" style="color:#000;">广东珠江</a>
+		<a href="?iptv=寰宇新闻&l=6558feccd2" style="color:#000;">寰宇新闻</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=TVB翡翠台&l=406eae6a5c" style="color:#000;">TVB翡翠台</a>
+		<a href="?iptv=CCTV&l=d6cb326c4d" style="color:#000;">CCTV</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=天映电影&l=674fc9513b" style="color:#000;">天映电影</a>
+		<a href="?iptv=中国教育2台&l=1d0834e37e" style="color:#000;">中国教育2台</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=卫视&l=6a4b829032" style="color:#000;">卫视</a>
+		<a href="?iptv=北京IPTV 淘电影&l=fa80e0dcac" style="color:#000;">北京IPTV 淘电影</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=cctv4&l=2736c9da64" style="color:#000;">cctv4</a>
+		<a href="?iptv=电影&l=aaed780ab5" style="color:#000;">电影</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=中视&l=c97f037ce8" style="color:#000;">中视</a>
+		<a href="?iptv=民视新闻&l=c5db47c081" style="color:#000;">民视新闻</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=CCTV1&l=9baecc193f" style="color:#000;">CCTV1</a>
+		<a href="?iptv=中天新闻&l=4c6884d644" style="color:#000;">中天新闻</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=纬来&l=0e021e38d5" style="color:#000;">纬来</a>
+		<a href="?iptv=三立新闻&l=ad5663a1fe" style="color:#000;">三立新闻</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=凤凰资讯&l=fa0037267e" style="color:#000;">凤凰资讯</a>
+		<a href="?iptv=CCTV7&l=731f90c99f" style="color:#000;">CCTV7</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=台視&l=0feee5570c" style="color:#000;">台視</a>
+		<a href="?iptv=翡翠台&l=800d5e3840" style="color:#000;">翡翠台</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=广州&l=70731559ff" style="color:#000;">广州</a>
+		<a href="?iptv=TVBS&l=3b642b469a" style="color:#000;">TVBS</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=CCTV&l=709564c778" style="color:#000;">CCTV</a>
+		<a href="?iptv=翡翠台4K&l=28151b4adb" style="color:#000;">翡翠台4K</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=翡翠台&l=07f876fcf6" style="color:#000;">翡翠台</a>
+		<a href="?iptv=CCTV-13&l=9c48a5b950" style="color:#000;">CCTV-13</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=日本&l=7215b5d323" style="color:#000;">日本</a>
+		<a href="?iptv=TVBS HD&l=66b4cf77cb" style="color:#000;">TVBS HD</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=寰宇新闻&l=65706cb249" style="color:#000;">寰宇新闻</a>
+		<a href="?iptv=北京&l=f7807a56f6" style="color:#000;">北京</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=ESPN&l=37fe794094" style="color:#000;">ESPN</a>
+		<a href="?iptv=中视新闻&l=723c8f43e9" style="color:#000;">中视新闻</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=春晚1987&l=594722b5ca" style="color:#000;">春晚1987</a>
+		<a href="?iptv=CCTV13&l=2894d2ccaf" style="color:#000;">CCTV13</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=超级电影&l=d812278c7f" style="color:#000;">超级电影</a>
+		<a href="?iptv=求索&l=058b305caa" style="color:#000;">求索</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=CCTV8&l=0094c238b3" style="color:#000;">CCTV8</a>
+		<a href="?iptv=KBS World&l=ad15a8e71b" style="color:#000;">KBS World</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=黑莓电影&l=bb8163b4e1" style="color:#000;">黑莓电影</a>
+		<a href="?iptv=Bloomberg&l=1ac8b30cbc" style="color:#000;">Bloomberg</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=民视&l=d12d5ae049" style="color:#000;">民视</a>
+		<a href="?iptv=广东珠江&l=6795ca0655" style="color:#000;">广东珠江</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=大湾区&l=825835bd3f" style="color:#000;">大湾区</a>
+		<a href="?iptv=CCTV5+&l=cc4cc23673" style="color:#000;">CCTV5+</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=1984年春晚&l=3f76aa5cc8" style="color:#000;">1984年春晚</a>
+		<a href="?iptv=美亚电影台&l=f63e19a600" style="color:#000;">美亚电影台</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=深圳都市&l=490bf494f7" style="color:#000;">深圳都市</a>
+		<a href="?iptv=北京文艺&l=63f3c81cac" style="color:#000;">北京文艺</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=美亚电影&l=6059b8f73e" style="color:#000;">美亚电影</a>
+		<a href="?iptv=天津卫视&l=3f2f50a398" style="color:#000;">天津卫视</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=TVBS歡樂台&l=78b8fc12b9" style="color:#000;">TVBS歡樂台</a>
+		<a href="?iptv=cctv6&l=d50e344536" style="color:#000;">cctv6</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=浙江卫视&l=f8a94832d0" style="color:#000;">浙江卫视</a>
+		<a href="?iptv=cctv1&l=e8dccd0aa6" style="color:#000;">cctv1</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=CCTV13&l=4d49888e19" style="color:#000;">CCTV13</a>
+		<a href="?iptv=黑莓电影&l=f515bf29c0" style="color:#000;">黑莓电影</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=深圳卫视&l=73bb0949f6" style="color:#000;">深圳卫视</a>
+		<a href="?iptv=CCTV13&l=2894d2ccaf" style="color:#000;">CCTV13</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=凤凰卫视资讯台&l=fc117e820a" style="color:#000;">凤凰卫视资讯台</a>
+		<a href="?iptv=cctv8&l=4851a5db3e" style="color:#000;">cctv8</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=珠江&l=3ea6ef99d9" style="color:#000;">珠江</a>
+		<a href="?iptv=北京IPTV&l=7858531838" style="color:#000;">北京IPTV</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=五星体育&l=2fedbee5c4" style="color:#000;">五星体育</a>
+		<a href="?iptv=CCTV-12&l=7625e9e308" style="color:#000;">CCTV-12</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=纯享&l=75f63e2860" style="color:#000;">纯享</a>
+		<a href="?iptv=凤凰中文&l=e0b3933874" style="color:#000;">凤凰中文</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=英超&l=4670ed0a88" style="color:#000;">英超</a>
+		<a href="?iptv=新闻&l=36afa19189" style="color:#000;">新闻</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=cctv4k&l=9466143575" style="color:#000;">cctv4k</a>
+		<a href="?iptv=中天新聞&l=02c4f7d1d6" style="color:#000;">中天新聞</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=TVB娱乐新闻&l=4e97e3563d" style="color:#000;">TVB娱乐新闻</a>
+		<a href="?iptv=央视&l=95b06e3c98" style="color:#000;">央视</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=bloomberg TV&l=94022450c6" style="color:#000;">bloomberg TV</a>
+		<a href="?iptv=重庆卫视&l=2740e814a0" style="color:#000;">重庆卫视</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=中天&l=4c8e906a6b" style="color:#000;">中天</a>
+		<a href="?iptv=广西卫视&l=02193637d9" style="color:#000;">广西卫视</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=星光&l=333ae880e1" style="color:#000;">星光</a>
+		<a href="?iptv=CNA亚洲新闻&l=4099de9ab4" style="color:#000;">CNA亚洲新闻</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=台湾&l=7b08ceaf09" style="color:#000;">台湾</a>
+		<a href="?iptv=超级综艺&l=639a561496" style="color:#000;">超级综艺</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=香港&l=f52af29256" style="color:#000;">香港</a>
+		<a href="?iptv=云南卫视&l=0826bd074a" style="color:#000;">云南卫视</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=tvbs&l=8ef4bc1e0a" style="color:#000;">tvbs</a>
+		<a href="?iptv=兵团卫视&l=02a4a49d98" style="color:#000;">兵团卫视</a>
 	</span>
 	
 	<div style="clear: both"></div>
@@ -724,7 +724,7 @@ a {
 	background-color: #1a73e8;
 	color: #fff;
 	}
-	.qjsdv {
+	.apeot {
 		table-layout:fixed; width: 100%; overflow: hidden;
 
 		border-spacing: 0px;
@@ -746,7 +746,7 @@ a {
  		width: 100%;
 		/*height: 0;
 		padding-bottom: 56.25%;*/
-		background: url(images/6.gif) no-repeat; 
+		background: url(images/7.gif) no-repeat; 
 		text-align: center;
 		background-size: 100% 100%;
 		
@@ -795,7 +795,7 @@ a {
 		line-height: 24px;
 		font-weight: var(--font-bold);
 	}
-	.lewqjs {
+	.vnliuj {
 		margin-top: 6px;
 		overflow: hidden;
 	}
@@ -811,7 +811,7 @@ a {
 		vertical-align: middle;
 	}
 @media (max-width: 800px) {
-	.qjsdv {
+	.apeot {
 		font-size: 12px;
 	}
 	.ad1 {
@@ -895,227 +895,227 @@ a {
 	<div style="margin-top: -30px; margin-left: 20px; background-color: #fff; width: 120px; font-size: 22px; padding-left: 5px;"> Hot Search </div>
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=无线新闻&l=24be4ab837" style="color:#000;">无线新闻</a>
+		<a href="?iptv=浙江卫视&l=7d4107fb00" style="color:#000;">浙江卫视</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=大爱&l=6ff6163f40" style="color:#000;">大爱</a>
+		<a href="?iptv=兵团卫视&l=02a4a49d98" style="color:#000;">兵团卫视</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=cnbc&l=f232f809c9" style="color:#000;">cnbc</a>
+		<a href="?iptv=重庆卫视&l=2740e814a0" style="color:#000;">重庆卫视</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=广东珠江&l=04eadb46fc" style="color:#000;">广东珠江</a>
+		<a href="?iptv=寰宇新闻&l=6558feccd2" style="color:#000;">寰宇新闻</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=TVB翡翠台&l=406eae6a5c" style="color:#000;">TVB翡翠台</a>
+		<a href="?iptv=CCTV&l=d6cb326c4d" style="color:#000;">CCTV</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=天映电影&l=674fc9513b" style="color:#000;">天映电影</a>
+		<a href="?iptv=中国教育2台&l=1d0834e37e" style="color:#000;">中国教育2台</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=卫视&l=6a4b829032" style="color:#000;">卫视</a>
+		<a href="?iptv=北京IPTV 淘电影&l=fa80e0dcac" style="color:#000;">北京IPTV 淘电影</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=cctv4&l=2736c9da64" style="color:#000;">cctv4</a>
+		<a href="?iptv=电影&l=aaed780ab5" style="color:#000;">电影</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=中视&l=c97f037ce8" style="color:#000;">中视</a>
+		<a href="?iptv=民视新闻&l=c5db47c081" style="color:#000;">民视新闻</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=CCTV1&l=9baecc193f" style="color:#000;">CCTV1</a>
+		<a href="?iptv=中天新闻&l=4c6884d644" style="color:#000;">中天新闻</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=纬来&l=0e021e38d5" style="color:#000;">纬来</a>
+		<a href="?iptv=三立新闻&l=ad5663a1fe" style="color:#000;">三立新闻</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=凤凰资讯&l=fa0037267e" style="color:#000;">凤凰资讯</a>
+		<a href="?iptv=CCTV7&l=731f90c99f" style="color:#000;">CCTV7</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=台視&l=0feee5570c" style="color:#000;">台視</a>
+		<a href="?iptv=翡翠台&l=800d5e3840" style="color:#000;">翡翠台</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=广州&l=70731559ff" style="color:#000;">广州</a>
+		<a href="?iptv=TVBS&l=3b642b469a" style="color:#000;">TVBS</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=CCTV&l=709564c778" style="color:#000;">CCTV</a>
+		<a href="?iptv=翡翠台4K&l=28151b4adb" style="color:#000;">翡翠台4K</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=翡翠台&l=07f876fcf6" style="color:#000;">翡翠台</a>
+		<a href="?iptv=CCTV-13&l=9c48a5b950" style="color:#000;">CCTV-13</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=日本&l=7215b5d323" style="color:#000;">日本</a>
+		<a href="?iptv=TVBS HD&l=66b4cf77cb" style="color:#000;">TVBS HD</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=寰宇新闻&l=65706cb249" style="color:#000;">寰宇新闻</a>
+		<a href="?iptv=北京&l=f7807a56f6" style="color:#000;">北京</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=ESPN&l=37fe794094" style="color:#000;">ESPN</a>
+		<a href="?iptv=中视新闻&l=723c8f43e9" style="color:#000;">中视新闻</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=春晚1987&l=594722b5ca" style="color:#000;">春晚1987</a>
+		<a href="?iptv=CCTV13&l=2894d2ccaf" style="color:#000;">CCTV13</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=超级电影&l=d812278c7f" style="color:#000;">超级电影</a>
+		<a href="?iptv=求索&l=058b305caa" style="color:#000;">求索</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=CCTV8&l=0094c238b3" style="color:#000;">CCTV8</a>
+		<a href="?iptv=KBS World&l=ad15a8e71b" style="color:#000;">KBS World</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=黑莓电影&l=bb8163b4e1" style="color:#000;">黑莓电影</a>
+		<a href="?iptv=Bloomberg&l=1ac8b30cbc" style="color:#000;">Bloomberg</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=民视&l=d12d5ae049" style="color:#000;">民视</a>
+		<a href="?iptv=广东珠江&l=6795ca0655" style="color:#000;">广东珠江</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=大湾区&l=825835bd3f" style="color:#000;">大湾区</a>
+		<a href="?iptv=CCTV5+&l=cc4cc23673" style="color:#000;">CCTV5+</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=1984年春晚&l=3f76aa5cc8" style="color:#000;">1984年春晚</a>
+		<a href="?iptv=美亚电影台&l=f63e19a600" style="color:#000;">美亚电影台</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=深圳都市&l=490bf494f7" style="color:#000;">深圳都市</a>
+		<a href="?iptv=北京文艺&l=63f3c81cac" style="color:#000;">北京文艺</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=美亚电影&l=6059b8f73e" style="color:#000;">美亚电影</a>
+		<a href="?iptv=天津卫视&l=3f2f50a398" style="color:#000;">天津卫视</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=TVBS歡樂台&l=78b8fc12b9" style="color:#000;">TVBS歡樂台</a>
+		<a href="?iptv=cctv6&l=d50e344536" style="color:#000;">cctv6</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=浙江卫视&l=f8a94832d0" style="color:#000;">浙江卫视</a>
+		<a href="?iptv=cctv1&l=e8dccd0aa6" style="color:#000;">cctv1</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=CCTV13&l=4d49888e19" style="color:#000;">CCTV13</a>
+		<a href="?iptv=黑莓电影&l=f515bf29c0" style="color:#000;">黑莓电影</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=深圳卫视&l=73bb0949f6" style="color:#000;">深圳卫视</a>
+		<a href="?iptv=CCTV13&l=2894d2ccaf" style="color:#000;">CCTV13</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=凤凰卫视资讯台&l=fc117e820a" style="color:#000;">凤凰卫视资讯台</a>
+		<a href="?iptv=cctv8&l=4851a5db3e" style="color:#000;">cctv8</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=珠江&l=3ea6ef99d9" style="color:#000;">珠江</a>
+		<a href="?iptv=北京IPTV&l=7858531838" style="color:#000;">北京IPTV</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=五星体育&l=2fedbee5c4" style="color:#000;">五星体育</a>
+		<a href="?iptv=CCTV-12&l=7625e9e308" style="color:#000;">CCTV-12</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=纯享&l=75f63e2860" style="color:#000;">纯享</a>
+		<a href="?iptv=凤凰中文&l=e0b3933874" style="color:#000;">凤凰中文</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=英超&l=4670ed0a88" style="color:#000;">英超</a>
+		<a href="?iptv=新闻&l=36afa19189" style="color:#000;">新闻</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=cctv4k&l=9466143575" style="color:#000;">cctv4k</a>
+		<a href="?iptv=中天新聞&l=02c4f7d1d6" style="color:#000;">中天新聞</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=TVB娱乐新闻&l=4e97e3563d" style="color:#000;">TVB娱乐新闻</a>
+		<a href="?iptv=央视&l=95b06e3c98" style="color:#000;">央视</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=bloomberg TV&l=94022450c6" style="color:#000;">bloomberg TV</a>
+		<a href="?iptv=重庆卫视&l=2740e814a0" style="color:#000;">重庆卫视</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=中天&l=4c8e906a6b" style="color:#000;">中天</a>
+		<a href="?iptv=广西卫视&l=02193637d9" style="color:#000;">广西卫视</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=星光&l=333ae880e1" style="color:#000;">星光</a>
+		<a href="?iptv=CNA亚洲新闻&l=4099de9ab4" style="color:#000;">CNA亚洲新闻</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=台湾&l=7b08ceaf09" style="color:#000;">台湾</a>
+		<a href="?iptv=超级综艺&l=639a561496" style="color:#000;">超级综艺</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=香港&l=f52af29256" style="color:#000;">香港</a>
+		<a href="?iptv=云南卫视&l=0826bd074a" style="color:#000;">云南卫视</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=tvbs&l=8ef4bc1e0a" style="color:#000;">tvbs</a>
+		<a href="?iptv=兵团卫视&l=02a4a49d98" style="color:#000;">兵团卫视</a>
 	</span>
 	
 	<div style="clear: both"></div>
@@ -1251,7 +1251,7 @@ a {
 	background-color: #1a73e8;
 	color: #fff;
 	}
-	.qjsdv {
+	.lshle {
 		table-layout:fixed; width: 100%; overflow: hidden;
 
 		border-spacing: 0px;
@@ -1273,7 +1273,7 @@ a {
  		width: 100%;
 		/*height: 0;
 		padding-bottom: 56.25%;*/
-		background: url(images/9.gif) no-repeat; 
+		background: url(images/11.gif) no-repeat; 
 		text-align: center;
 		background-size: 100% 100%;
 		
@@ -1322,7 +1322,7 @@ a {
 		line-height: 24px;
 		font-weight: var(--font-bold);
 	}
-	.agapeo {
+	.iujbmj {
 		margin-top: 6px;
 		overflow: hidden;
 	}
@@ -1338,7 +1338,7 @@ a {
 		vertical-align: middle;
 	}
 @media (max-width: 800px) {
-	.qjsdv {
+	.lshle {
 		font-size: 12px;
 	}
 	.ad1 {
@@ -1422,227 +1422,227 @@ a {
 	<div style="margin-top: -30px; margin-left: 20px; background-color: #fff; width: 120px; font-size: 22px; padding-left: 5px;"> Hot Search </div>
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=无线新闻&l=24be4ab837" style="color:#000;">无线新闻</a>
+		<a href="?iptv=浙江卫视&l=7d4107fb00" style="color:#000;">浙江卫视</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=大爱&l=6ff6163f40" style="color:#000;">大爱</a>
+		<a href="?iptv=兵团卫视&l=02a4a49d98" style="color:#000;">兵团卫视</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=cnbc&l=f232f809c9" style="color:#000;">cnbc</a>
+		<a href="?iptv=重庆卫视&l=2740e814a0" style="color:#000;">重庆卫视</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=广东珠江&l=04eadb46fc" style="color:#000;">广东珠江</a>
+		<a href="?iptv=寰宇新闻&l=6558feccd2" style="color:#000;">寰宇新闻</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=TVB翡翠台&l=406eae6a5c" style="color:#000;">TVB翡翠台</a>
+		<a href="?iptv=CCTV&l=d6cb326c4d" style="color:#000;">CCTV</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=天映电影&l=674fc9513b" style="color:#000;">天映电影</a>
+		<a href="?iptv=中国教育2台&l=1d0834e37e" style="color:#000;">中国教育2台</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=卫视&l=6a4b829032" style="color:#000;">卫视</a>
+		<a href="?iptv=北京IPTV 淘电影&l=fa80e0dcac" style="color:#000;">北京IPTV 淘电影</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=cctv4&l=2736c9da64" style="color:#000;">cctv4</a>
+		<a href="?iptv=电影&l=aaed780ab5" style="color:#000;">电影</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=中视&l=c97f037ce8" style="color:#000;">中视</a>
+		<a href="?iptv=民视新闻&l=c5db47c081" style="color:#000;">民视新闻</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=CCTV1&l=9baecc193f" style="color:#000;">CCTV1</a>
+		<a href="?iptv=中天新闻&l=4c6884d644" style="color:#000;">中天新闻</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=纬来&l=0e021e38d5" style="color:#000;">纬来</a>
+		<a href="?iptv=三立新闻&l=ad5663a1fe" style="color:#000;">三立新闻</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=凤凰资讯&l=fa0037267e" style="color:#000;">凤凰资讯</a>
+		<a href="?iptv=CCTV7&l=731f90c99f" style="color:#000;">CCTV7</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=台視&l=0feee5570c" style="color:#000;">台視</a>
+		<a href="?iptv=翡翠台&l=800d5e3840" style="color:#000;">翡翠台</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=广州&l=70731559ff" style="color:#000;">广州</a>
+		<a href="?iptv=TVBS&l=3b642b469a" style="color:#000;">TVBS</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=CCTV&l=709564c778" style="color:#000;">CCTV</a>
+		<a href="?iptv=翡翠台4K&l=28151b4adb" style="color:#000;">翡翠台4K</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=翡翠台&l=07f876fcf6" style="color:#000;">翡翠台</a>
+		<a href="?iptv=CCTV-13&l=9c48a5b950" style="color:#000;">CCTV-13</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=日本&l=7215b5d323" style="color:#000;">日本</a>
+		<a href="?iptv=TVBS HD&l=66b4cf77cb" style="color:#000;">TVBS HD</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=寰宇新闻&l=65706cb249" style="color:#000;">寰宇新闻</a>
+		<a href="?iptv=北京&l=f7807a56f6" style="color:#000;">北京</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=ESPN&l=37fe794094" style="color:#000;">ESPN</a>
+		<a href="?iptv=中视新闻&l=723c8f43e9" style="color:#000;">中视新闻</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=春晚1987&l=594722b5ca" style="color:#000;">春晚1987</a>
+		<a href="?iptv=CCTV13&l=2894d2ccaf" style="color:#000;">CCTV13</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=超级电影&l=d812278c7f" style="color:#000;">超级电影</a>
+		<a href="?iptv=求索&l=058b305caa" style="color:#000;">求索</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=CCTV8&l=0094c238b3" style="color:#000;">CCTV8</a>
+		<a href="?iptv=KBS World&l=ad15a8e71b" style="color:#000;">KBS World</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=黑莓电影&l=bb8163b4e1" style="color:#000;">黑莓电影</a>
+		<a href="?iptv=Bloomberg&l=1ac8b30cbc" style="color:#000;">Bloomberg</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=民视&l=d12d5ae049" style="color:#000;">民视</a>
+		<a href="?iptv=广东珠江&l=6795ca0655" style="color:#000;">广东珠江</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=大湾区&l=825835bd3f" style="color:#000;">大湾区</a>
+		<a href="?iptv=CCTV5+&l=cc4cc23673" style="color:#000;">CCTV5+</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=1984年春晚&l=3f76aa5cc8" style="color:#000;">1984年春晚</a>
+		<a href="?iptv=美亚电影台&l=f63e19a600" style="color:#000;">美亚电影台</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=深圳都市&l=490bf494f7" style="color:#000;">深圳都市</a>
+		<a href="?iptv=北京文艺&l=63f3c81cac" style="color:#000;">北京文艺</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=美亚电影&l=6059b8f73e" style="color:#000;">美亚电影</a>
+		<a href="?iptv=天津卫视&l=3f2f50a398" style="color:#000;">天津卫视</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=TVBS歡樂台&l=78b8fc12b9" style="color:#000;">TVBS歡樂台</a>
+		<a href="?iptv=cctv6&l=d50e344536" style="color:#000;">cctv6</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=浙江卫视&l=f8a94832d0" style="color:#000;">浙江卫视</a>
+		<a href="?iptv=cctv1&l=e8dccd0aa6" style="color:#000;">cctv1</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=CCTV13&l=4d49888e19" style="color:#000;">CCTV13</a>
+		<a href="?iptv=黑莓电影&l=f515bf29c0" style="color:#000;">黑莓电影</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=深圳卫视&l=73bb0949f6" style="color:#000;">深圳卫视</a>
+		<a href="?iptv=CCTV13&l=2894d2ccaf" style="color:#000;">CCTV13</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=凤凰卫视资讯台&l=fc117e820a" style="color:#000;">凤凰卫视资讯台</a>
+		<a href="?iptv=cctv8&l=4851a5db3e" style="color:#000;">cctv8</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=珠江&l=3ea6ef99d9" style="color:#000;">珠江</a>
+		<a href="?iptv=北京IPTV&l=7858531838" style="color:#000;">北京IPTV</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=五星体育&l=2fedbee5c4" style="color:#000;">五星体育</a>
+		<a href="?iptv=CCTV-12&l=7625e9e308" style="color:#000;">CCTV-12</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=纯享&l=75f63e2860" style="color:#000;">纯享</a>
+		<a href="?iptv=凤凰中文&l=e0b3933874" style="color:#000;">凤凰中文</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=英超&l=4670ed0a88" style="color:#000;">英超</a>
+		<a href="?iptv=新闻&l=36afa19189" style="color:#000;">新闻</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=cctv4k&l=9466143575" style="color:#000;">cctv4k</a>
+		<a href="?iptv=中天新聞&l=02c4f7d1d6" style="color:#000;">中天新聞</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=TVB娱乐新闻&l=4e97e3563d" style="color:#000;">TVB娱乐新闻</a>
+		<a href="?iptv=央视&l=95b06e3c98" style="color:#000;">央视</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=bloomberg TV&l=94022450c6" style="color:#000;">bloomberg TV</a>
+		<a href="?iptv=重庆卫视&l=2740e814a0" style="color:#000;">重庆卫视</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=中天&l=4c8e906a6b" style="color:#000;">中天</a>
+		<a href="?iptv=广西卫视&l=02193637d9" style="color:#000;">广西卫视</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=星光&l=333ae880e1" style="color:#000;">星光</a>
+		<a href="?iptv=CNA亚洲新闻&l=4099de9ab4" style="color:#000;">CNA亚洲新闻</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=台湾&l=7b08ceaf09" style="color:#000;">台湾</a>
+		<a href="?iptv=超级综艺&l=639a561496" style="color:#000;">超级综艺</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=香港&l=f52af29256" style="color:#000;">香港</a>
+		<a href="?iptv=云南卫视&l=0826bd074a" style="color:#000;">云南卫视</a>
 	</span>
 	
 	
 	<span class="sh" style="background-color: #fff;" >
-		<a href="?iptv=tvbs&l=8ef4bc1e0a" style="color:#000;">tvbs</a>
+		<a href="?iptv=兵团卫视&l=02a4a49d98" style="color:#000;">兵团卫视</a>
 	</span>
 	
 	<div style="clear: both"></div>
