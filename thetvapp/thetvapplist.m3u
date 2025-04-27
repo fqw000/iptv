@@ -1,237 +1,237 @@
 #EXTM3U
 #EXTM3U x-tvg-url="https://live.fanmingming.com/e.xml"
-# Sun Apr 27 16:20:41 CST 2025
+# Sun Apr 27 20:39:15 CST 2025
 #EXTINF:-1 tvg-id="ae" tvg-name="ae" tvg-logo="https://live.fanmingming.com/tv/ae.png" group-title="thetvapp",ae
-https://v15.thetvapp.to/hls/AEEast/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v4.thetvapp.to/hls/AEEast/tracks v2a1/mono.m3u8?token=y4O1lgprlVBwRWC7DCtuCw&expires=1745778400&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="accnetwork" tvg-name="accnetwork" tvg-logo="https://live.fanmingming.com/tv/accnetwork.png" group-title="thetvapp",acc network
-https://v15.thetvapp.to/hls/ACCNetwork/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v5.thetvapp.to/hls/ACCNetwork/tracks v2a1/mono.m3u8?token=iS AZ7wLYi2TpHL4DMfjVw&expires=1745778407&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="amc" tvg-name="amc" tvg-logo="https://live.fanmingming.com/tv/amc.png" group-title="thetvapp",amc
-https://v12.thetvapp.to/hls/AMCEast/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v5.thetvapp.to/hls/AMCEast/tracks v2a1/mono.m3u8?token=2I3mD Cm81BEcfn3aD2apQ&expires=1745778413&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="americanheroeschannel" tvg-name="americanheroeschannel" tvg-logo="https://live.fanmingming.com/tv/americanheroeschannel.png" group-title="thetvapp",american heroes channel
-https://v5.thetvapp.to/hls/AmericanHeroesChannel/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v15.thetvapp.to/hls/AmericanHeroesChannel/tracks v2a1/mono.m3u8?token=3yPbF 5Rz4cSmWddvyg4gA&expires=1745778419&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="animalplanet" tvg-name="animalplanet" tvg-logo="https://live.fanmingming.com/tv/animalplanet.png" group-title="thetvapp",animal planet
-https://v14.thetvapp.to/hls/AnimalPlanetEast/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v8.thetvapp.to/hls/AnimalPlanetEast/tracks v2a1/mono.m3u8?token=GnVmVeRFKKxGZN3LKDfOcw&expires=1745778426&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="bbcamerica" tvg-name="bbcamerica" tvg-logo="https://live.fanmingming.com/tv/bbcamerica.png" group-title="thetvapp",bbc america
-https://v17.thetvapp.to/hls/BBCAmericaEast/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v2.thetvapp.to/hls/BBCAmericaEast/tracks v2a1/mono.m3u8?token=OA3 b_egudqdlZFYrl2hmQ&expires=1745778432&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="bbcworldnewshd" tvg-name="bbcworldnewshd" tvg-logo="https://live.fanmingming.com/tv/bbcworldnewshd.png" group-title="thetvapp",bbc world news hd
-https://v17.thetvapp.to/hls/BBCWorldNewsNorthAmerica/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v2.thetvapp.to/hls/BBCWorldNewsNorthAmerica/tracks v2a1/mono.m3u8?token=ONapm9ETnc6bEGrm19XlDQ&expires=1745778439&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="bet" tvg-name="bet" tvg-logo="https://live.fanmingming.com/tv/bet.png" group-title="thetvapp",bet
-https://v8.thetvapp.to/hls/BETEast/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v14.thetvapp.to/hls/BETEast/tracks v2a1/mono.m3u8?token=jeJSwk_KJ7_7qTSV2n3lnw&expires=1745778445&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="bether" tvg-name="bether" tvg-logo="https://live.fanmingming.com/tv/bether.png" group-title="thetvapp",bet her
-https://v13.thetvapp.to/hls/BETHerEast/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v15.thetvapp.to/hls/BETHerEast/tracks v2a1/mono.m3u8?token=aHf4Ggl_Lk_vQPXqSgQLzg&expires=1745778451&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="bigtennetwork" tvg-name="bigtennetwork" tvg-logo="https://live.fanmingming.com/tv/bigtennetwork.png" group-title="thetvapp",big ten network
-https://v14.thetvapp.to/hls/BTN/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v18.thetvapp.to/hls/BTN/tracks v2a1/mono.m3u8?token=mGSPK1g8G22x7qeoLVzVSg&expires=1745778458&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="bloombergtv" tvg-name="bloombergtv" tvg-logo="https://live.fanmingming.com/tv/bloombergtv.png" group-title="thetvapp",bloomberg tv
-https://v14.thetvapp.to/hls/BloombergTV/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v18.thetvapp.to/hls/BloombergTV/tracks v2a1/mono.m3u8?token=kFRBNSvYmCZac1UAFgXHIQ&expires=1745778464&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="boomerang" tvg-name="boomerang" tvg-logo="https://live.fanmingming.com/tv/boomerang.png" group-title="thetvapp",boomerang
-https://v12.thetvapp.to/hls/Boomerang/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v17.thetvapp.to/hls/Boomerang/tracks v2a1/mono.m3u8?token=plH61YgJ9CKzWl0A9  CnQ&expires=1745778471&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="bravo" tvg-name="bravo" tvg-logo="https://live.fanmingming.com/tv/bravo.png" group-title="thetvapp",bravo
-https://v12.thetvapp.to/hls/BravoEast/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v4.thetvapp.to/hls/BravoEast/tracks v2a1/mono.m3u8?token=JTbjEtBfA3fWB TdNhG0Yw&expires=1745778477&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="cartoonnetwork" tvg-name="cartoonnetwork" tvg-logo="https://live.fanmingming.com/tv/cartoonnetwork.png" group-title="thetvapp",cartoon network
-https://v8.thetvapp.to/hls/CartoonNetworkEast/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v12.thetvapp.to/hls/CartoonNetworkEast/tracks v2a1/mono.m3u8?token=8IyPPk0dwyNW2dOI0FkOmA&expires=1745778483&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="cbssportsnetwork" tvg-name="cbssportsnetwork" tvg-logo="https://live.fanmingming.com/tv/cbssportsnetwork.png" group-title="thetvapp",cbs sports network
-https://v5.thetvapp.to/hls/CBSSportsNetworkUSA/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v13.thetvapp.to/hls/CBSSportsNetworkUSA/tracks v2a1/mono.m3u8?token=Jhv4qns_lZoe_895Ympw1g&expires=1745778490&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="cinemax" tvg-name="cinemax" tvg-logo="https://live.fanmingming.com/tv/cinemax.png" group-title="thetvapp",cinemax
-https://v4.thetvapp.to/hls/CinemaxEast/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v5.thetvapp.to/hls/CinemaxEast/tracks v2a1/mono.m3u8?token=p1kukZyv5 6OuylOgUTmgQ&expires=1745778496&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="cmt" tvg-name="cmt" tvg-logo="https://live.fanmingming.com/tv/cmt.png" group-title="thetvapp",cmt
-https://v15.thetvapp.to/hls/CMTEast/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v5.thetvapp.to/hls/CMTEast/tracks v2a1/mono.m3u8?token=hpVOwL3A6qe0uybkhaikGQ&expires=1745778503&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="cnbc" tvg-name="cnbc" tvg-logo="https://live.fanmingming.com/tv/cnbc.png" group-title="thetvapp",cnbc
-https://v14.thetvapp.to/hls/CNBC/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v12.thetvapp.to/hls/CNBC/tracks v2a1/mono.m3u8?token=zxg9o35x7UT82D6XJQvRIg&expires=1745778509&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="cnn" tvg-name="cnn" tvg-logo="https://live.fanmingming.com/tv/cnn.png" group-title="thetvapp",cnn
-https://v14.thetvapp.to/hls/CNN/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v12.thetvapp.to/hls/CNN/tracks v2a1/mono.m3u8?token=VNKTd_5as76K2eciOMyEPg&expires=1745778515&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="comedycentral" tvg-name="comedycentral" tvg-logo="https://live.fanmingming.com/tv/comedycentral.png" group-title="thetvapp",comedy central
-https://v13.thetvapp.to/hls/ComedyCentralEast/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v16.thetvapp.to/hls/ComedyCentralEast/tracks v2a1/mono.m3u8?token=e7JAihpcSNcrfq3ckIphFA&expires=1745778522&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="cookingchannel" tvg-name="cookingchannel" tvg-logo="https://live.fanmingming.com/tv/cookingchannel.png" group-title="thetvapp",cooking channel
-https://v8.thetvapp.to/hls/CookingChannel/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v15.thetvapp.to/hls/CookingChannel/tracks v2a1/mono.m3u8?token=G0jZvXyMCmImEKv8SgUo A&expires=1745778528&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="crimeinvestigationhd" tvg-name="crimeinvestigationhd" tvg-logo="https://live.fanmingming.com/tv/crimeinvestigationhd.png" group-title="thetvapp",crime investigation hd
-https://v4.thetvapp.to/hls/CrimePlusInvestigation/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v2.thetvapp.to/hls/CrimePlusInvestigation/tracks v2a1/mono.m3u8?token=rfYK4qEcdtqQSofidGCG9Q&expires=1745778535&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="cspan" tvg-name="cspan" tvg-logo="https://live.fanmingming.com/tv/cspan.png" group-title="thetvapp",cspan
-https://v4.thetvapp.to/hls/CSPAN/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v2.thetvapp.to/hls/CSPAN/tracks v2a1/mono.m3u8?token=Q8TYX_AA1YeNcj7UEYLhXg&expires=1745778541&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="cspan2" tvg-name="cspan2" tvg-logo="https://live.fanmingming.com/tv/cspan2.png" group-title="thetvapp",cspan 2
-https://v14.thetvapp.to/hls/CSPAN2/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v12.thetvapp.to/hls/CSPAN2/tracks v2a1/mono.m3u8?token=VXMiz3F5gCokkVkh3DNfBg&expires=1745778547&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="destinationamerica" tvg-name="destinationamerica" tvg-logo="https://live.fanmingming.com/tv/destinationamerica.png" group-title="thetvapp",destination america
-https://v13.thetvapp.to/hls/DestinationAmerica/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v3.thetvapp.to/hls/DestinationAmerica/tracks v2a1/mono.m3u8?token=Gza7tuDZV3f9z3u6A0ZO0Q&expires=1745778554&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="discovery" tvg-name="discovery" tvg-logo="https://live.fanmingming.com/tv/discovery.png" group-title="thetvapp",discovery
-https://v13.thetvapp.to/hls/DiscoveryChannelEast/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v3.thetvapp.to/hls/DiscoveryChannelEast/tracks v2a1/mono.m3u8?token=9zwkH8tjnEZwC5qyek6tSQ&expires=1745778560&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="discoveryfamilychannel" tvg-name="discoveryfamilychannel" tvg-logo="https://live.fanmingming.com/tv/discoveryfamilychannel.png" group-title="thetvapp",discovery family channel
-https://v5.thetvapp.to/hls/DiscoveryFamily/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v13.thetvapp.to/hls/DiscoveryFamily/tracks v2a1/mono.m3u8?token=wbFjg8jgDifFkhP RB6ymA&expires=1745778567&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="discoverylife" tvg-name="discoverylife" tvg-logo="https://live.fanmingming.com/tv/discoverylife.png" group-title="thetvapp",discovery life
-https://v16.thetvapp.to/hls/DiscoveryLife/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v5.thetvapp.to/hls/DiscoveryLife/tracks v2a1/mono.m3u8?token=9j1dI _P8TTcO nD1bHPvA&expires=1745778573&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="disneychanneleast" tvg-name="disneychanneleast" tvg-logo="https://live.fanmingming.com/tv/disneychanneleast.png" group-title="thetvapp",disney channel east
-https://v18.thetvapp.to/hls/DisneyChannelEast/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v8.thetvapp.to/hls/DisneyChannelEast/tracks v2a1/mono.m3u8?token=lCmVobODUOZzsF5kFChU_A&expires=1745778579&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="disneyjunior" tvg-name="disneyjunior" tvg-logo="https://live.fanmingming.com/tv/disneyjunior.png" group-title="thetvapp",disney junior
-https://v17.thetvapp.to/hls/DisneyJuniorEast/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v8.thetvapp.to/hls/DisneyJuniorEast/tracks v2a1/mono.m3u8?token=ChTQVJF7mLlccAYXr6g2Lg&expires=1745778586&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="disneyxd" tvg-name="disneyxd" tvg-logo="https://live.fanmingming.com/tv/disneyxd.png" group-title="thetvapp",disney xd
-https://v15.thetvapp.to/hls/DisneyXDEast/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v12.thetvapp.to/hls/DisneyXDEast/tracks v2a1/mono.m3u8?token=BvRcKE0dpel4BG_Mw8TGFg&expires=1745778592&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="e" tvg-name="e" tvg-logo="https://live.fanmingming.com/tv/e.png" group-title="thetvapp",e
-https://v14.thetvapp.to/hls/EEast/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v15.thetvapp.to/hls/EEast/tracks v2a1/mono.m3u8?token=GDI9gy1AtK5H2IttiFd1Vw&expires=1745778599&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="espn" tvg-name="espn" tvg-logo="https://live.fanmingming.com/tv/espn.png" group-title="thetvapp",espn
-https://v8.thetvapp.to/hls/ESPN/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v15.thetvapp.to/hls/ESPN/tracks v2a1/mono.m3u8?token=Jhk3Fn3J3JRECTBbU3tqNw&expires=1745778605&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="espn2" tvg-name="espn2" tvg-logo="https://live.fanmingming.com/tv/espn2.png" group-title="thetvapp",espn2
-https://v8.thetvapp.to/hls/ESPN2/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v13.thetvapp.to/hls/ESPN2/tracks v2a1/mono.m3u8?token=ZHrE9rCICC9DwJzBmDVTvw&expires=1745778611&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="espnews" tvg-name="espnews" tvg-logo="https://live.fanmingming.com/tv/espnews.png" group-title="thetvapp",espnews
-https://v12.thetvapp.to/hls/ESPNews/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v2.thetvapp.to/hls/ESPNews/tracks v2a1/mono.m3u8?token=pSAHKcBSUc0RWEj4rF_4tQ&expires=1745778618&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="espnu" tvg-name="espnu" tvg-logo="https://live.fanmingming.com/tv/espnu.png" group-title="thetvapp",espnu
-https://v5.thetvapp.to/hls/ESPNU/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v8.thetvapp.to/hls/ESPNU/tracks v2a1/mono.m3u8?token=FSoYLkomtXmSxW7Llkctaw&expires=1745778624&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="foodnetwork" tvg-name="foodnetwork" tvg-logo="https://live.fanmingming.com/tv/foodnetwork.png" group-title="thetvapp",food network
-https://v2.thetvapp.to/hls/FoodNetworkEast/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v12.thetvapp.to/hls/FoodNetworkEast/tracks v2a1/mono.m3u8?token=TYugXuPt L3MkhatCo5ETg&expires=1745778630&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="foxbusinessnetwork" tvg-name="foxbusinessnetwork" tvg-logo="https://live.fanmingming.com/tv/foxbusinessnetwork.png" group-title="thetvapp",fox business network
-https://v4.thetvapp.to/hls/FoxBusiness/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v12.thetvapp.to/hls/FoxBusiness/tracks v2a1/mono.m3u8?token=8LyiVEPIIfzz1fMSBUlcAg&expires=1745778637&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="foxnewschannel" tvg-name="foxnewschannel" tvg-logo="https://live.fanmingming.com/tv/foxnewschannel.png" group-title="thetvapp",fox news channel
-https://v4.thetvapp.to/hls/FoxNewsChannel/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v4.thetvapp.to/hls/FoxNewsChannel/tracks v2a1/mono.m3u8?token=1 HhPYgKzZ1k2E8RK2I9Ew&expires=1745778643&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="foxsports1" tvg-name="foxsports1" tvg-logo="https://live.fanmingming.com/tv/foxsports1.png" group-title="thetvapp",fox sports 1
-https://v18.thetvapp.to/hls/FoxSports1/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v2.thetvapp.to/hls/FoxSports1/tracks v2a1/mono.m3u8?token=t7EClGTbC3w8_0fCDA2Aug&expires=1745778650&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="foxsports2" tvg-name="foxsports2" tvg-logo="https://live.fanmingming.com/tv/foxsports2.png" group-title="thetvapp",fox sports 2
-https://v18.thetvapp.to/hls/FoxSports2/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v13.thetvapp.to/hls/FoxSports2/tracks v2a1/mono.m3u8?token=lf4dBniFHbHYOegSA2lmJQ&expires=1745778656&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="freeform" tvg-name="freeform" tvg-logo="https://live.fanmingming.com/tv/freeform.png" group-title="thetvapp",freeform
-https://v8.thetvapp.to/hls/FreeformEast/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v5.thetvapp.to/hls/FreeformEast/tracks v2a1/mono.m3u8?token=tvTXpxYUWSsgQIDT4m B7Q&expires=1745778662&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="fusehd" tvg-name="fusehd" tvg-logo="https://live.fanmingming.com/tv/fusehd.png" group-title="thetvapp",fuse hd
-https://v8.thetvapp.to/hls/FuseEast/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v14.thetvapp.to/hls/FuseEast/tracks v2a1/mono.m3u8?token=dNfZKs TJuOZinw7VSr3IA&expires=1745778669&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="fx" tvg-name="fx" tvg-logo="https://live.fanmingming.com/tv/fx.png" group-title="thetvapp",fx
-https://v16.thetvapp.to/hls/FXEast/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v18.thetvapp.to/hls/FXEast/tracks v2a1/mono.m3u8?token=HTGPQ3bp8VUrynzVKn6tGA&expires=1745778675&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="fxmovie" tvg-name="fxmovie" tvg-logo="https://live.fanmingming.com/tv/fxmovie.png" group-title="thetvapp",fx movie
-https://v13.thetvapp.to/hls/FXMovieChannel/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v15.thetvapp.to/hls/FXMovieChannel/tracks v2a1/mono.m3u8?token=aNIN8P_7PRxoamwHLcjMnQ&expires=1745778682&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="fxx" tvg-name="fxx" tvg-logo="https://live.fanmingming.com/tv/fxx.png" group-title="thetvapp",fxx
-https://v13.thetvapp.to/hls/FXXEast/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v15.thetvapp.to/hls/FXXEast/tracks v2a1/mono.m3u8?token=62c2CNP6b23ivzOUZceqOA&expires=1745778688&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="fyi" tvg-name="fyi" tvg-logo="https://live.fanmingming.com/tv/fyi.png" group-title="thetvapp",fyi
-https://v12.thetvapp.to/hls/FYIEast/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v18.thetvapp.to/hls/FYIEast/tracks v2a1/mono.m3u8?token=8_wztY0edK8Yxw1oTy2x_w&expires=1745778694&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="golfchannel" tvg-name="golfchannel" tvg-logo="https://live.fanmingming.com/tv/golfchannel.png" group-title="thetvapp",golf channel
-https://v17.thetvapp.to/hls/GolfChannel/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v16.thetvapp.to/hls/GolfChannel/tracks v2a1/mono.m3u8?token=NjfAfCz eDFVMAiIPIcvzg&expires=1745778701&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="hallmark" tvg-name="hallmark" tvg-logo="https://live.fanmingming.com/tv/hallmark.png" group-title="thetvapp",hallmark
-https://v17.thetvapp.to/hls/HallmarkChannelEast/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v16.thetvapp.to/hls/HallmarkChannelEast/tracks v2a1/mono.m3u8?token=qs3XXZKFJttgUsuNSVarLQ&expires=1745778707&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="hallmarkdramahd" tvg-name="hallmarkdramahd" tvg-logo="https://live.fanmingming.com/tv/hallmarkdramahd.png" group-title="thetvapp",hallmark drama hd
-https://v15.thetvapp.to/hls/HallmarkDrama/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v12.thetvapp.to/hls/HallmarkDrama/tracks v2a1/mono.m3u8?token=s8ADOgc0nGLBZnU1QdwTgw&expires=1745778714&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="hallmarkmoviesmysterieshd" tvg-name="hallmarkmoviesmysterieshd" tvg-logo="https://live.fanmingming.com/tv/hallmarkmoviesmysterieshd.png" group-title="thetvapp",hallmark movies mysteries hd
-https://v14.thetvapp.to/hls/HallmarkMoviesMysteriesEast/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v17.thetvapp.to/hls/HallmarkMoviesMysteriesEast/tracks v2a1/mono.m3u8?token=u2HrFMxF_Guy9xyV9jY9QQ&expires=1745778720&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="hbo2east" tvg-name="hbo2east" tvg-logo="https://live.fanmingming.com/tv/hbo2east.png" group-title="thetvapp",hbo 2 east
-https://v16.thetvapp.to/hls/HBO2East/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v15.thetvapp.to/hls/HBO2East/tracks v2a1/mono.m3u8?token=oE9n y3TRYIDHGqTipNCfg&expires=1745778726&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="hbocomedyhd" tvg-name="hbocomedyhd" tvg-logo="https://live.fanmingming.com/tv/hbocomedyhd.png" group-title="thetvapp",hbo comedy hd
-https://v4.thetvapp.to/hls/HBOComedyEast/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v4.thetvapp.to/hls/HBOComedyEast/tracks v2a1/mono.m3u8?token=VEmMBGyZhOYIUoT2iDbkTw&expires=1745778733&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="hboeast" tvg-name="hboeast" tvg-logo="https://live.fanmingming.com/tv/hboeast.png" group-title="thetvapp",hbo east
-https://v2.thetvapp.to/hls/HBOEast/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v18.thetvapp.to/hls/HBOEast/tracks v2a1/mono.m3u8?token=Z pLM_puyq3xyy7MxQ0Mfw&expires=1745778739&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="hbofamilyeast" tvg-name="hbofamilyeast" tvg-logo="https://live.fanmingming.com/tv/hbofamilyeast.png" group-title="thetvapp",hbo family east
-https://v8.thetvapp.to/hls/HBOFamilyEast/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v14.thetvapp.to/hls/HBOFamilyEast/tracks v2a1/mono.m3u8?token=PM2UqwbFyf7GUZNHy4bHEw&expires=1745778745&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="hbosignature" tvg-name="hbosignature" tvg-logo="https://live.fanmingming.com/tv/hbosignature.png" group-title="thetvapp",hbo signature
-https://v8.thetvapp.to/hls/HBOSignatureEast/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v13.thetvapp.to/hls/HBOSignatureEast/tracks v2a1/mono.m3u8?token=tsP_GLmywwaULSR_t_FzEg&expires=1745778752&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="hbozonehd" tvg-name="hbozonehd" tvg-logo="https://live.fanmingming.com/tv/hbozonehd.png" group-title="thetvapp",hbo zone hd
-https://v18.thetvapp.to/hls/HBOZoneEast/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v13.thetvapp.to/hls/HBOZoneEast/tracks v2a1/mono.m3u8?token=nUKUPv411C8e3qi1BRsheA&expires=1745778758&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="hgtv" tvg-name="hgtv" tvg-logo="https://live.fanmingming.com/tv/hgtv.png" group-title="thetvapp",hgtv
-https://v5.thetvapp.to/hls/HGTVEast/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v13.thetvapp.to/hls/HGTVEast/tracks v2a1/mono.m3u8?token=vE1PKVECmfn9oIu3FWTGoQ&expires=1745778765&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="history" tvg-name="history" tvg-logo="https://live.fanmingming.com/tv/history.png" group-title="thetvapp",history
-https://v4.thetvapp.to/hls/HistoryEast/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v15.thetvapp.to/hls/HistoryEast/tracks v2a1/mono.m3u8?token=HJag2o0JL5bYGFYGJMtsog&expires=1745778771&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="hln" tvg-name="hln" tvg-logo="https://live.fanmingming.com/tv/hln.png" group-title="thetvapp",hln
-https://v4.thetvapp.to/hls/HLN/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v17.thetvapp.to/hls/HLN/tracks v2a1/mono.m3u8?token=PcyQyFE41p94rMD7y3YF6w&expires=1745778777&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="ifc" tvg-name="ifc" tvg-logo="https://live.fanmingming.com/tv/ifc.png" group-title="thetvapp",ifc
-https://v12.thetvapp.to/hls/IFCEast/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v17.thetvapp.to/hls/IFCEast/tracks v2a1/mono.m3u8?token=0dNjilwG4iyVbBVM8N77WQ&expires=1745778784&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="investigationdiscovery" tvg-name="investigationdiscovery" tvg-logo="https://live.fanmingming.com/tv/investigationdiscovery.png" group-title="thetvapp",investigation discovery
-https://v12.thetvapp.to/hls/InvestigationDiscoveryEast/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v12.thetvapp.to/hls/InvestigationDiscoveryEast/tracks v2a1/mono.m3u8?token=rL7rCtrAfayFyV2C3NKR5A&expires=1745778790&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="iontelevisioneasthd" tvg-name="iontelevisioneasthd" tvg-logo="https://live.fanmingming.com/tv/iontelevisioneasthd.png" group-title="thetvapp",ion television east hd
-https://v18.thetvapp.to/hls/IONTVEast/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v2.thetvapp.to/hls/IONTVEast/tracks v2a1/mono.m3u8?token=GHzehrUPW8rsyejZsxvcnw&expires=1745778797&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="lifetime" tvg-name="lifetime" tvg-logo="https://live.fanmingming.com/tv/lifetime.png" group-title="thetvapp",lifetime
-https://v18.thetvapp.to/hls/LifetimeEast/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v16.thetvapp.to/hls/LifetimeEast/tracks v2a1/mono.m3u8?token=0DFu2V1VKwZqOK6ik_uYEA&expires=1745778803&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="lmn" tvg-name="lmn" tvg-logo="https://live.fanmingming.com/tv/lmn.png" group-title="thetvapp",lmn
-https://v5.thetvapp.to/hls/LifetimeMoviesEast/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v18.thetvapp.to/hls/LifetimeMoviesEast/tracks v2a1/mono.m3u8?token=O1zKAgomP0DvSjwX4VBxHQ&expires=1745778809&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="logo" tvg-name="logo" tvg-logo="https://live.fanmingming.com/tv/logo.png" group-title="thetvapp",logo
-https://v5.thetvapp.to/hls/LogoEast/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v17.thetvapp.to/hls/LogoEast/tracks v2a1/mono.m3u8?token=X0ETXHqszbfEQj6DOXeQCw&expires=1745778816&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="metvtoons" tvg-name="metvtoons" tvg-logo="https://live.fanmingming.com/tv/metvtoons.png" group-title="thetvapp",metv toons
-https://v17.thetvapp.to/hls/metv toons/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v17.thetvapp.to/hls/metv toons/tracks v2a1/mono.m3u8?token=Q2T6 l1UZvbcMNyip6AUsg&expires=1745778822&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="mlbnetwork" tvg-name="mlbnetwork" tvg-logo="https://live.fanmingming.com/tv/mlbnetwork.png" group-title="thetvapp",mlb network
-https://v17.thetvapp.to/hls/MLBNetwork/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v4.thetvapp.to/hls/MLBNetwork/tracks v2a1/mono.m3u8?token=ac9TOpIKzDKByyNPpGEN8w&expires=1745778829&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="moremax" tvg-name="moremax" tvg-logo="https://live.fanmingming.com/tv/moremax.png" group-title="thetvapp",moremax
-https://v13.thetvapp.to/hls/MoreMaxEast/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v4.thetvapp.to/hls/MoreMaxEast/tracks v2a1/mono.m3u8?token=15v3lIi8nhVDzOo4cw5QOQ&expires=1745778835&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="motortrendhd" tvg-name="motortrendhd" tvg-logo="https://live.fanmingming.com/tv/motortrendhd.png" group-title="thetvapp",motortrend hd
-https://v13.thetvapp.to/hls/Motortrend/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v5.thetvapp.to/hls/Motortrend/tracks v2a1/mono.m3u8?token=ajNUV83DOw4yoBcUwQe6Yw&expires=1745778841&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="moviemax" tvg-name="moviemax" tvg-logo="https://live.fanmingming.com/tv/moviemax.png" group-title="thetvapp",moviemax
-https://v15.thetvapp.to/hls/MovieMaxEast/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v14.thetvapp.to/hls/MovieMaxEast/tracks v2a1/mono.m3u8?token=EPAV9bx9z2nQGpl DZ82cg&expires=1745778848&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="msnbc" tvg-name="msnbc" tvg-logo="https://live.fanmingming.com/tv/msnbc.png" group-title="thetvapp",msnbc
-https://v18.thetvapp.to/hls/MSNBC/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v8.thetvapp.to/hls/MSNBC/tracks v2a1/mono.m3u8?token=0d9 4cM8dbdlznYY04lOnA&expires=1745778854&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="mtv" tvg-name="mtv" tvg-logo="https://live.fanmingming.com/tv/mtv.png" group-title="thetvapp",mtv
-https://v2.thetvapp.to/hls/MTVEast/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v8.thetvapp.to/hls/MTVEast/tracks v2a1/mono.m3u8?token=JphCdyw7YtjWTJbhYK Qww&expires=1745778860&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="natgeowild" tvg-name="natgeowild" tvg-logo="https://live.fanmingming.com/tv/natgeowild.png" group-title="thetvapp",nat geo wild
-https://v16.thetvapp.to/hls/NationalGeographicWildEast/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v14.thetvapp.to/hls/NationalGeographicWildEast/tracks v2a1/mono.m3u8?token=J5U1sd3IOpBgHHMHM7h8kw&expires=1745778867&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="nationalgeographic" tvg-name="nationalgeographic" tvg-logo="https://live.fanmingming.com/tv/nationalgeographic.png" group-title="thetvapp",national geographic
-https://v3.thetvapp.to/hls/NationalGeographicEast/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v2.thetvapp.to/hls/NationalGeographicEast/tracks v2a1/mono.m3u8?token=MvZ_9ErJkquGYpQdicziXQ&expires=1745778873&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="nbatv" tvg-name="nbatv" tvg-logo="https://live.fanmingming.com/tv/nbatv.png" group-title="thetvapp",nba tv
-https://v3.thetvapp.to/hls/NBATV/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v2.thetvapp.to/hls/NBATV/tracks v2a1/mono.m3u8?token=A4TygtVVOdY8Qlj__O1qNw&expires=1745778880&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="newsmaxtv" tvg-name="newsmaxtv" tvg-logo="https://live.fanmingming.com/tv/newsmaxtv.png" group-title="thetvapp",newsmax tv
-https://v13.thetvapp.to/hls/NewsmaxTV/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v12.thetvapp.to/hls/NewsmaxTV/tracks v2a1/mono.m3u8?token=OBpBIoy3Iq46LFYDCWi7jg&expires=1745778886&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="nflnetwork" tvg-name="nflnetwork" tvg-logo="https://live.fanmingming.com/tv/nflnetwork.png" group-title="thetvapp",nfl network
-https://v13.thetvapp.to/hls/NFLNetwork/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v17.thetvapp.to/hls/NFLNetwork/tracks v2a1/mono.m3u8?token=vnHVuAdRuZsBXLD61IUhSg&expires=1745778892&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="nflredzone" tvg-name="nflredzone" tvg-logo="https://live.fanmingming.com/tv/nflredzone.png" group-title="thetvapp",nfl red zone
-https://v2.thetvapp.to/hls/NFLRedZone/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v15.thetvapp.to/hls/NFLRedZone/tracks v2a1/mono.m3u8?token=5BJD4eMV2qdj0eEeX9rJbg&expires=1745778899&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="nhlnetwork" tvg-name="nhlnetwork" tvg-logo="https://live.fanmingming.com/tv/nhlnetwork.png" group-title="thetvapp",nhl network
-https://v2.thetvapp.to/hls/NHLNetwork/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v15.thetvapp.to/hls/NHLNetwork/tracks v2a1/mono.m3u8?token=SFgzma2XeD8XPc0 qJsCXA&expires=1745778905&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="nickjr" tvg-name="nickjr" tvg-logo="https://live.fanmingming.com/tv/nickjr.png" group-title="thetvapp",nick jr
-https://v8.thetvapp.to/hls/NickJrEast/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v18.thetvapp.to/hls/NickJrEast/tracks v2a1/mono.m3u8?token=n_7dnXh_PvOciVfjsqt dw&expires=1745778912&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="nickelodeoneast" tvg-name="nickelodeoneast" tvg-logo="https://live.fanmingming.com/tv/nickelodeoneast.png" group-title="thetvapp",nickelodeon east
-https://v12.thetvapp.to/hls/NickelodeonEast/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v8.thetvapp.to/hls/NickelodeonEast/tracks v2a1/mono.m3u8?token=9qo90byJHHjemaFdVo_S7g&expires=1745778918&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="nicktoons" tvg-name="nicktoons" tvg-logo="https://live.fanmingming.com/tv/nicktoons.png" group-title="thetvapp",nicktoons
-https://v4.thetvapp.to/hls/NicktoonsEast/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v8.thetvapp.to/hls/NicktoonsEast/tracks v2a1/mono.m3u8?token=XQxkdo2Ruh3 KXym8SSKaQ&expires=1745778924&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="outdoorchannel" tvg-name="outdoorchannel" tvg-logo="https://live.fanmingming.com/tv/outdoorchannel.png" group-title="thetvapp",outdoor channel
-https://v4.thetvapp.to/hls/OutdoorChannel/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v4.thetvapp.to/hls/OutdoorChannel/tracks v2a1/mono.m3u8?token=HUUdA6aOxRWGzE43X19fOQ&expires=1745778931&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="own" tvg-name="own" tvg-logo="https://live.fanmingming.com/tv/own.png" group-title="thetvapp",own
-https://v5.thetvapp.to/hls/OWNEast/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v3.thetvapp.to/hls/OWNEast/tracks v2a1/mono.m3u8?token=f4ZEwdrD 45I9UvDm hHgg&expires=1745778937&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="oxygentruecrime" tvg-name="oxygentruecrime" tvg-logo="https://live.fanmingming.com/tv/oxygentruecrime.png" group-title="thetvapp",oxygen true crime
-https://v14.thetvapp.to/hls/OxygenEast/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v17.thetvapp.to/hls/OxygenEast/tracks v2a1/mono.m3u8?token=wjg1GNWpPmYAjNi91te rg&expires=1745778944&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="pbs13wnetnewyork" tvg-name="pbs13wnetnewyork" tvg-logo="https://live.fanmingming.com/tv/pbs13wnetnewyork.png" group-title="thetvapp",pbs 13 wnet new york
-https://v3.thetvapp.to/hls/WNET/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v12.thetvapp.to/hls/WNET/tracks v2a1/mono.m3u8?token=c23qXVbSX2aYv3o3uf6OgQ&expires=1745778950&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="reelzchannel" tvg-name="reelzchannel" tvg-logo="https://live.fanmingming.com/tv/reelzchannel.png" group-title="thetvapp",reelzchannel
-https://v13.thetvapp.to/hls/Reelz/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v16.thetvapp.to/hls/Reelz/tracks v2a1/mono.m3u8?token=x7rlfk8Yks2912GukAePdw&expires=1745778956&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="science" tvg-name="science" tvg-logo="https://live.fanmingming.com/tv/science.png" group-title="thetvapp",science
-https://v15.thetvapp.to/hls/Science/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v16.thetvapp.to/hls/Science/tracks v2a1/mono.m3u8?token=no4RGJBhH6Yb8GrYMo5rvA&expires=1745778963&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="secnetwork" tvg-name="secnetwork" tvg-logo="https://live.fanmingming.com/tv/secnetwork.png" group-title="thetvapp",sec network
-https://v8.thetvapp.to/hls/SECN/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v18.thetvapp.to/hls/SECN/tracks v2a1/mono.m3u8?token=GvmWv4H7qQAMp4hdBu8cNw&expires=1745778969&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="showtimee" tvg-name="showtimee" tvg-logo="https://live.fanmingming.com/tv/showtimee.png" group-title="thetvapp",showtime e
-https://v14.thetvapp.to/hls/ShowtimeEast/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v13.thetvapp.to/hls/ShowtimeEast/tracks v2a1/mono.m3u8?token=RwM0Y7puiIbEvE4cXfvZ8w&expires=1745778976&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="showtime2" tvg-name="showtime2" tvg-logo="https://live.fanmingming.com/tv/showtime2.png" group-title="thetvapp",showtime 2
-https://v4.thetvapp.to/hls/Showtime2East/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v13.thetvapp.to/hls/Showtime2East/tracks v2a1/mono.m3u8?token=cOe1yub_MOjhyD zX_HeMQ&expires=1745778982&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="starzeast" tvg-name="starzeast" tvg-logo="https://live.fanmingming.com/tv/starzeast.png" group-title="thetvapp",starz east
-https://v5.thetvapp.to/hls/StarzEast/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v15.thetvapp.to/hls/StarzEast/tracks v2a1/mono.m3u8?token=vB onCTg_rRmetethwjiSg&expires=1745778988&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="sundancetvhd" tvg-name="sundancetvhd" tvg-logo="https://live.fanmingming.com/tv/sundancetvhd.png" group-title="thetvapp",sundancetv hd
-https://v18.thetvapp.to/hls/SundanceTVEast/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v15.thetvapp.to/hls/SundanceTVEast/tracks v2a1/mono.m3u8?token=cfCJoCRgoVKIm4BvXk76kQ&expires=1745778995&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="syfy" tvg-name="syfy" tvg-logo="https://live.fanmingming.com/tv/syfy.png" group-title="thetvapp",syfy
-https://v12.thetvapp.to/hls/SyfyEast/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v17.thetvapp.to/hls/SyfyEast/tracks v2a1/mono.m3u8?token=jI218QI_Rbw8e75eBof_GA&expires=1745779001&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="tbs" tvg-name="tbs" tvg-logo="https://live.fanmingming.com/tv/tbs.png" group-title="thetvapp",tbs
-https://v12.thetvapp.to/hls/TBSEast/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v17.thetvapp.to/hls/TBSEast/tracks v2a1/mono.m3u8?token=mj3IPXB7i1IwnQxDNUgNCw&expires=1745779008&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="tcm" tvg-name="tcm" tvg-logo="https://live.fanmingming.com/tv/tcm.png" group-title="thetvapp",tcm
-https://v5.thetvapp.to/hls/TCMEast/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v16.thetvapp.to/hls/TCMEast/tracks v2a1/mono.m3u8?token=gajsr9y9q2PQ4htRkLlxXw&expires=1745779014&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="teennick" tvg-name="teennick" tvg-logo="https://live.fanmingming.com/tv/teennick.png" group-title="thetvapp",teennick
-https://v5.thetvapp.to/hls/TeenNickEast/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v12.thetvapp.to/hls/TeenNickEast/tracks v2a1/mono.m3u8?token=4glYBNmI_QnPZem66wp38A&expires=1745779020&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="telemundoeast" tvg-name="telemundoeast" tvg-logo="https://live.fanmingming.com/tv/telemundoeast.png" group-title="thetvapp",telemundo east
-https://v2.thetvapp.to/hls/TelemundoEast/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v12.thetvapp.to/hls/TelemundoEast/tracks v2a1/mono.m3u8?token=bEZ HWyByrcI NxviOn6sw&expires=1745779027&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="tennischannel" tvg-name="tennischannel" tvg-logo="https://live.fanmingming.com/tv/tennischannel.png" group-title="thetvapp",tennis channel
-https://v16.thetvapp.to/hls/TennisChannel/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v14.thetvapp.to/hls/TennisChannel/tracks v2a1/mono.m3u8?token=AKpdqwr2YB3sGcMH_BN2uw&expires=1745779033&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="thecw" tvg-name="thecw" tvg-logo="https://live.fanmingming.com/tv/thecw.png" group-title="thetvapp",the cw
-https://v16.thetvapp.to/hls/WPIX/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v16.thetvapp.to/hls/WPIX/tracks v2a1/mono.m3u8?token=fVy0LaclvqOBS9GnPDtBNw&expires=1745779039&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="themoviechanneleast" tvg-name="themoviechanneleast" tvg-logo="https://live.fanmingming.com/tv/themoviechanneleast.png" group-title="thetvapp",the movie channel east
-https://v8.thetvapp.to/hls/TheMovieChannelEast/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v8.thetvapp.to/hls/TheMovieChannelEast/tracks v2a1/mono.m3u8?token=xai6jDeBhTQpyyCJJEAY Q&expires=1745779046&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="theweatherchannel" tvg-name="theweatherchannel" tvg-logo="https://live.fanmingming.com/tv/theweatherchannel.png" group-title="thetvapp",the weather channel
-https://v3.thetvapp.to/hls/TheWeatherChannel/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v5.thetvapp.to/hls/TheWeatherChannel/tracks v2a1/mono.m3u8?token=qnNEeA9YV1 TugJiGr8oBQ&expires=1745779052&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="tlc" tvg-name="tlc" tvg-logo="https://live.fanmingming.com/tv/tlc.png" group-title="thetvapp",tlc
-https://v18.thetvapp.to/hls/TLCEast/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v5.thetvapp.to/hls/TLCEast/tracks v2a1/mono.m3u8?token=ZlEBEE8 gLSSCsjcU6q5Og&expires=1745779059&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="tnt" tvg-name="tnt" tvg-logo="https://live.fanmingming.com/tv/tnt.png" group-title="thetvapp",tnt
-https://v15.thetvapp.to/hls/TNTEast/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v2.thetvapp.to/hls/TNTEast/tracks v2a1/mono.m3u8?token=ZpJeQsNzFYujYnO5 uBpvw&expires=1745779065&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="travelchannel" tvg-name="travelchannel" tvg-logo="https://live.fanmingming.com/tv/travelchannel.png" group-title="thetvapp",travel channel
-https://v15.thetvapp.to/hls/TravelChannelEast/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v2.thetvapp.to/hls/TravelChannelEast/tracks v2a1/mono.m3u8?token=goDYUb6QfUzSISmRi5knTg&expires=1745779071&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="trutv" tvg-name="trutv" tvg-logo="https://live.fanmingming.com/tv/trutv.png" group-title="thetvapp",trutv
-https://v2.thetvapp.to/hls/truTVEast/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v8.thetvapp.to/hls/truTVEast/tracks v2a1/mono.m3u8?token=7o80cS6meSyrW0BQhLGXqA&expires=1745779078&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="tvonehd" tvg-name="tvonehd" tvg-logo="https://live.fanmingming.com/tv/tvonehd.png" group-title="thetvapp",tv one hd
-https://v2.thetvapp.to/hls/TVOne/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v13.thetvapp.to/hls/TVOne/tracks v2a1/mono.m3u8?token= VR0ycBfGlzb3Qf9VoUvag&expires=1745779084&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="univisioneast" tvg-name="univisioneast" tvg-logo="https://live.fanmingming.com/tv/univisioneast.png" group-title="thetvapp",univision east
-https://v14.thetvapp.to/hls/UnivisionEast/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v18.thetvapp.to/hls/UnivisionEast/tracks v2a1/mono.m3u8?token=_mfdq1rlbqFpFF2 H3tUQg&expires=1745779097&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="usanetwork" tvg-name="usanetwork" tvg-logo="https://live.fanmingming.com/tv/usanetwork.png" group-title="thetvapp",usa network
-https://v16.thetvapp.to/hls/USANetworkEast/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v2.thetvapp.to/hls/USANetworkEast/tracks v2a1/mono.m3u8?token=dXuBiUqmB9lczi6q58rd4g&expires=1745779103&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="vh1" tvg-name="vh1" tvg-logo="https://live.fanmingming.com/tv/vh1.png" group-title="thetvapp",vh1
-https://v16.thetvapp.to/hls/VH1East/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v2.thetvapp.to/hls/VH1East/tracks v2a1/mono.m3u8?token=H4ux6oPcnv0s5Ex9mLFMwg&expires=1745779110&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="vice" tvg-name="vice" tvg-logo="https://live.fanmingming.com/tv/vice.png" group-title="thetvapp",vice
-https://v8.thetvapp.to/hls/VICETV/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v14.thetvapp.to/hls/VICETV/tracks v2a1/mono.m3u8?token=dcWv3Yz3PIvupPDEMSWImg&expires=1745779116&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="wabcnewyorkabceast" tvg-name="wabcnewyorkabceast" tvg-logo="https://live.fanmingming.com/tv/wabcnewyorkabceast.png" group-title="thetvapp",wabc new york abc east
-https://v18.thetvapp.to/hls/WABCDT1/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v15.thetvapp.to/hls/WABCDT1/tracks v2a1/mono.m3u8?token=E7XLHY9a3vlf2lKCizhKvQ&expires=1745779123&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="wcbsnewyorkcbseast" tvg-name="wcbsnewyorkcbseast" tvg-logo="https://live.fanmingming.com/tv/wcbsnewyorkcbseast.png" group-title="thetvapp",wcbs new york cbs east
-https://v4.thetvapp.to/hls/WCBSDT1/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v15.thetvapp.to/hls/WCBSDT1/tracks v2a1/mono.m3u8?token=4pCHokFIgne_vBEDyyL0MQ&expires=1745779129&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="wetv" tvg-name="wetv" tvg-logo="https://live.fanmingming.com/tv/wetv.png" group-title="thetvapp",we tv
-https://v13.thetvapp.to/hls/WeTVEast/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v16.thetvapp.to/hls/WeTVEast/tracks v2a1/mono.m3u8?token=2fkHCFaQeSc0DY_2tvAEPQ&expires=1745779135&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="wnbcnewyorknbceast" tvg-name="wnbcnewyorknbceast" tvg-logo="https://live.fanmingming.com/tv/wnbcnewyorknbceast.png" group-title="thetvapp",wnbc new york nbc east
-https://v13.thetvapp.to/hls/WNBCDT1/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v18.thetvapp.to/hls/WNBCDT1/tracks v2a1/mono.m3u8?token=DUgFgCURCrQzOKySKvhVag&expires=1745779142&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
 #EXTINF:-1 tvg-id="wnywnewyorkfoxeast" tvg-name="wnywnewyorkfoxeast" tvg-logo="https://live.fanmingming.com/tv/wnywnewyorkfoxeast.png" group-title="thetvapp",wnyw new york fox east
-https://v5.thetvapp.to/hls/WNYWDT1/tracks v2a1/mono.m3u8?token=xqXQMTtfaacpZTrVHn8Wng
+https://v13.thetvapp.to/hls/WNYWDT1/tracks v2a1/mono.m3u8?token=oP7Utq7oSUV8Da2jtpCqNg&expires=1745779148&user_id=VmIyc1hWU2ZVWnhQb24zS1J0OEVvU2xqWkZkMFJPZkJYYUY0U01JVg==
