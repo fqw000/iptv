@@ -1,1 +1,4 @@
 ========= taiwan ===测速日志==========
+[generic] Extracting URL: https://ktpremium.com:443/M919HR/5577/515019?c=台湾
+[generic] 515019?c=台湾: Downloading webpage
+ERROR: [generic] Unable to download webpage: [Errno -2] Name or service not known (caused by TransportError('[Errno -2] Name or service not known'))
