@@ -57,7 +57,9 @@ SPEED_TEST_LOG_SUFFIX="_speedtest.log"
 RESULT_IP_FILE_SUFFIX="_result.txt"
 DOMESTIC_CACHES_FILE="domestic_caches.txt"
 MSG_FILE="msg.txt"
-FOFA_COOKIE="befor_router=; isRedirectLang=1; is_mobile=pc; baseShowChange=false; viewOneHundredData=false; __fcd=X2E8CZ9FXFR1NI0BADA621EF2EC2E8D7" # Fofa Cookie，可能需要定期更新
+
+FOFA_COOKIE="_ga=GA1.1.240673.1747447102; __fcd=HXOVQHJG6KERUJLF790BA272BE1E39D5; _ga_CX7MDY134G=GS2.1.s1747447102$o1$g1$t1747447616$j0$l0$h0; Hm_lvt_4275507ba9b9ea6b942c7a3f7c66da90=1747617563; isRedirectLang=1; befor_router=; is_mobile=pc" # Fofa Cookie，可能需要定期更新
+# FOFA_COOKIE="befor_router=; isRedirectLang=1; is_mobile=pc; baseShowChange=false; viewOneHundredData=false; __fcd=X2E8CZ9FXFR1NI0BADA621EF2EC2E8D7" # Fofa Cookie，可能需要定期更新
 
 # --- 初始化全局状态变量 ---
 failed_cities=()
