@@ -1,0 +1,1941 @@
+[generic] Extracting URL: http://111.199.199.153:4022/rtp/239.3.1.129:8008
+[generic] 239.3.1: Downloading webpage
+WARNING: [generic] Falling back on generic information extractor
+WARNING: [generic] URL could be a direct video link, returning it as such.
+[info] 239.3.1: Downloading 1 format(s): 0
+[download] Destination: /tmp/output_811.ts
+WARNING: The video format is unknown. Trying to download as ts according to the filename
+[http @ 0x55ab3455b040] Stream ends prematurely at 0, should be 18446744073709551615
+[in#0 @ 0x55ab3455a780] Error opening input: Input/output error
+Error opening input file http://111.199.199.153:4022/rtp/239.3.1.129:8008.
+Error opening input files: Input/output error
+
+
+ERROR: ffmpeg exited with code 251
+[generic] Extracting URL: http://123.116.131.209:8000/rtp/239.3.1.129:8008
+[generic] 239.3.1: Downloading webpage
+WARNING: [generic] Falling back on generic information extractor
+WARNING: [generic] URL could be a direct video link, returning it as such.
+[info] 239.3.1: Downloading 1 format(s): 0
+[download] Destination: /tmp/output_11770.ts
+WARNING: The video format is unknown. Trying to download as ts according to the filename
+[http @ 0x559c1658e040] Stream ends prematurely at 0, should be 18446744073709551615
+[in#0 @ 0x559c1658d780] Error opening input: Input/output error
+Error opening input file http://123.116.131.209:8000/rtp/239.3.1.129:8008.
+Error opening input files: Input/output error
+
+
+ERROR: ffmpeg exited with code 251
+[generic] Extracting URL: http://114.252.239.29:8000/rtp/239.3.1.129:8008
+[generic] 239.3.1: Downloading webpage
+WARNING: [generic] Falling back on generic information extractor
+WARNING: [generic] URL could be a direct video link, returning it as such.
+[info] 239.3.1: Downloading 1 format(s): 0
+[download] Destination: /tmp/output_21783.ts
+WARNING: The video format is unknown. Trying to download as ts according to the filename
+[h264 @ 0x559e788b3000] non-existing PPS 0 referenced
+    Last message repeated 1 times
+[h264 @ 0x559e788b3000] decode_slice_header error
+[h264 @ 0x559e788b3000] no frame!
+[h264 @ 0x559e788b3000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x559e788b3000] decode_slice_header error
+[h264 @ 0x559e788b3000] no frame!
+[h264 @ 0x559e788b3000] non-existing PPS 0 referenced
+[h264 @ 0x559e788b3000] decode_slice_header error
+[h264 @ 0x559e788b3000] no frame!
+[h264 @ 0x559e788b3000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x559e788b3000] decode_slice_header error
+[h264 @ 0x559e788b3000] no frame!
+[h264 @ 0x559e788b3000] non-existing PPS 0 referenced
+[h264 @ 0x559e788b3000] decode_slice_header error
+[h264 @ 0x559e788b3000] no frame!
+[h264 @ 0x559e788b3000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x559e788b3000] decode_slice_header error
+[h264 @ 0x559e788b3000] no frame!
+[h264 @ 0x559e788b3000] non-existing PPS 0 referenced
+[h264 @ 0x559e788b3000] decode_slice_header error
+[h264 @ 0x559e788b3000] no frame!
+[h264 @ 0x559e788b3000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x559e788b3000] decode_slice_header error
+[h264 @ 0x559e788b3000] no frame!
+[h264 @ 0x559e788b3000] non-existing PPS 0 referenced
+[h264 @ 0x559e788b3000] decode_slice_header error
+[h264 @ 0x559e788b3000] no frame!
+[h264 @ 0x559e788b3000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x559e788b3000] decode_slice_header error
+[h264 @ 0x559e788b3000] no frame!
+[h264 @ 0x559e788b3000] non-existing PPS 0 referenced
+[h264 @ 0x559e788b3000] decode_slice_header error
+[h264 @ 0x559e788b3000] no frame!
+[h264 @ 0x559e788b3000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x559e788b3000] decode_slice_header error
+[h264 @ 0x559e788b3000] no frame!
+[h264 @ 0x559e788b3000] non-existing PPS 0 referenced
+[h264 @ 0x559e788b3000] decode_slice_header error
+[h264 @ 0x559e788b3000] no frame!
+[h264 @ 0x559e788b3000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x559e788b3000] decode_slice_header error
+[h264 @ 0x559e788b3000] no frame!
+[h264 @ 0x559e788b3000] non-existing PPS 0 referenced
+[h264 @ 0x559e788b3000] decode_slice_header error
+[h264 @ 0x559e788b3000] no frame!
+[h264 @ 0x559e788b3000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x559e788b3000] decode_slice_header error
+[h264 @ 0x559e788b3000] no frame!
+[h264 @ 0x559e788b3000] non-existing PPS 0 referenced
+[h264 @ 0x559e788b3000] decode_slice_header error
+[h264 @ 0x559e788b3000] no frame!
+[h264 @ 0x559e788b3000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x559e788b3000] decode_slice_header error
+[h264 @ 0x559e788b3000] no frame!
+[h264 @ 0x559e788b3000] non-existing PPS 0 referenced
+[h264 @ 0x559e788b3000] decode_slice_header error
+[h264 @ 0x559e788b3000] no frame!
+[h264 @ 0x559e788b3000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x559e788b3000] decode_slice_header error
+[h264 @ 0x559e788b3000] no frame!
+[h264 @ 0x559e788b3000] non-existing PPS 0 referenced
+[h264 @ 0x559e788b3000] decode_slice_header error
+[h264 @ 0x559e788b3000] no frame!
+[h264 @ 0x559e788b3000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x559e788b3000] decode_slice_header error
+[h264 @ 0x559e788b3000] no frame!
+[h264 @ 0x559e788b3000] non-existing PPS 0 referenced
+[h264 @ 0x559e788b3000] decode_slice_header error
+[h264 @ 0x559e788b3000] no frame!
+[mpegts @ 0x559e788aa880] Packet corrupt (stream = 0, dts = 3726896595).
+[h264 @ 0x559e788b3000] non-existing PPS 0 referenced
+    Last message repeated 1 times
+[h264 @ 0x559e788b3000] decode_slice_header error
+[h264 @ 0x559e788b3000] no frame!
+[h264 @ 0x559e788b3000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x559e788b3000] decode_slice_header error
+[h264 @ 0x559e788b3000] no frame!
+[h264 @ 0x559e788b3000] non-existing PPS 0 referenced
+[h264 @ 0x559e788b3000] decode_slice_header error
+[h264 @ 0x559e788b3000] no frame!
+[h264 @ 0x559e788b3000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x559e788b3000] decode_slice_header error
+[h264 @ 0x559e788b3000] no frame!
+[h264 @ 0x559e788b3000] non-existing PPS 0 referenced
+[h264 @ 0x559e788b3000] decode_slice_header error
+[h264 @ 0x559e788b3000] no frame!
+[h264 @ 0x559e788b3000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x559e788b3000] decode_slice_header error
+[h264 @ 0x559e788b3000] no frame!
+[h264 @ 0x559e788b3000] non-existing PPS 0 referenced
+[h264 @ 0x559e788b3000] decode_slice_header error
+[h264 @ 0x559e788b3000] no frame!
+[h264 @ 0x559e788b3000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x559e788b3000] decode_slice_header error
+[h264 @ 0x559e788b3000] no frame!
+[h264 @ 0x559e788b3000] non-existing PPS 0 referenced
+[h264 @ 0x559e788b3000] decode_slice_header error
+[h264 @ 0x559e788b3000] no frame!
+[h264 @ 0x559e788b3000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x559e788b3000] decode_slice_header error
+[h264 @ 0x559e788b3000] no frame!
+[h264 @ 0x559e788b3000] non-existing PPS 0 referenced
+[h264 @ 0x559e788b3000] decode_slice_header error
+[h264 @ 0x559e788b3000] no frame!
+[h264 @ 0x559e788b3000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x559e788b3000] decode_slice_header error
+[h264 @ 0x559e788b3000] no frame!
+[h264 @ 0x559e788b3000] non-existing PPS 0 referenced
+[h264 @ 0x559e788b3000] decode_slice_header error
+[h264 @ 0x559e788b3000] no frame!
+[h264 @ 0x559e788b3000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x559e788b3000] decode_slice_header error
+[h264 @ 0x559e788b3000] no frame!
+[h264 @ 0x559e788b3000] non-existing PPS 0 referenced
+[h264 @ 0x559e788b3000] decode_slice_header error
+[h264 @ 0x559e788b3000] no frame!
+[h264 @ 0x559e788b3000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x559e788b3000] decode_slice_header error
+[h264 @ 0x559e788b3000] no frame!
+[h264 @ 0x559e788b3000] non-existing PPS 0 referenced
+[h264 @ 0x559e788b3000] decode_slice_header error
+[h264 @ 0x559e788b3000] no frame!
+[h264 @ 0x559e788b3000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x559e788b3000] decode_slice_header error
+[h264 @ 0x559e788b3000] no frame!
+[h264 @ 0x559e788b3000] non-existing PPS 0 referenced
+[h264 @ 0x559e788b3000] decode_slice_header error
+[h264 @ 0x559e788b3000] no frame!
+[h264 @ 0x559e788b3000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x559e788b3000] decode_slice_header error
+[h264 @ 0x559e788b3000] no frame!
+[h264 @ 0x559e788b3000] non-existing PPS 0 referenced
+[h264 @ 0x559e788b3000] decode_slice_header error
+[h264 @ 0x559e788b3000] no frame!
+[h264 @ 0x559e788b3000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x559e788b3000] decode_slice_header error
+[h264 @ 0x559e788b3000] no frame!
+[h264 @ 0x559e788b3000] non-existing PPS 0 referenced
+[h264 @ 0x559e788b3000] decode_slice_header error
+[h264 @ 0x559e788b3000] no frame!
+[h264 @ 0x559e788b3000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x559e788b3000] decode_slice_header error
+[h264 @ 0x559e788b3000] no frame!
+[h264 @ 0x559e788b3000] non-existing PPS 0 referenced
+[h264 @ 0x559e788b3000] decode_slice_header error
+[h264 @ 0x559e788b3000] no frame!
+[h264 @ 0x559e788b3000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x559e788b3000] decode_slice_header error
+[h264 @ 0x559e788b3000] no frame!
+[h264 @ 0x559e788b3000] non-existing PPS 0 referenced
+[h264 @ 0x559e788b3000] decode_slice_header error
+[h264 @ 0x559e788b3000] no frame!
+[h264 @ 0x559e788b3000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x559e788b3000] decode_slice_header error
+[h264 @ 0x559e788b3000] no frame!
+[h264 @ 0x559e788b3000] non-existing PPS 0 referenced
+[h264 @ 0x559e788b3000] decode_slice_header error
+[h264 @ 0x559e788b3000] no frame!
+[h264 @ 0x559e788b3000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x559e788b3000] decode_slice_header error
+[h264 @ 0x559e788b3000] no frame!
+[h264 @ 0x559e788b3000] non-existing PPS 0 referenced
+[h264 @ 0x559e788b3000] decode_slice_header error
+[h264 @ 0x559e788b3000] no frame!
+[h264 @ 0x559e788b3000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x559e788b3000] decode_slice_header error
+[h264 @ 0x559e788b3000] no frame!
+[h264 @ 0x559e788b3000] non-existing PPS 0 referenced
+[h264 @ 0x559e788b3000] decode_slice_header error
+[h264 @ 0x559e788b3000] no frame!
+[h264 @ 0x559e788b3000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x559e788b3000] decode_slice_header error
+[h264 @ 0x559e788b3000] no frame!
+[h264 @ 0x559e788b3000] non-existing PPS 0 referenced
+[h264 @ 0x559e788b3000] decode_slice_header error
+[h264 @ 0x559e788b3000] no frame!
+[h264 @ 0x559e788b3000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x559e788b3000] decode_slice_header error
+[h264 @ 0x559e788b3000] no frame!
+[h264 @ 0x559e788b3000] non-existing PPS 0 referenced
+[h264 @ 0x559e788b3000] decode_slice_header error
+[h264 @ 0x559e788b3000] no frame!
+[h264 @ 0x559e788b3000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x559e788b3000] decode_slice_header error
+[h264 @ 0x559e788b3000] no frame!
+[h264 @ 0x559e788b3000] non-existing PPS 0 referenced
+[h264 @ 0x559e788b3000] decode_slice_header error
+[h264 @ 0x559e788b3000] no frame!
+[h264 @ 0x559e788b3000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x559e788b3000] decode_slice_header error
+[h264 @ 0x559e788b3000] no frame!
+[h264 @ 0x559e788b3000] non-existing PPS 0 referenced
+[h264 @ 0x559e788b3000] decode_slice_header error
+[h264 @ 0x559e788b3000] no frame!
+[h264 @ 0x559e788b3000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x559e788b3000] decode_slice_header error
+[h264 @ 0x559e788b3000] no frame!
+[h264 @ 0x559e788b3000] non-existing PPS 0 referenced
+[h264 @ 0x559e788b3000] decode_slice_header error
+[h264 @ 0x559e788b3000] no frame!
+[h264 @ 0x559e788b3000] non-existing PPS 0 referenced
+    Last message repeated 1 times
+[h264 @ 0x559e788b3000] decode_slice_header error
+[h264 @ 0x559e788b3000] no frame!
+Input #0, mpegts, from 'http://114.252.239.29:8000/rtp/239.3.1.129:8008':
+  Duration: N/A, start: 41409.458256, bitrate: N/A
+  Program 1 
+    Metadata:
+      service_name    : 
+      service_provider: 
+  Stream #0:0[0x1011]: Video: h264 (High) ([27][0][0][0] / 0x001B), yuv420p(top first), 1920x1080 [SAR 1:1 DAR 16:9], 25 fps, 50 tbr, 90k tbn
+  Stream #0:1[0x1100]: Audio: mp2 ([3][0][0][0] / 0x0003), 48000 Hz, stereo, fltp, 256 kb/s
+Output #0, mpegts, to 'file:/tmp/output_21783.ts.part':
+  Metadata:
+    encoder         : Lavf60.16.100
+  Stream #0:0: Video: h264 (High) ([27][0][0][0] / 0x001B), yuv420p(top first), 1920x1080 [SAR 1:1 DAR 16:9], q=2-31, 25 fps, 50 tbr, 90k tbn
+  Stream #0:1: Audio: mp2 ([3][0][0][0] / 0x0003), 48000 Hz, stereo, fltp, 256 kb/s
+Stream mapping:
+  Stream #0:0 -> #0:0 (copy)
+  Stream #0:1 -> #0:1 (copy)
+Press [q] to stop, [?] for help
+size=       0kB time=00:00:00.00 bitrate=N/A speed=N/A    [in#0/mpegts @ 0x559e788aa780] corrupt input packet in stream 0
+[out#0/mpegts @ 0x559e788ecb00] video:3171kB audio:142kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: 3.404976%
+size=    3426kB time=00:00:04.99 bitrate=5621.9kbits/s speed= 284x    
+[download] 100% of    3.35MiB in 00:00:06 at 566.20KiB/s
+[generic] Extracting URL: http://123.113.15.147:4022/rtp/239.3.1.129:8008
+[generic] 239.3.1: Downloading webpage
+WARNING: [generic] Falling back on generic information extractor
+WARNING: [generic] URL could be a direct video link, returning it as such.
+[info] 239.3.1: Downloading 1 format(s): 0
+[download] Destination: /tmp/output_11862.ts
+WARNING: The video format is unknown. Trying to download as ts according to the filename
+[h264 @ 0x56067a2aa000] non-existing PPS 0 referenced
+    Last message repeated 1 times
+[h264 @ 0x56067a2aa000] decode_slice_header error
+[h264 @ 0x56067a2aa000] no frame!
+[h264 @ 0x56067a2aa000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x56067a2aa000] decode_slice_header error
+[h264 @ 0x56067a2aa000] no frame!
+[h264 @ 0x56067a2aa000] non-existing PPS 0 referenced
+[h264 @ 0x56067a2aa000] decode_slice_header error
+[h264 @ 0x56067a2aa000] no frame!
+[h264 @ 0x56067a2aa000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x56067a2aa000] decode_slice_header error
+[h264 @ 0x56067a2aa000] no frame!
+[h264 @ 0x56067a2aa000] non-existing PPS 0 referenced
+[h264 @ 0x56067a2aa000] decode_slice_header error
+[h264 @ 0x56067a2aa000] no frame!
+[h264 @ 0x56067a2aa000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x56067a2aa000] decode_slice_header error
+[h264 @ 0x56067a2aa000] no frame!
+[h264 @ 0x56067a2aa000] non-existing PPS 0 referenced
+[h264 @ 0x56067a2aa000] decode_slice_header error
+[h264 @ 0x56067a2aa000] no frame!
+[h264 @ 0x56067a2aa000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x56067a2aa000] decode_slice_header error
+[h264 @ 0x56067a2aa000] no frame!
+[h264 @ 0x56067a2aa000] non-existing PPS 0 referenced
+[h264 @ 0x56067a2aa000] decode_slice_header error
+[h264 @ 0x56067a2aa000] no frame!
+[h264 @ 0x56067a2aa000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x56067a2aa000] decode_slice_header error
+[h264 @ 0x56067a2aa000] no frame!
+[h264 @ 0x56067a2aa000] non-existing PPS 0 referenced
+[h264 @ 0x56067a2aa000] decode_slice_header error
+[h264 @ 0x56067a2aa000] no frame!
+[h264 @ 0x56067a2aa000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x56067a2aa000] decode_slice_header error
+[h264 @ 0x56067a2aa000] no frame!
+[h264 @ 0x56067a2aa000] non-existing PPS 0 referenced
+[h264 @ 0x56067a2aa000] decode_slice_header error
+[h264 @ 0x56067a2aa000] no frame!
+[h264 @ 0x56067a2aa000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x56067a2aa000] decode_slice_header error
+[h264 @ 0x56067a2aa000] no frame!
+[h264 @ 0x56067a2aa000] non-existing PPS 0 referenced
+[h264 @ 0x56067a2aa000] decode_slice_header error
+[h264 @ 0x56067a2aa000] no frame!
+[h264 @ 0x56067a2aa000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x56067a2aa000] decode_slice_header error
+[h264 @ 0x56067a2aa000] no frame!
+[h264 @ 0x56067a2aa000] non-existing PPS 0 referenced
+[h264 @ 0x56067a2aa000] decode_slice_header error
+[h264 @ 0x56067a2aa000] no frame!
+[h264 @ 0x56067a2aa000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x56067a2aa000] decode_slice_header error
+[h264 @ 0x56067a2aa000] no frame!
+[h264 @ 0x56067a2aa000] non-existing PPS 0 referenced
+[h264 @ 0x56067a2aa000] decode_slice_header error
+[h264 @ 0x56067a2aa000] no frame!
+[h264 @ 0x56067a2aa000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x56067a2aa000] decode_slice_header error
+[h264 @ 0x56067a2aa000] no frame!
+[h264 @ 0x56067a2aa000] non-existing PPS 0 referenced
+[h264 @ 0x56067a2aa000] decode_slice_header error
+[h264 @ 0x56067a2aa000] no frame!
+[mpegts @ 0x56067a2a1880] Packet corrupt (stream = 0, dts = 3726889395).
+[h264 @ 0x56067a2aa000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x56067a2aa000] decode_slice_header error
+[h264 @ 0x56067a2aa000] no frame!
+[h264 @ 0x56067a2aa000] non-existing PPS 0 referenced
+[h264 @ 0x56067a2aa000] decode_slice_header error
+[h264 @ 0x56067a2aa000] no frame!
+[h264 @ 0x56067a2aa000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x56067a2aa000] decode_slice_header error
+[h264 @ 0x56067a2aa000] no frame!
+[h264 @ 0x56067a2aa000] non-existing PPS 0 referenced
+[h264 @ 0x56067a2aa000] decode_slice_header error
+[h264 @ 0x56067a2aa000] no frame!
+[h264 @ 0x56067a2aa000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x56067a2aa000] decode_slice_header error
+[h264 @ 0x56067a2aa000] no frame!
+[h264 @ 0x56067a2aa000] non-existing PPS 0 referenced
+[h264 @ 0x56067a2aa000] decode_slice_header error
+[h264 @ 0x56067a2aa000] no frame!
+[h264 @ 0x56067a2aa000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x56067a2aa000] decode_slice_header error
+[h264 @ 0x56067a2aa000] no frame!
+[h264 @ 0x56067a2aa000] non-existing PPS 0 referenced
+[h264 @ 0x56067a2aa000] decode_slice_header error
+[h264 @ 0x56067a2aa000] no frame!
+[h264 @ 0x56067a2aa000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x56067a2aa000] decode_slice_header error
+[h264 @ 0x56067a2aa000] no frame!
+[h264 @ 0x56067a2aa000] non-existing PPS 0 referenced
+[h264 @ 0x56067a2aa000] decode_slice_header error
+[h264 @ 0x56067a2aa000] no frame!
+[h264 @ 0x56067a2aa000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x56067a2aa000] decode_slice_header error
+[h264 @ 0x56067a2aa000] no frame!
+[h264 @ 0x56067a2aa000] non-existing PPS 0 referenced
+[h264 @ 0x56067a2aa000] decode_slice_header error
+[h264 @ 0x56067a2aa000] no frame!
+[h264 @ 0x56067a2aa000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x56067a2aa000] decode_slice_header error
+[h264 @ 0x56067a2aa000] no frame!
+[h264 @ 0x56067a2aa000] non-existing PPS 0 referenced
+[h264 @ 0x56067a2aa000] decode_slice_header error
+[h264 @ 0x56067a2aa000] no frame!
+[h264 @ 0x56067a2aa000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x56067a2aa000] decode_slice_header error
+[h264 @ 0x56067a2aa000] no frame!
+[h264 @ 0x56067a2aa000] non-existing PPS 0 referenced
+[h264 @ 0x56067a2aa000] decode_slice_header error
+[h264 @ 0x56067a2aa000] no frame!
+[h264 @ 0x56067a2aa000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x56067a2aa000] decode_slice_header error
+[h264 @ 0x56067a2aa000] no frame!
+[h264 @ 0x56067a2aa000] non-existing PPS 0 referenced
+[h264 @ 0x56067a2aa000] decode_slice_header error
+[h264 @ 0x56067a2aa000] no frame!
+[h264 @ 0x56067a2aa000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x56067a2aa000] decode_slice_header error
+[h264 @ 0x56067a2aa000] no frame!
+[h264 @ 0x56067a2aa000] non-existing PPS 0 referenced
+[h264 @ 0x56067a2aa000] decode_slice_header error
+[h264 @ 0x56067a2aa000] no frame!
+[h264 @ 0x56067a2aa000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x56067a2aa000] decode_slice_header error
+[h264 @ 0x56067a2aa000] no frame!
+[h264 @ 0x56067a2aa000] non-existing PPS 0 referenced
+[h264 @ 0x56067a2aa000] decode_slice_header error
+[h264 @ 0x56067a2aa000] no frame!
+[h264 @ 0x56067a2aa000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x56067a2aa000] decode_slice_header error
+[h264 @ 0x56067a2aa000] no frame!
+[h264 @ 0x56067a2aa000] non-existing PPS 0 referenced
+[h264 @ 0x56067a2aa000] decode_slice_header error
+[h264 @ 0x56067a2aa000] no frame!
+[h264 @ 0x56067a2aa000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x56067a2aa000] decode_slice_header error
+[h264 @ 0x56067a2aa000] no frame!
+[h264 @ 0x56067a2aa000] non-existing PPS 0 referenced
+[h264 @ 0x56067a2aa000] decode_slice_header error
+[h264 @ 0x56067a2aa000] no frame!
+[h264 @ 0x56067a2aa000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x56067a2aa000] decode_slice_header error
+[h264 @ 0x56067a2aa000] no frame!
+[h264 @ 0x56067a2aa000] non-existing PPS 0 referenced
+[h264 @ 0x56067a2aa000] decode_slice_header error
+[h264 @ 0x56067a2aa000] no frame!
+[h264 @ 0x56067a2aa000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x56067a2aa000] decode_slice_header error
+[h264 @ 0x56067a2aa000] no frame!
+[h264 @ 0x56067a2aa000] non-existing PPS 0 referenced
+[h264 @ 0x56067a2aa000] decode_slice_header error
+[h264 @ 0x56067a2aa000] no frame!
+[h264 @ 0x56067a2aa000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x56067a2aa000] decode_slice_header error
+[h264 @ 0x56067a2aa000] no frame!
+[h264 @ 0x56067a2aa000] non-existing PPS 0 referenced
+[h264 @ 0x56067a2aa000] decode_slice_header error
+[h264 @ 0x56067a2aa000] no frame!
+[h264 @ 0x56067a2aa000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x56067a2aa000] decode_slice_header error
+[h264 @ 0x56067a2aa000] no frame!
+[h264 @ 0x56067a2aa000] non-existing PPS 0 referenced
+[h264 @ 0x56067a2aa000] decode_slice_header error
+[h264 @ 0x56067a2aa000] no frame!
+[h264 @ 0x56067a2aa000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x56067a2aa000] decode_slice_header error
+[h264 @ 0x56067a2aa000] no frame!
+[h264 @ 0x56067a2aa000] non-existing PPS 0 referenced
+[h264 @ 0x56067a2aa000] decode_slice_header error
+[h264 @ 0x56067a2aa000] no frame!
+[h264 @ 0x56067a2aa000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x56067a2aa000] decode_slice_header error
+[h264 @ 0x56067a2aa000] no frame!
+[h264 @ 0x56067a2aa000] non-existing PPS 0 referenced
+[h264 @ 0x56067a2aa000] decode_slice_header error
+[h264 @ 0x56067a2aa000] no frame!
+[h264 @ 0x56067a2aa000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x56067a2aa000] decode_slice_header error
+[h264 @ 0x56067a2aa000] no frame!
+[h264 @ 0x56067a2aa000] non-existing PPS 0 referenced
+[h264 @ 0x56067a2aa000] decode_slice_header error
+[h264 @ 0x56067a2aa000] no frame!
+[h264 @ 0x56067a2aa000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x56067a2aa000] decode_slice_header error
+[h264 @ 0x56067a2aa000] no frame!
+[h264 @ 0x56067a2aa000] non-existing PPS 0 referenced
+[h264 @ 0x56067a2aa000] decode_slice_header error
+[h264 @ 0x56067a2aa000] no frame!
+[h264 @ 0x56067a2aa000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x56067a2aa000] decode_slice_header error
+[h264 @ 0x56067a2aa000] no frame!
+[h264 @ 0x56067a2aa000] non-existing PPS 0 referenced
+[h264 @ 0x56067a2aa000] decode_slice_header error
+[h264 @ 0x56067a2aa000] no frame!
+[h264 @ 0x56067a2aa000] non-existing PPS 0 referenced
+    Last message repeated 1 times
+[h264 @ 0x56067a2aa000] decode_slice_header error
+[h264 @ 0x56067a2aa000] no frame!
+Input #0, mpegts, from 'http://123.113.15.147:4022/rtp/239.3.1.129:8008':
+  Duration: N/A, start: 41409.410256, bitrate: N/A
+  Program 1 
+    Metadata:
+      service_name    : 
+      service_provider: 
+  Stream #0:0[0x1011]: Video: h264 (High) ([27][0][0][0] / 0x001B), yuv420p(top first), 1920x1080 [SAR 1:1 DAR 16:9], 25 fps, 50 tbr, 90k tbn
+  Stream #0:1[0x1100]: Audio: mp2 ([3][0][0][0] / 0x0003), 48000 Hz, stereo, fltp, 256 kb/s
+Output #0, mpegts, to 'file:/tmp/output_11862.ts.part':
+  Metadata:
+    encoder         : Lavf60.16.100
+  Stream #0:0: Video: h264 (High) ([27][0][0][0] / 0x001B), yuv420p(top first), 1920x1080 [SAR 1:1 DAR 16:9], q=2-31, 25 fps, 50 tbr, 90k tbn
+  Stream #0:1: Audio: mp2 ([3][0][0][0] / 0x0003), 48000 Hz, stereo, fltp, 256 kb/s
+Stream mapping:
+  Stream #0:0 -> #0:0 (copy)
+  Stream #0:1 -> #0:1 (copy)
+Press [q] to stop, [?] for help
+size=       0kB time=00:00:00.00 bitrate=N/A speed=N/A    [in#0/mpegts @ 0x56067a2a1780] corrupt input packet in stream 0
+    Last message repeated 1 times
+[out#0/mpegts @ 0x56067a2e5600] video:3130kB audio:140kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: 3.404486%
+size=    3381kB time=00:00:04.99 bitrate=5549.0kbits/s speed= 191x    
+[download] 100% of    3.30MiB in 00:00:06 at 551.94KiB/s
+[generic] Extracting URL: http://111.196.129.187:20000/rtp/239.3.1.129:8008
+[generic] 239.3.1: Downloading webpage
+WARNING: [generic] Falling back on generic information extractor
+WARNING: [generic] URL could be a direct video link, returning it as such.
+[info] 239.3.1: Downloading 1 format(s): 0
+[download] Destination: /tmp/output_23959.ts
+WARNING: The video format is unknown. Trying to download as ts according to the filename
+[h264 @ 0x55756c56e000] non-existing PPS 0 referenced
+    Last message repeated 1 times
+[h264 @ 0x55756c56e000] decode_slice_header error
+[h264 @ 0x55756c56e000] no frame!
+[h264 @ 0x55756c56e000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55756c56e000] decode_slice_header error
+[h264 @ 0x55756c56e000] no frame!
+[h264 @ 0x55756c56e000] non-existing PPS 0 referenced
+[h264 @ 0x55756c56e000] decode_slice_header error
+[h264 @ 0x55756c56e000] no frame!
+[h264 @ 0x55756c56e000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55756c56e000] decode_slice_header error
+[h264 @ 0x55756c56e000] no frame!
+[h264 @ 0x55756c56e000] non-existing PPS 0 referenced
+[h264 @ 0x55756c56e000] decode_slice_header error
+[h264 @ 0x55756c56e000] no frame!
+[h264 @ 0x55756c56e000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55756c56e000] decode_slice_header error
+[h264 @ 0x55756c56e000] no frame!
+[h264 @ 0x55756c56e000] non-existing PPS 0 referenced
+[h264 @ 0x55756c56e000] decode_slice_header error
+[h264 @ 0x55756c56e000] no frame!
+[h264 @ 0x55756c56e000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55756c56e000] decode_slice_header error
+[h264 @ 0x55756c56e000] no frame!
+[h264 @ 0x55756c56e000] non-existing PPS 0 referenced
+[h264 @ 0x55756c56e000] decode_slice_header error
+[h264 @ 0x55756c56e000] no frame!
+[h264 @ 0x55756c56e000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55756c56e000] decode_slice_header error
+[h264 @ 0x55756c56e000] no frame!
+[h264 @ 0x55756c56e000] non-existing PPS 0 referenced
+[h264 @ 0x55756c56e000] decode_slice_header error
+[h264 @ 0x55756c56e000] no frame!
+[h264 @ 0x55756c56e000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55756c56e000] decode_slice_header error
+[h264 @ 0x55756c56e000] no frame!
+[h264 @ 0x55756c56e000] non-existing PPS 0 referenced
+[h264 @ 0x55756c56e000] decode_slice_header error
+[h264 @ 0x55756c56e000] no frame!
+[h264 @ 0x55756c56e000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55756c56e000] decode_slice_header error
+[h264 @ 0x55756c56e000] no frame!
+[h264 @ 0x55756c56e000] non-existing PPS 0 referenced
+[h264 @ 0x55756c56e000] decode_slice_header error
+[h264 @ 0x55756c56e000] no frame!
+[h264 @ 0x55756c56e000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55756c56e000] decode_slice_header error
+[h264 @ 0x55756c56e000] no frame!
+[h264 @ 0x55756c56e000] non-existing PPS 0 referenced
+[h264 @ 0x55756c56e000] decode_slice_header error
+[h264 @ 0x55756c56e000] no frame!
+[h264 @ 0x55756c56e000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55756c56e000] decode_slice_header error
+[h264 @ 0x55756c56e000] no frame!
+[h264 @ 0x55756c56e000] non-existing PPS 0 referenced
+[h264 @ 0x55756c56e000] decode_slice_header error
+[h264 @ 0x55756c56e000] no frame!
+[h264 @ 0x55756c56e000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55756c56e000] decode_slice_header error
+[h264 @ 0x55756c56e000] no frame!
+[h264 @ 0x55756c56e000] non-existing PPS 0 referenced
+[h264 @ 0x55756c56e000] decode_slice_header error
+[h264 @ 0x55756c56e000] no frame!
+[h264 @ 0x55756c56e000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55756c56e000] decode_slice_header error
+[h264 @ 0x55756c56e000] no frame!
+[h264 @ 0x55756c56e000] non-existing PPS 0 referenced
+[h264 @ 0x55756c56e000] decode_slice_header error
+[h264 @ 0x55756c56e000] no frame!
+[mpegts @ 0x55756c565880] Packet corrupt (stream = 0, dts = 3727616595).
+[h264 @ 0x55756c56e000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55756c56e000] decode_slice_header error
+[h264 @ 0x55756c56e000] no frame!
+[h264 @ 0x55756c56e000] non-existing PPS 0 referenced
+[h264 @ 0x55756c56e000] decode_slice_header error
+[h264 @ 0x55756c56e000] no frame!
+[h264 @ 0x55756c56e000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55756c56e000] decode_slice_header error
+[h264 @ 0x55756c56e000] no frame!
+[h264 @ 0x55756c56e000] non-existing PPS 0 referenced
+[h264 @ 0x55756c56e000] decode_slice_header error
+[h264 @ 0x55756c56e000] no frame!
+[h264 @ 0x55756c56e000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55756c56e000] decode_slice_header error
+[h264 @ 0x55756c56e000] no frame!
+[h264 @ 0x55756c56e000] non-existing PPS 0 referenced
+[h264 @ 0x55756c56e000] decode_slice_header error
+[h264 @ 0x55756c56e000] no frame!
+[h264 @ 0x55756c56e000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55756c56e000] decode_slice_header error
+[h264 @ 0x55756c56e000] no frame!
+[h264 @ 0x55756c56e000] non-existing PPS 0 referenced
+[h264 @ 0x55756c56e000] decode_slice_header error
+[h264 @ 0x55756c56e000] no frame!
+[h264 @ 0x55756c56e000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55756c56e000] decode_slice_header error
+[h264 @ 0x55756c56e000] no frame!
+[h264 @ 0x55756c56e000] non-existing PPS 0 referenced
+[h264 @ 0x55756c56e000] decode_slice_header error
+[h264 @ 0x55756c56e000] no frame!
+[h264 @ 0x55756c56e000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55756c56e000] decode_slice_header error
+[h264 @ 0x55756c56e000] no frame!
+[h264 @ 0x55756c56e000] non-existing PPS 0 referenced
+[h264 @ 0x55756c56e000] decode_slice_header error
+[h264 @ 0x55756c56e000] no frame!
+[h264 @ 0x55756c56e000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55756c56e000] decode_slice_header error
+[h264 @ 0x55756c56e000] no frame!
+[h264 @ 0x55756c56e000] non-existing PPS 0 referenced
+[h264 @ 0x55756c56e000] decode_slice_header error
+[h264 @ 0x55756c56e000] no frame!
+[h264 @ 0x55756c56e000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55756c56e000] decode_slice_header error
+[h264 @ 0x55756c56e000] no frame!
+[h264 @ 0x55756c56e000] non-existing PPS 0 referenced
+[h264 @ 0x55756c56e000] decode_slice_header error
+[h264 @ 0x55756c56e000] no frame!
+[h264 @ 0x55756c56e000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55756c56e000] decode_slice_header error
+[h264 @ 0x55756c56e000] no frame!
+[h264 @ 0x55756c56e000] non-existing PPS 0 referenced
+[h264 @ 0x55756c56e000] decode_slice_header error
+[h264 @ 0x55756c56e000] no frame!
+[h264 @ 0x55756c56e000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55756c56e000] decode_slice_header error
+[h264 @ 0x55756c56e000] no frame!
+[h264 @ 0x55756c56e000] non-existing PPS 0 referenced
+[h264 @ 0x55756c56e000] decode_slice_header error
+[h264 @ 0x55756c56e000] no frame!
+[h264 @ 0x55756c56e000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55756c56e000] decode_slice_header error
+[h264 @ 0x55756c56e000] no frame!
+[h264 @ 0x55756c56e000] non-existing PPS 0 referenced
+[h264 @ 0x55756c56e000] decode_slice_header error
+[h264 @ 0x55756c56e000] no frame!
+[h264 @ 0x55756c56e000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55756c56e000] decode_slice_header error
+[h264 @ 0x55756c56e000] no frame!
+[h264 @ 0x55756c56e000] non-existing PPS 0 referenced
+[h264 @ 0x55756c56e000] decode_slice_header error
+[h264 @ 0x55756c56e000] no frame!
+[h264 @ 0x55756c56e000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55756c56e000] decode_slice_header error
+[h264 @ 0x55756c56e000] no frame!
+[h264 @ 0x55756c56e000] non-existing PPS 0 referenced
+[h264 @ 0x55756c56e000] decode_slice_header error
+[h264 @ 0x55756c56e000] no frame!
+[h264 @ 0x55756c56e000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55756c56e000] decode_slice_header error
+[h264 @ 0x55756c56e000] no frame!
+[h264 @ 0x55756c56e000] non-existing PPS 0 referenced
+[h264 @ 0x55756c56e000] decode_slice_header error
+[h264 @ 0x55756c56e000] no frame!
+[h264 @ 0x55756c56e000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55756c56e000] decode_slice_header error
+[h264 @ 0x55756c56e000] no frame!
+[h264 @ 0x55756c56e000] non-existing PPS 0 referenced
+[h264 @ 0x55756c56e000] decode_slice_header error
+[h264 @ 0x55756c56e000] no frame!
+[h264 @ 0x55756c56e000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55756c56e000] decode_slice_header error
+[h264 @ 0x55756c56e000] no frame!
+[h264 @ 0x55756c56e000] non-existing PPS 0 referenced
+[h264 @ 0x55756c56e000] decode_slice_header error
+[h264 @ 0x55756c56e000] no frame!
+[h264 @ 0x55756c56e000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55756c56e000] decode_slice_header error
+[h264 @ 0x55756c56e000] no frame!
+[h264 @ 0x55756c56e000] non-existing PPS 0 referenced
+[h264 @ 0x55756c56e000] decode_slice_header error
+[h264 @ 0x55756c56e000] no frame!
+[h264 @ 0x55756c56e000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55756c56e000] decode_slice_header error
+[h264 @ 0x55756c56e000] no frame!
+[h264 @ 0x55756c56e000] non-existing PPS 0 referenced
+[h264 @ 0x55756c56e000] decode_slice_header error
+[h264 @ 0x55756c56e000] no frame!
+[h264 @ 0x55756c56e000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55756c56e000] decode_slice_header error
+[h264 @ 0x55756c56e000] no frame!
+[h264 @ 0x55756c56e000] non-existing PPS 0 referenced
+[h264 @ 0x55756c56e000] decode_slice_header error
+[h264 @ 0x55756c56e000] no frame!
+[h264 @ 0x55756c56e000] non-existing PPS 0 referenced
+    Last message repeated 1 times
+[h264 @ 0x55756c56e000] decode_slice_header error
+[h264 @ 0x55756c56e000] no frame!
+Input #0, mpegts, from 'http://111.196.129.187:20000/rtp/239.3.1.129:8008':
+  Duration: N/A, start: 41417.450256, bitrate: N/A
+  Program 1 
+    Metadata:
+      service_name    : 
+      service_provider: 
+  Stream #0:0[0x1011]: Video: h264 (High) ([27][0][0][0] / 0x001B), yuv420p(top first), 1920x1080 [SAR 1:1 DAR 16:9], 25 fps, 50 tbr, 90k tbn
+  Stream #0:1[0x1100]: Audio: mp2 ([3][0][0][0] / 0x0003), 48000 Hz, stereo, fltp, 256 kb/s
+Output #0, mpegts, to 'file:/tmp/output_23959.ts.part':
+  Metadata:
+    encoder         : Lavf60.16.100
+  Stream #0:0: Video: h264 (High) ([27][0][0][0] / 0x001B), yuv420p(top first), 1920x1080 [SAR 1:1 DAR 16:9], q=2-31, 25 fps, 50 tbr, 90k tbn
+  Stream #0:1: Audio: mp2 ([3][0][0][0] / 0x0003), 48000 Hz, stereo, fltp, 256 kb/s
+Stream mapping:
+  Stream #0:0 -> #0:0 (copy)
+  Stream #0:1 -> #0:1 (copy)
+Press [q] to stop, [?] for help
+size=       0kB time=00:00:00.00 bitrate=N/A speed=N/A    [in#0/mpegts @ 0x55756c565780] corrupt input packet in stream 0
+    Last message repeated 1 times
+[out#0/mpegts @ 0x55756c5a9740] video:3178kB audio:140kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: 3.377195%
+size=    3429kB time=00:00:04.99 bitrate=5627.6kbits/s speed= 554x    
+[download] 100% of    3.35MiB in 00:00:06 at 570.93KiB/s
+[generic] Extracting URL: http://114.252.199.226:10000/rtp/239.3.1.129:8008
+[generic] 239.3.1: Downloading webpage
+WARNING: [generic] Falling back on generic information extractor
+WARNING: [generic] URL could be a direct video link, returning it as such.
+[info] 239.3.1: Downloading 1 format(s): 0
+[download] Destination: /tmp/output_15439.ts
+WARNING: The video format is unknown. Trying to download as ts according to the filename
+[h264 @ 0x55d29f9cc000] non-existing PPS 0 referenced
+    Last message repeated 1 times
+[h264 @ 0x55d29f9cc000] decode_slice_header error
+[h264 @ 0x55d29f9cc000] no frame!
+[h264 @ 0x55d29f9cc000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55d29f9cc000] decode_slice_header error
+[h264 @ 0x55d29f9cc000] no frame!
+[h264 @ 0x55d29f9cc000] non-existing PPS 0 referenced
+[h264 @ 0x55d29f9cc000] decode_slice_header error
+[h264 @ 0x55d29f9cc000] no frame!
+[h264 @ 0x55d29f9cc000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55d29f9cc000] decode_slice_header error
+[h264 @ 0x55d29f9cc000] no frame!
+[h264 @ 0x55d29f9cc000] non-existing PPS 0 referenced
+[h264 @ 0x55d29f9cc000] decode_slice_header error
+[h264 @ 0x55d29f9cc000] no frame!
+[h264 @ 0x55d29f9cc000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55d29f9cc000] decode_slice_header error
+[h264 @ 0x55d29f9cc000] no frame!
+[h264 @ 0x55d29f9cc000] non-existing PPS 0 referenced
+[h264 @ 0x55d29f9cc000] decode_slice_header error
+[h264 @ 0x55d29f9cc000] no frame!
+[h264 @ 0x55d29f9cc000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55d29f9cc000] decode_slice_header error
+[h264 @ 0x55d29f9cc000] no frame!
+[h264 @ 0x55d29f9cc000] non-existing PPS 0 referenced
+[h264 @ 0x55d29f9cc000] decode_slice_header error
+[h264 @ 0x55d29f9cc000] no frame!
+[h264 @ 0x55d29f9cc000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55d29f9cc000] decode_slice_header error
+[h264 @ 0x55d29f9cc000] no frame!
+[h264 @ 0x55d29f9cc000] non-existing PPS 0 referenced
+[h264 @ 0x55d29f9cc000] decode_slice_header error
+[h264 @ 0x55d29f9cc000] no frame!
+[h264 @ 0x55d29f9cc000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55d29f9cc000] decode_slice_header error
+[h264 @ 0x55d29f9cc000] no frame!
+[h264 @ 0x55d29f9cc000] non-existing PPS 0 referenced
+[h264 @ 0x55d29f9cc000] decode_slice_header error
+[h264 @ 0x55d29f9cc000] no frame!
+[h264 @ 0x55d29f9cc000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55d29f9cc000] decode_slice_header error
+[h264 @ 0x55d29f9cc000] no frame!
+[h264 @ 0x55d29f9cc000] non-existing PPS 0 referenced
+[h264 @ 0x55d29f9cc000] decode_slice_header error
+[h264 @ 0x55d29f9cc000] no frame!
+[h264 @ 0x55d29f9cc000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55d29f9cc000] decode_slice_header error
+[h264 @ 0x55d29f9cc000] no frame!
+[h264 @ 0x55d29f9cc000] non-existing PPS 0 referenced
+[h264 @ 0x55d29f9cc000] decode_slice_header error
+[h264 @ 0x55d29f9cc000] no frame!
+[h264 @ 0x55d29f9cc000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55d29f9cc000] decode_slice_header error
+[h264 @ 0x55d29f9cc000] no frame!
+[h264 @ 0x55d29f9cc000] non-existing PPS 0 referenced
+[h264 @ 0x55d29f9cc000] decode_slice_header error
+[h264 @ 0x55d29f9cc000] no frame!
+[h264 @ 0x55d29f9cc000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55d29f9cc000] decode_slice_header error
+[h264 @ 0x55d29f9cc000] no frame!
+[h264 @ 0x55d29f9cc000] non-existing PPS 0 referenced
+[h264 @ 0x55d29f9cc000] decode_slice_header error
+[h264 @ 0x55d29f9cc000] no frame!
+[mpegts @ 0x55d29f9c3880] Packet corrupt (stream = 0, dts = 3726889395).
+[h264 @ 0x55d29f9cc000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55d29f9cc000] decode_slice_header error
+[h264 @ 0x55d29f9cc000] no frame!
+[h264 @ 0x55d29f9cc000] non-existing PPS 0 referenced
+[h264 @ 0x55d29f9cc000] decode_slice_header error
+[h264 @ 0x55d29f9cc000] no frame!
+[h264 @ 0x55d29f9cc000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55d29f9cc000] decode_slice_header error
+[h264 @ 0x55d29f9cc000] no frame!
+[h264 @ 0x55d29f9cc000] non-existing PPS 0 referenced
+[h264 @ 0x55d29f9cc000] decode_slice_header error
+[h264 @ 0x55d29f9cc000] no frame!
+[h264 @ 0x55d29f9cc000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55d29f9cc000] decode_slice_header error
+[h264 @ 0x55d29f9cc000] no frame!
+[h264 @ 0x55d29f9cc000] non-existing PPS 0 referenced
+[h264 @ 0x55d29f9cc000] decode_slice_header error
+[h264 @ 0x55d29f9cc000] no frame!
+[h264 @ 0x55d29f9cc000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55d29f9cc000] decode_slice_header error
+[h264 @ 0x55d29f9cc000] no frame!
+[h264 @ 0x55d29f9cc000] non-existing PPS 0 referenced
+[h264 @ 0x55d29f9cc000] decode_slice_header error
+[h264 @ 0x55d29f9cc000] no frame!
+[mpegts @ 0x55d29f9c3880] Packet corrupt (stream = 0, dts = 3727098195).
+[h264 @ 0x55d29f9cc000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55d29f9cc000] decode_slice_header error
+[h264 @ 0x55d29f9cc000] no frame!
+[h264 @ 0x55d29f9cc000] non-existing PPS 0 referenced
+[h264 @ 0x55d29f9cc000] decode_slice_header error
+[h264 @ 0x55d29f9cc000] no frame!
+[h264 @ 0x55d29f9cc000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55d29f9cc000] decode_slice_header error
+[h264 @ 0x55d29f9cc000] no frame!
+[h264 @ 0x55d29f9cc000] non-existing PPS 0 referenced
+[h264 @ 0x55d29f9cc000] decode_slice_header error
+[h264 @ 0x55d29f9cc000] no frame!
+[h264 @ 0x55d29f9cc000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55d29f9cc000] decode_slice_header error
+[h264 @ 0x55d29f9cc000] no frame!
+[h264 @ 0x55d29f9cc000] non-existing PPS 0 referenced
+[h264 @ 0x55d29f9cc000] decode_slice_header error
+[h264 @ 0x55d29f9cc000] no frame!
+[h264 @ 0x55d29f9cc000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55d29f9cc000] decode_slice_header error
+[h264 @ 0x55d29f9cc000] no frame!
+[h264 @ 0x55d29f9cc000] non-existing PPS 0 referenced
+[h264 @ 0x55d29f9cc000] decode_slice_header error
+[h264 @ 0x55d29f9cc000] no frame!
+[mpegts @ 0x55d29f9c3880] Packet corrupt (stream = 0, dts = 3727368195).
+[h264 @ 0x55d29f9cc000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55d29f9cc000] decode_slice_header error
+[h264 @ 0x55d29f9cc000] no frame!
+[h264 @ 0x55d29f9cc000] non-existing PPS 0 referenced
+[h264 @ 0x55d29f9cc000] decode_slice_header error
+[h264 @ 0x55d29f9cc000] no frame!
+[h264 @ 0x55d29f9cc000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55d29f9cc000] decode_slice_header error
+[h264 @ 0x55d29f9cc000] no frame!
+[mpegts @ 0x55d29f9c3880] Could not find codec parameters for stream 0 (Video: h264 ([27][0][0][0] / 0x001B), none): unspecified size
+Consider increasing the value for the 'analyzeduration' (0) and 'probesize' (5000000) options
+Input #0, mpegts, from 'http://114.252.199.226:10000/rtp/239.3.1.129:8008':
+  Duration: N/A, start: 41409.410256, bitrate: N/A
+  Program 1 
+    Metadata:
+      service_name    : 
+      service_provider: 
+  Stream #0:0[0x1011]: Video: h264 ([27][0][0][0] / 0x001B), none, 25 tbr, 90k tbn
+  Stream #0:1[0x1100]: Audio: mp2 ([3][0][0][0] / 0x0003), 48000 Hz, stereo, fltp, 256 kb/s
+Output #0, mpegts, to 'file:/tmp/output_15439.ts.part':
+  Metadata:
+    encoder         : Lavf60.16.100
+  Stream #0:0: Video: h264 ([27][0][0][0] / 0x001B), none, q=2-31, 25 tbr, 90k tbn
+  Stream #0:1: Audio: mp2 ([3][0][0][0] / 0x0003), 48000 Hz, stereo, fltp, 256 kb/s
+Stream mapping:
+  Stream #0:0 -> #0:0 (copy)
+  Stream #0:1 -> #0:1 (copy)
+Press [q] to stop, [?] for help
+size=       0kB time=00:00:00.00 bitrate=N/A speed=   0x    [in#0/mpegts @ 0x55d29f9c3780] corrupt input packet in stream 0
+    Last message repeated 3 times
+[out#0/mpegts @ 0x55d29fa07600] video:0kB audio:20kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: 19.675926%
+size=      24kB time=00:00:02.78 bitrate=  71.3kbits/s speed=1.61e+03x    
+[download] 100% of   24.23KiB in 00:00:14 at 1.63KiB/s
+[generic] Extracting URL: http://123.114.62.187:8000/rtp/239.3.1.129:8008
+[generic] 239.3.1: Downloading webpage
+WARNING: [generic] Falling back on generic information extractor
+WARNING: [generic] URL could be a direct video link, returning it as such.
+[info] 239.3.1: Downloading 1 format(s): 0
+[download] Destination: /tmp/output_17829.ts
+WARNING: The video format is unknown. Trying to download as ts according to the filename
+[http @ 0x561e1ec5a040] Stream ends prematurely at 0, should be 18446744073709551615
+[in#0 @ 0x561e1ec59780] Error opening input: Input/output error
+Error opening input file http://123.114.62.187:8000/rtp/239.3.1.129:8008.
+Error opening input files: Input/output error
+
+
+ERROR: ffmpeg exited with code 251
+[generic] Extracting URL: http://125.34.219.161:8000/rtp/239.3.1.129:8008
+[generic] 239.3.1: Downloading webpage
+[generic] Extracting URL: http://222.129.99.162:8000/rtp/239.3.1.129:8008
+[generic] 239.3.1: Downloading webpage
+WARNING: [generic] Falling back on generic information extractor
+WARNING: [generic] URL could be a direct video link, returning it as such.
+WARNING: [generic] Falling back on generic information extractor
+WARNING: [generic] URL could be a direct video link, returning it as such.
+[info] 239.3.1: Downloading 1 format(s): 0
+[download] Destination: /tmp/output_10323.ts
+[info] 239.3.1: Downloading 1 format(s): 0
+[download] Destination: /tmp/output_8315.ts
+WARNING: The video format is unknown. Trying to download as ts according to the filename
+WARNING: The video format is unknown. Trying to download as ts according to the filename
+[http @ 0x55a50736a040] Stream ends prematurely at 0, should be 18446744073709551615
+[in#0 @ 0x55a507369780] Error opening input: Input/output error
+[http @ 0x55babe4f9040] Stream ends prematurely at 0, should be 18446744073709551615
+[in#0 @ 0x55babe4f8780] Error opening input: Input/output error
+Error opening input file http://125.34.219.161:8000/rtp/239.3.1.129:8008.
+Error opening input files: Input/output error
+
+
+Error opening input file http://222.129.99.162:8000/rtp/239.3.1.129:8008.
+Error opening input files: Input/output error
+
+
+ERROR: ffmpeg exited with code 251
+ERROR: ffmpeg exited with code 251
+[generic] Extracting URL: http://123.116.136.118:8000/rtp/239.3.1.129:8008
+[generic] 239.3.1: Downloading webpage
+WARNING: [generic] Falling back on generic information extractor
+WARNING: [generic] URL could be a direct video link, returning it as such.
+[info] 239.3.1: Downloading 1 format(s): 0
+[download] Destination: /tmp/output_16099.ts
+WARNING: The video format is unknown. Trying to download as ts according to the filename
+[http @ 0x55961dda7040] Stream ends prematurely at 0, should be 18446744073709551615
+[in#0 @ 0x55961dda6780] Error opening input: Input/output error
+Error opening input file http://123.116.136.118:8000/rtp/239.3.1.129:8008.
+Error opening input files: Input/output error
+
+
+ERROR: ffmpeg exited with code 251
+[generic] Extracting URL: http://113.87.226.187:8000/udp/239.77.1.19:5146
+[generic] 239.77.1: Downloading webpage
+WARNING: [generic] Falling back on generic information extractor
+WARNING: [generic] URL could be a direct video link, returning it as such.
+[info] 239.77.1: Downloading 1 format(s): 0
+[download] Destination: /tmp/output_1148.ts
+WARNING: The video format is unknown. Trying to download as ts according to the filename
+[h264 @ 0x55ace680df80] non-existing PPS 0 referenced
+    Last message repeated 1 times
+[h264 @ 0x55ace680df80] decode_slice_header error
+[h264 @ 0x55ace680df80] no frame!
+[h264 @ 0x55ace680df80] non-existing PPS 0 referenced
+    Last message repeated 1 times
+[h264 @ 0x55ace680df80] decode_slice_header error
+[h264 @ 0x55ace680df80] no frame!
+[h264 @ 0x55ace680df80] non-existing PPS 0 referenced
+    Last message repeated 1 times
+[h264 @ 0x55ace680df80] decode_slice_header error
+[h264 @ 0x55ace680df80] no frame!
+[h264 @ 0x55ace680df80] non-existing PPS 0 referenced
+    Last message repeated 1 times
+[h264 @ 0x55ace680df80] decode_slice_header error
+[h264 @ 0x55ace680df80] no frame!
+[h264 @ 0x55ace680df80] non-existing PPS 0 referenced
+    Last message repeated 1 times
+[h264 @ 0x55ace680df80] decode_slice_header error
+[h264 @ 0x55ace680df80] no frame!
+[mpegts @ 0x55ace6805880] Packet corrupt (stream = 0, dts = 2133059488).
+[h264 @ 0x55ace680df80] top block unavailable for requested intra mode -1
+[h264 @ 0x55ace680df80] error while decoding MB 48 0, bytestream 18027
+[h264 @ 0x55ace680df80] concealing 8160 DC, 8160 AC, 8160 MV errors in P frame
+Input #0, mpegts, from 'http://113.87.226.187:8000/udp/239.77.1.19:5146':
+  Duration: N/A, start: 23700.188978, bitrate: N/A
+  Program 1 
+    Metadata:
+      service_name    : 
+      service_provider: 
+  Stream #0:0[0x1022]: Video: h264 (High) ([27][0][0][0] / 0x001B), yuv420p(tv, top first), 1920x1080 [SAR 1:1 DAR 16:9], 25 fps, 25 tbr, 90k tbn
+  Stream #0:1[0x1023]: Audio: mp2 ([3][0][0][0] / 0x0003), 48000 Hz, stereo, fltp, 256 kb/s
+Output #0, mpegts, to 'file:/tmp/output_1148.ts.part':
+  Metadata:
+    encoder         : Lavf60.16.100
+  Stream #0:0: Video: h264 (High) ([27][0][0][0] / 0x001B), yuv420p(tv, top first), 1920x1080 [SAR 1:1 DAR 16:9], q=2-31, 25 fps, 25 tbr, 90k tbn
+  Stream #0:1: Audio: mp2 ([3][0][0][0] / 0x0003), 48000 Hz, stereo, fltp, 256 kb/s
+Stream mapping:
+  Stream #0:0 -> #0:0 (copy)
+  Stream #0:1 -> #0:1 (copy)
+Press [q] to stop, [?] for help
+size=       0kB time=00:00:00.00 bitrate=N/A speed=N/A    [in#0/mpegts @ 0x55ace6805780] corrupt input packet in stream 0
+[out#0/mpegts @ 0x55ace6845a00] video:4336kB audio:142kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: 2.945872%
+size=    4610kB time=00:00:04.99 bitrate=7564.6kbits/s speed= 657x    
+[download] 100% of    4.50MiB in 00:00:05 at 779.48KiB/s
+[generic] Extracting URL: http://116.31.12.13:5000/udp/239.77.1.19:5146
+[generic] 239.77.1: Downloading webpage
+WARNING: [generic] Falling back on generic information extractor
+WARNING: [generic] URL could be a direct video link, returning it as such.
+[info] 239.77.1: Downloading 1 format(s): 0
+[download] Destination: /tmp/output_18138.ts
+WARNING: The video format is unknown. Trying to download as ts according to the filename
+[h264 @ 0x561e8e6c3000] non-existing PPS 0 referenced
+    Last message repeated 1 times
+[h264 @ 0x561e8e6c3000] decode_slice_header error
+[h264 @ 0x561e8e6c3000] no frame!
+[h264 @ 0x561e8e6c3000] non-existing PPS 0 referenced
+    Last message repeated 1 times
+[h264 @ 0x561e8e6c3000] decode_slice_header error
+[h264 @ 0x561e8e6c3000] no frame!
+[h264 @ 0x561e8e6c3000] non-existing PPS 0 referenced
+    Last message repeated 1 times
+[h264 @ 0x561e8e6c3000] decode_slice_header error
+[h264 @ 0x561e8e6c3000] no frame!
+[h264 @ 0x561e8e6c3000] non-existing PPS 0 referenced
+    Last message repeated 1 times
+[h264 @ 0x561e8e6c3000] decode_slice_header error
+[h264 @ 0x561e8e6c3000] no frame!
+[mpegts @ 0x561e8e6ba880] Packet corrupt (stream = 0, dts = 2133063088).
+Input #0, mpegts, from 'http://116.31.12.13:5000/udp/239.77.1.19:5146':
+  Duration: N/A, start: 23700.260978, bitrate: N/A
+  Program 1 
+    Metadata:
+      service_name    : 
+      service_provider: 
+  Stream #0:0[0x1022]: Video: h264 (High) ([27][0][0][0] / 0x001B), yuv420p(tv, top first), 1920x1080 [SAR 1:1 DAR 16:9], 25 fps, 25 tbr, 90k tbn
+  Stream #0:1[0x1023]: Audio: mp2 ([3][0][0][0] / 0x0003), 48000 Hz, stereo, fltp, 256 kb/s
+Output #0, mpegts, to 'file:/tmp/output_18138.ts.part':
+  Metadata:
+    encoder         : Lavf60.16.100
+  Stream #0:0: Video: h264 (High) ([27][0][0][0] / 0x001B), yuv420p(tv, top first), 1920x1080 [SAR 1:1 DAR 16:9], q=2-31, 25 fps, 25 tbr, 90k tbn
+  Stream #0:1: Audio: mp2 ([3][0][0][0] / 0x0003), 48000 Hz, stereo, fltp, 256 kb/s
+Stream mapping:
+  Stream #0:0 -> #0:0 (copy)
+  Stream #0:1 -> #0:1 (copy)
+Press [q] to stop, [?] for help
+size=       0kB time=00:00:00.00 bitrate=N/A speed=N/A    [in#0/mpegts @ 0x561e8e6ba780] corrupt input packet in stream 0
+[out#0/mpegts @ 0x561e8e70f840] video:4297kB audio:140kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: 2.929457%
+size=    4566kB time=00:00:04.99 bitrate=7493.5kbits/s speed= 435x    
+[download] 100% of    4.46MiB in 00:00:05 at 774.65KiB/s
+[generic] Extracting URL: http://116.28.124.241:5000/udp/239.77.1.19:5146
+[generic] 239.77.1: Downloading webpage
+WARNING: [generic] Falling back on generic information extractor
+WARNING: [generic] URL could be a direct video link, returning it as such.
+[info] 239.77.1: Downloading 1 format(s): 0
+[download] Destination: /tmp/output_3791.ts
+WARNING: The video format is unknown. Trying to download as ts according to the filename
+[mpegts @ 0x55794f9ac880] PES packet size mismatch
+[mpegts @ 0x55794f9ac880] Packet corrupt (stream = 1, dts = 2133060208).
+[mpegts @ 0x55794f9ac880] PES packet size mismatch
+[mpegts @ 0x55794f9ac880] Packet corrupt (stream = 1, dts = 2133062368).
+[mpegts @ 0x55794f9ac880] Packet corrupt (stream = 0, dts = 2133059488).
+[mpegts @ 0x55794f9ac880] Packet corrupt (stream = 0, dts = 2133063088).
+[h264 @ 0x55794f9b4f80] non-existing PPS 0 referenced
+    Last message repeated 1 times
+[h264 @ 0x55794f9b4f80] decode_slice_header error
+[h264 @ 0x55794f9b4f80] no frame!
+[mpegts @ 0x55794f9ac880] PES packet size mismatch
+[mpegts @ 0x55794f9ac880] Packet corrupt (stream = 1, dts = 2133064528).
+[mpegts @ 0x55794f9ac880] Packet corrupt (stream = 0, dts = 2133063088).
+[h264 @ 0x55794f9b4f80] non-existing PPS 0 referenced
+    Last message repeated 1 times
+[h264 @ 0x55794f9b4f80] decode_slice_header error
+[h264 @ 0x55794f9b4f80] no frame!
+[mpegts @ 0x55794f9ac880] Packet corrupt (stream = 0, dts = 2133066688).
+[h264 @ 0x55794f9b4f80] non-existing PPS 0 referenced
+    Last message repeated 1 times
+[h264 @ 0x55794f9b4f80] decode_slice_header error
+[h264 @ 0x55794f9b4f80] no frame!
+[mpegts @ 0x55794f9ac880] PES packet size mismatch
+[mpegts @ 0x55794f9ac880] Packet corrupt (stream = 1, dts = 2133066688).
+[mpegts @ 0x55794f9ac880] PES packet size mismatch
+[mpegts @ 0x55794f9ac880] Packet corrupt (stream = 1, dts = 2133068848).
+[mpegts @ 0x55794f9ac880] Packet corrupt (stream = 0, dts = 2133066688).
+[h264 @ 0x55794f9b4f80] non-existing PPS 0 referenced
+    Last message repeated 1 times
+[h264 @ 0x55794f9b4f80] decode_slice_header error
+[h264 @ 0x55794f9b4f80] no frame!
+[mpegts @ 0x55794f9ac880] Packet corrupt (stream = 0, dts = 2133070288).
+[h264 @ 0x55794f9b4f80] non-existing PPS 0 referenced
+    Last message repeated 1 times
+[h264 @ 0x55794f9b4f80] decode_slice_header error
+[h264 @ 0x55794f9b4f80] no frame!
+[mpegts @ 0x55794f9ac880] PES packet size mismatch
+[mpegts @ 0x55794f9ac880] Packet corrupt (stream = 1, dts = 2133073168).
+[mpegts @ 0x55794f9ac880] Packet corrupt (stream = 0, dts = 2133070288).
+[h264 @ 0x55794f9b4f80] non-existing PPS 0 referenced
+    Last message repeated 1 times
+[h264 @ 0x55794f9b4f80] decode_slice_header error
+[h264 @ 0x55794f9b4f80] no frame!
+[mpegts @ 0x55794f9ac880] Packet corrupt (stream = 0, dts = 2133073888).
+[h264 @ 0x55794f9b4f80] non-existing PPS 0 referenced
+    Last message repeated 1 times
+[h264 @ 0x55794f9b4f80] decode_slice_header error
+[h264 @ 0x55794f9b4f80] no frame!
+[mpegts @ 0x55794f9ac880] PES packet size mismatch
+[mpegts @ 0x55794f9ac880] Packet corrupt (stream = 1, dts = 2133075328).
+[mpegts @ 0x55794f9ac880] Packet corrupt (stream = 0, dts = 2133073888).
+[h264 @ 0x55794f9b4f80] non-existing PPS 0 referenced
+    Last message repeated 1 times
+[h264 @ 0x55794f9b4f80] decode_slice_header error
+[h264 @ 0x55794f9b4f80] no frame!
+[mpegts @ 0x55794f9ac880] Packet corrupt (stream = 0, dts = 2133077488).
+[h264 @ 0x55794f9b4f80] non-existing PPS 0 referenced
+    Last message repeated 1 times
+[h264 @ 0x55794f9b4f80] decode_slice_header error
+[h264 @ 0x55794f9b4f80] no frame!
+[mpegts @ 0x55794f9ac880] Packet corrupt (stream = 0, dts = 2133077488).
+[h264 @ 0x55794f9b4f80] non-existing PPS 0 referenced
+    Last message repeated 1 times
+[h264 @ 0x55794f9b4f80] decode_slice_header error
+[h264 @ 0x55794f9b4f80] no frame!
+[h264 @ 0x55794f9b4f80] non-existing PPS 0 referenced
+    Last message repeated 1 times
+[h264 @ 0x55794f9b4f80] decode_slice_header error
+[h264 @ 0x55794f9b4f80] no frame!
+[mpegts @ 0x55794f9ac880] Packet corrupt (stream = 0, dts = 2133084688).
+[h264 @ 0x55794f9b4f80] non-existing PPS 0 referenced
+    Last message repeated 1 times
+[h264 @ 0x55794f9b4f80] decode_slice_header error
+[h264 @ 0x55794f9b4f80] no frame!
+[h264 @ 0x55794f9b4f80] non-existing PPS 0 referenced
+    Last message repeated 1 times
+[h264 @ 0x55794f9b4f80] decode_slice_header error
+[h264 @ 0x55794f9b4f80] no frame!
+[h264 @ 0x55794f9b4f80] non-existing PPS 0 referenced
+    Last message repeated 1 times
+[h264 @ 0x55794f9b4f80] decode_slice_header error
+[h264 @ 0x55794f9b4f80] no frame!
+[h264 @ 0x55794f9b4f80] non-existing PPS 0 referenced
+    Last message repeated 1 times
+[h264 @ 0x55794f9b4f80] decode_slice_header error
+[h264 @ 0x55794f9b4f80] no frame!
+[h264 @ 0x55794f9b4f80] non-existing PPS 0 referenced
+    Last message repeated 1 times
+[h264 @ 0x55794f9b4f80] decode_slice_header error
+[h264 @ 0x55794f9b4f80] no frame!
+[mpegts @ 0x55794f9ac880] Packet corrupt (stream = 0, dts = 2133156688).
+[h264 @ 0x55794f9b4f80] non-existing PPS 0 referenced
+    Last message repeated 1 times
+[h264 @ 0x55794f9b4f80] decode_slice_header error
+[h264 @ 0x55794f9b4f80] no frame!
+[h264 @ 0x55794f9b4f80] non-existing PPS 0 referenced
+    Last message repeated 1 times
+[h264 @ 0x55794f9b4f80] decode_slice_header error
+[h264 @ 0x55794f9b4f80] no frame!
+[h264 @ 0x55794f9b4f80] non-existing PPS 0 referenced
+    Last message repeated 1 times
+[h264 @ 0x55794f9b4f80] decode_slice_header error
+[h264 @ 0x55794f9b4f80] no frame!
+[h264 @ 0x55794f9b4f80] non-existing PPS 0 referenced
+    Last message repeated 1 times
+[h264 @ 0x55794f9b4f80] decode_slice_header error
+[h264 @ 0x55794f9b4f80] no frame!
+[h264 @ 0x55794f9b4f80] non-existing PPS 0 referenced
+    Last message repeated 1 times
+[h264 @ 0x55794f9b4f80] decode_slice_header error
+[h264 @ 0x55794f9b4f80] no frame!
+[mpegts @ 0x55794f9ac880] Packet corrupt (stream = 0, dts = 2133178288).
+[h264 @ 0x55794f9b4f80] non-existing PPS 0 referenced
+    Last message repeated 1 times
+[h264 @ 0x55794f9b4f80] decode_slice_header error
+[h264 @ 0x55794f9b4f80] no frame!
+[h264 @ 0x55794f9b4f80] non-existing PPS 0 referenced
+    Last message repeated 1 times
+[h264 @ 0x55794f9b4f80] decode_slice_header error
+[h264 @ 0x55794f9b4f80] no frame!
+[h264 @ 0x55794f9b4f80] non-existing PPS 0 referenced
+    Last message repeated 1 times
+[h264 @ 0x55794f9b4f80] decode_slice_header error
+[h264 @ 0x55794f9b4f80] no frame!
+[mpegts @ 0x55794f9ac880] Packet corrupt (stream = 0, dts = 2133192688).
+[h264 @ 0x55794f9b4f80] concealing 7391 DC, 7391 AC, 7391 MV errors in P frame
+[mpegts @ 0x55794f9ac880] Packet corrupt (stream = 0, dts = 2133210688).
+[h264 @ 0x55794f9b4f80] Reference 6 >= 2
+[h264 @ 0x55794f9b4f80] error while decoding MB 14 54, bytestream 6211
+[h264 @ 0x55794f9b4f80] concealing 1715 DC, 1715 AC, 1715 MV errors in P frame
+[mpegts @ 0x55794f9ac880] Packet corrupt (stream = 0, dts = 2133243088).
+Input #0, mpegts, from 'http://116.28.124.241:5000/udp/239.77.1.19:5146':
+  Duration: N/A, start: 23700.620978, bitrate: N/A
+  Program 1 
+    Metadata:
+      service_name    : 
+      service_provider: 
+  Stream #0:0[0x1022]: Video: h264 (High) ([27][0][0][0] / 0x001B), yuv420p(tv, top first), 1920x1080 [SAR 1:1 DAR 16:9], 25 fps, 25 tbr, 90k tbn
+  Stream #0:1[0x1023]: Audio: mp2 ([3][0][0][0] / 0x0003), 48000 Hz, stereo, fltp, 256 kb/s
+Output #0, mpegts, to 'file:/tmp/output_3791.ts.part':
+  Metadata:
+    encoder         : Lavf60.16.100
+  Stream #0:0: Video: h264 (High) ([27][0][0][0] / 0x001B), yuv420p(tv, top first), 1920x1080 [SAR 1:1 DAR 16:9], q=2-31, 25 fps, 25 tbr, 90k tbn
+  Stream #0:1: Audio: mp2 ([3][0][0][0] / 0x0003), 48000 Hz, stereo, fltp, 256 kb/s
+Stream mapping:
+  Stream #0:0 -> #0:0 (copy)
+  Stream #0:1 -> #0:1 (copy)
+Press [q] to stop, [?] for help
+size=       0kB time=00:00:00.00 bitrate=N/A speed=N/A    [in#0/mpegts @ 0x55794f9ac780] corrupt input packet in stream 0
+    Last message repeated 6 times
+[mpegts @ 0x55794f9b98c0] Non-monotonic DTS in output stream 0:1; previous: 17280, current: 15120; changing to 17281. This may result in incorrect timestamps in the output file.
+[in#0/mpegts @ 0x55794f9ac780] corrupt input packet in stream 0
+    Last message repeated 8 times
+[out#0/mpegts @ 0x55794fa10440] video:3326kB audio:137kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: 3.082331%
+size=    3570kB time=00:00:04.99 bitrate=5857.8kbits/s speed= 739x    
+[download] 100% of    3.49MiB in 00:00:06 at 569.05KiB/s
+[generic] Extracting URL: http://14.145.191.121:10000/udp/239.77.1.19:5146
+[generic] 239.77.1: Downloading webpage
+WARNING: [generic] Falling back on generic information extractor
+WARNING: [generic] URL could be a direct video link, returning it as such.
+[info] 239.77.1: Downloading 1 format(s): 0
+[download] Destination: /tmp/output_23480.ts
+WARNING: The video format is unknown. Trying to download as ts according to the filename
+[http @ 0x55d538b2c040] Stream ends prematurely at 0, should be 18446744073709551615
+[in#0 @ 0x55d538b2b780] Error opening input: Input/output error
+Error opening input file http://14.145.191.121:10000/udp/239.77.1.19:5146.
+Error opening input files: Input/output error
+
+
+ERROR: ffmpeg exited with code 251
+[generic] Extracting URL: http://14.145.162.22:8000/udp/239.77.1.19:5146
+[generic] 239.77.1: Downloading webpage
+WARNING: [generic] Falling back on generic information extractor
+WARNING: [generic] URL could be a direct video link, returning it as such.
+[info] 239.77.1: Downloading 1 format(s): 0
+[download] Destination: /tmp/output_24430.ts
+WARNING: The video format is unknown. Trying to download as ts according to the filename
+[http @ 0x556ce527c040] Stream ends prematurely at 0, should be 18446744073709551615
+[in#0 @ 0x556ce527b780] Error opening input: Input/output error
+Error opening input file http://14.145.162.22:8000/udp/239.77.1.19:5146.
+Error opening input files: Input/output error
+
+
+ERROR: ffmpeg exited with code 251
+[generic] Extracting URL: http://171.213.156.193:4022/udp/239.93.0.169:5140
+[generic] 239.93.0: Downloading webpage
+WARNING: [generic] Falling back on generic information extractor
+WARNING: [generic] URL could be a direct video link, returning it as such.
+[info] 239.93.0: Downloading 1 format(s): 0
+[download] Destination: /tmp/output_23892.ts
+WARNING: The video format is unknown. Trying to download as ts according to the filename
+[h264 @ 0x55598c7e7f80] non-existing PPS 0 referenced
+    Last message repeated 1 times
+[h264 @ 0x55598c7e7f80] decode_slice_header error
+[h264 @ 0x55598c7e7f80] no frame!
+[h264 @ 0x55598c7e7f80] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55598c7e7f80] decode_slice_header error
+[h264 @ 0x55598c7e7f80] no frame!
+[h264 @ 0x55598c7e7f80] non-existing PPS 0 referenced
+[h264 @ 0x55598c7e7f80] decode_slice_header error
+[h264 @ 0x55598c7e7f80] no frame!
+[h264 @ 0x55598c7e7f80] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55598c7e7f80] decode_slice_header error
+[h264 @ 0x55598c7e7f80] no frame!
+[h264 @ 0x55598c7e7f80] non-existing PPS 0 referenced
+[h264 @ 0x55598c7e7f80] decode_slice_header error
+[h264 @ 0x55598c7e7f80] no frame!
+[h264 @ 0x55598c7e7f80] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55598c7e7f80] decode_slice_header error
+[h264 @ 0x55598c7e7f80] no frame!
+[h264 @ 0x55598c7e7f80] non-existing PPS 0 referenced
+[h264 @ 0x55598c7e7f80] decode_slice_header error
+[h264 @ 0x55598c7e7f80] no frame!
+[h264 @ 0x55598c7e7f80] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55598c7e7f80] decode_slice_header error
+[h264 @ 0x55598c7e7f80] no frame!
+[h264 @ 0x55598c7e7f80] non-existing PPS 0 referenced
+[h264 @ 0x55598c7e7f80] decode_slice_header error
+[h264 @ 0x55598c7e7f80] no frame!
+[h264 @ 0x55598c7e7f80] non-existing PPS 0 referenced
+    Last message repeated 1 times
+[h264 @ 0x55598c7e7f80] decode_slice_header error
+[h264 @ 0x55598c7e7f80] no frame!
+[mpegts @ 0x55598c7df880] Packet corrupt (stream = 0, dts = 4696470505).
+Input #0, mpegts, from 'http://171.213.156.193:4022/udp/239.93.0.169:5140':
+  Duration: N/A, start: 52182.008378, bitrate: N/A
+  Program 1 
+    Metadata:
+      service_name    : 
+      service_provider: 
+  Stream #0:0[0x1011]: Video: h264 (High) ([27][0][0][0] / 0x001B), yuv420p(top first), 1920x1080 [SAR 1:1 DAR 16:9], 25 fps, 50 tbr, 90k tbn
+  Stream #0:1[0x1100]: Audio: aac (LC) ([15][0][0][0] / 0x000F), 48000 Hz, stereo, fltp, 255 kb/s
+Output #0, mpegts, to 'file:/tmp/output_23892.ts.part':
+  Metadata:
+    encoder         : Lavf60.16.100
+  Stream #0:0: Video: h264 (High) ([27][0][0][0] / 0x001B), yuv420p(top first), 1920x1080 [SAR 1:1 DAR 16:9], q=2-31, 25 fps, 50 tbr, 90k tbn
+  Stream #0:1: Audio: aac (LC) ([15][0][0][0] / 0x000F), 48000 Hz, stereo, fltp, 255 kb/s
+Stream mapping:
+  Stream #0:0 -> #0:0 (copy)
+  Stream #0:1 -> #0:1 (copy)
+Press [q] to stop, [?] for help
+size=       0kB time=00:00:00.00 bitrate=N/A speed=N/A    [in#0/mpegts @ 0x55598c7df780] corrupt input packet in stream 0
+    Last message repeated 2 times
+[out#0/mpegts @ 0x55598c836280] video:4579kB audio:151kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: 3.287127%
+size=    4885kB time=00:00:04.99 bitrate=8008.4kbits/s speed= 178x    
+[download] 100% of    4.77MiB in 00:00:05 at 857.07KiB/s
+[generic] Extracting URL: http://171.213.172.47:9999/udp/239.93.0.169:5140
+[generic] 239.93.0: Downloading webpage
+WARNING: [generic] Falling back on generic information extractor
+WARNING: [generic] URL could be a direct video link, returning it as such.
+[info] 239.93.0: Downloading 1 format(s): 0
+[download] Destination: /tmp/output_24779.ts
+WARNING: The video format is unknown. Trying to download as ts according to the filename
+[h264 @ 0x55d6bc3faf80] non-existing PPS 0 referenced
+    Last message repeated 1 times
+[h264 @ 0x55d6bc3faf80] decode_slice_header error
+[h264 @ 0x55d6bc3faf80] no frame!
+[h264 @ 0x55d6bc3faf80] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55d6bc3faf80] decode_slice_header error
+[h264 @ 0x55d6bc3faf80] no frame!
+[h264 @ 0x55d6bc3faf80] non-existing PPS 0 referenced
+[h264 @ 0x55d6bc3faf80] decode_slice_header error
+[h264 @ 0x55d6bc3faf80] no frame!
+[h264 @ 0x55d6bc3faf80] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55d6bc3faf80] decode_slice_header error
+[h264 @ 0x55d6bc3faf80] no frame!
+[h264 @ 0x55d6bc3faf80] non-existing PPS 0 referenced
+[h264 @ 0x55d6bc3faf80] decode_slice_header error
+[h264 @ 0x55d6bc3faf80] no frame!
+[h264 @ 0x55d6bc3faf80] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55d6bc3faf80] decode_slice_header error
+[h264 @ 0x55d6bc3faf80] no frame!
+[h264 @ 0x55d6bc3faf80] non-existing PPS 0 referenced
+[h264 @ 0x55d6bc3faf80] decode_slice_header error
+[h264 @ 0x55d6bc3faf80] no frame!
+[h264 @ 0x55d6bc3faf80] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55d6bc3faf80] decode_slice_header error
+[h264 @ 0x55d6bc3faf80] no frame!
+[h264 @ 0x55d6bc3faf80] non-existing PPS 0 referenced
+[h264 @ 0x55d6bc3faf80] decode_slice_header error
+[h264 @ 0x55d6bc3faf80] no frame!
+[h264 @ 0x55d6bc3faf80] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55d6bc3faf80] decode_slice_header error
+[h264 @ 0x55d6bc3faf80] no frame!
+[h264 @ 0x55d6bc3faf80] non-existing PPS 0 referenced
+[h264 @ 0x55d6bc3faf80] decode_slice_header error
+[h264 @ 0x55d6bc3faf80] no frame!
+[h264 @ 0x55d6bc3faf80] non-existing PPS 0 referenced
+    Last message repeated 1 times
+[h264 @ 0x55d6bc3faf80] decode_slice_header error
+[h264 @ 0x55d6bc3faf80] no frame!
+[mpegts @ 0x55d6bc3f2880] Packet corrupt (stream = 0, dts = 4696427305).
+[mpegts @ 0x55d6bc3f2880] Packet corrupt (stream = 0, dts = 4696495705).
+Input #0, mpegts, from 'http://171.213.172.47:9999/udp/239.93.0.169:5140':
+  Duration: N/A, start: 52181.965711, bitrate: N/A
+  Program 1 
+    Metadata:
+      service_name    : 
+      service_provider: 
+  Stream #0:0[0x1011]: Video: h264 (High) ([27][0][0][0] / 0x001B), yuv420p(top first), 1920x1080 [SAR 1:1 DAR 16:9], 25 fps, 50 tbr, 90k tbn
+  Stream #0:1[0x1100]: Audio: aac (LC) ([15][0][0][0] / 0x000F), 48000 Hz, stereo, fltp, 256 kb/s
+Output #0, mpegts, to 'file:/tmp/output_24779.ts.part':
+  Metadata:
+    encoder         : Lavf60.16.100
+  Stream #0:0: Video: h264 (High) ([27][0][0][0] / 0x001B), yuv420p(top first), 1920x1080 [SAR 1:1 DAR 16:9], q=2-31, 25 fps, 50 tbr, 90k tbn
+  Stream #0:1: Audio: aac (LC) ([15][0][0][0] / 0x000F), 48000 Hz, stereo, fltp, 256 kb/s
+Stream mapping:
+  Stream #0:0 -> #0:0 (copy)
+  Stream #0:1 -> #0:1 (copy)
+Press [q] to stop, [?] for help
+size=       0kB time=00:00:00.00 bitrate=N/A speed=N/A    [in#0/mpegts @ 0x55d6bc3f2780] corrupt input packet in stream 0
+    Last message repeated 3 times
+[out#0/mpegts @ 0x55d6bc449380] video:4178kB audio:137kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: 3.274915%
+size=    4456kB time=00:00:04.99 bitrate=7301.5kbits/s speed= 238x    
+[download] 100% of    4.35MiB in 00:00:05 at 752.09KiB/s
+[generic] Extracting URL: http://171.213.221.196:4022/udp/239.93.0.169:5140
+[generic] 239.93.0: Downloading webpage
+WARNING: [generic] Falling back on generic information extractor
+WARNING: [generic] URL could be a direct video link, returning it as such.
+[info] 239.93.0: Downloading 1 format(s): 0
+[download] Destination: /tmp/output_5295.ts
+WARNING: The video format is unknown. Trying to download as ts according to the filename
+[h264 @ 0x55a1be1eef80] non-existing PPS 0 referenced
+    Last message repeated 1 times
+[h264 @ 0x55a1be1eef80] decode_slice_header error
+[h264 @ 0x55a1be1eef80] no frame!
+[h264 @ 0x55a1be1eef80] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55a1be1eef80] decode_slice_header error
+[h264 @ 0x55a1be1eef80] no frame!
+[h264 @ 0x55a1be1eef80] non-existing PPS 0 referenced
+[h264 @ 0x55a1be1eef80] decode_slice_header error
+[h264 @ 0x55a1be1eef80] no frame!
+[h264 @ 0x55a1be1eef80] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55a1be1eef80] decode_slice_header error
+[h264 @ 0x55a1be1eef80] no frame!
+[h264 @ 0x55a1be1eef80] non-existing PPS 0 referenced
+[h264 @ 0x55a1be1eef80] decode_slice_header error
+[h264 @ 0x55a1be1eef80] no frame!
+[h264 @ 0x55a1be1eef80] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55a1be1eef80] decode_slice_header error
+[h264 @ 0x55a1be1eef80] no frame!
+[h264 @ 0x55a1be1eef80] non-existing PPS 0 referenced
+[h264 @ 0x55a1be1eef80] decode_slice_header error
+[h264 @ 0x55a1be1eef80] no frame!
+[h264 @ 0x55a1be1eef80] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55a1be1eef80] decode_slice_header error
+[h264 @ 0x55a1be1eef80] no frame!
+[h264 @ 0x55a1be1eef80] non-existing PPS 0 referenced
+[h264 @ 0x55a1be1eef80] decode_slice_header error
+[h264 @ 0x55a1be1eef80] no frame!
+[h264 @ 0x55a1be1eef80] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55a1be1eef80] decode_slice_header error
+[h264 @ 0x55a1be1eef80] no frame!
+[h264 @ 0x55a1be1eef80] non-existing PPS 0 referenced
+[h264 @ 0x55a1be1eef80] decode_slice_header error
+[h264 @ 0x55a1be1eef80] no frame!
+[h264 @ 0x55a1be1eef80] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55a1be1eef80] decode_slice_header error
+[h264 @ 0x55a1be1eef80] no frame!
+[h264 @ 0x55a1be1eef80] non-existing PPS 0 referenced
+[h264 @ 0x55a1be1eef80] decode_slice_header error
+[h264 @ 0x55a1be1eef80] no frame!
+[h264 @ 0x55a1be1eef80] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55a1be1eef80] decode_slice_header error
+[h264 @ 0x55a1be1eef80] no frame!
+[h264 @ 0x55a1be1eef80] non-existing PPS 0 referenced
+[h264 @ 0x55a1be1eef80] decode_slice_header error
+[h264 @ 0x55a1be1eef80] no frame!
+[h264 @ 0x55a1be1eef80] non-existing PPS 0 referenced
+    Last message repeated 1 times
+[h264 @ 0x55a1be1eef80] decode_slice_header error
+[h264 @ 0x55a1be1eef80] no frame!
+[mpegts @ 0x55a1be1e6880] Packet corrupt (stream = 0, dts = 4696412905).
+[h264 @ 0x55a1be1eef80] left block unavailable for requested intra mode
+[h264 @ 0x55a1be1eef80] error while decoding MB 0 58, bytestream 11112
+[mpegts @ 0x55a1be1e6880] Packet corrupt (stream = 0, dts = 4696466905).
+[mpegts @ 0x55a1be1e6880] Packet corrupt (stream = 0, dts = 4696484905).
+[mpegts @ 0x55a1be1e6880] Packet corrupt (stream = 0, dts = 4696736905).
+Input #0, mpegts, from 'http://171.213.221.196:4022/udp/239.93.0.169:5140':
+  Duration: N/A, start: 52181.901711, bitrate: N/A
+  Program 1 
+    Metadata:
+      service_name    : 
+      service_provider: 
+  Stream #0:0[0x1011]: Video: h264 (High) ([27][0][0][0] / 0x001B), yuv420p(top first), 1920x1080 [SAR 1:1 DAR 16:9], 25 fps, 50 tbr, 90k tbn
+  Stream #0:1[0x1100]: Audio: aac (LC) ([15][0][0][0] / 0x000F), 48000 Hz, stereo, fltp, 255 kb/s
+Output #0, mpegts, to 'file:/tmp/output_5295.ts.part':
+  Metadata:
+    encoder         : Lavf60.16.100
+  Stream #0:0: Video: h264 (High) ([27][0][0][0] / 0x001B), yuv420p(top first), 1920x1080 [SAR 1:1 DAR 16:9], q=2-31, 25 fps, 50 tbr, 90k tbn
+  Stream #0:1: Audio: aac (LC) ([15][0][0][0] / 0x000F), 48000 Hz, stereo, fltp, 255 kb/s
+Stream mapping:
+  Stream #0:0 -> #0:0 (copy)
+  Stream #0:1 -> #0:1 (copy)
+Press [q] to stop, [?] for help
+size=       0kB time=00:00:00.00 bitrate=N/A speed=N/A    [in#0/mpegts @ 0x55a1be1e6780] corrupt input packet in stream 0
+    Last message repeated 4 times
+[vist#0:0/h264 @ 0x55a1be292900] timestamp discontinuity (stream id=4113): -920000, new offset= 920000
+[in#0/mpegts @ 0x55a1be1e6780] corrupt input packet in stream 0
+    Last message repeated 1 times
+[out#0/mpegts @ 0x55a1be23ce80] video:3136kB audio:107kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: 3.288024%
+size=    3349kB time=00:00:04.98 bitrate=5505.2kbits/s speed= 228x    
+[download] 100% of    3.27MiB in 00:00:06 at 543.16KiB/s
+[generic] Extracting URL: http://171.213.192.233:8089/udp/239.93.0.169:5140
+[generic] 239.93.0: Downloading webpage
+WARNING: [generic] Falling back on generic information extractor
+WARNING: [generic] URL could be a direct video link, returning it as such.
+[info] 239.93.0: Downloading 1 format(s): 0
+[download] Destination: /tmp/output_937.ts
+WARNING: The video format is unknown. Trying to download as ts according to the filename
+[h264 @ 0x561c0828f000] non-existing PPS 0 referenced
+    Last message repeated 1 times
+[h264 @ 0x561c0828f000] decode_slice_header error
+[h264 @ 0x561c0828f000] no frame!
+[h264 @ 0x561c0828f000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x561c0828f000] decode_slice_header error
+[h264 @ 0x561c0828f000] no frame!
+[h264 @ 0x561c0828f000] non-existing PPS 0 referenced
+[h264 @ 0x561c0828f000] decode_slice_header error
+[h264 @ 0x561c0828f000] no frame!
+[h264 @ 0x561c0828f000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x561c0828f000] decode_slice_header error
+[h264 @ 0x561c0828f000] no frame!
+[h264 @ 0x561c0828f000] non-existing PPS 0 referenced
+[h264 @ 0x561c0828f000] decode_slice_header error
+[h264 @ 0x561c0828f000] no frame!
+[h264 @ 0x561c0828f000] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x561c0828f000] decode_slice_header error
+[h264 @ 0x561c0828f000] no frame!
+[h264 @ 0x561c0828f000] non-existing PPS 0 referenced
+[h264 @ 0x561c0828f000] decode_slice_header error
+[h264 @ 0x561c0828f000] no frame!
+[h264 @ 0x561c0828f000] non-existing PPS 0 referenced
+    Last message repeated 1 times
+[h264 @ 0x561c0828f000] decode_slice_header error
+[h264 @ 0x561c0828f000] no frame!
+[mpegts @ 0x561c08286880] Packet corrupt (stream = 0, dts = 4696430905).
+[mpegts @ 0x561c08286880] Packet corrupt (stream = 0, dts = 4696499305).
+Input #0, mpegts, from 'http://171.213.192.233:8089/udp/239.93.0.169:5140':
+  Duration: N/A, start: 52182.051044, bitrate: N/A
+  Program 1 
+    Metadata:
+      service_name    : 
+      service_provider: 
+  Stream #0:0[0x1011]: Video: h264 (High) ([27][0][0][0] / 0x001B), yuv420p(top first), 1920x1080 [SAR 1:1 DAR 16:9], 25 fps, 50 tbr, 90k tbn
+  Stream #0:1[0x1100]: Audio: aac (LC) ([15][0][0][0] / 0x000F), 48000 Hz, stereo, fltp, 255 kb/s
+Output #0, mpegts, to 'file:/tmp/output_937.ts.part':
+  Metadata:
+    encoder         : Lavf60.16.100
+  Stream #0:0: Video: h264 (High) ([27][0][0][0] / 0x001B), yuv420p(top first), 1920x1080 [SAR 1:1 DAR 16:9], q=2-31, 25 fps, 50 tbr, 90k tbn
+  Stream #0:1: Audio: aac (LC) ([15][0][0][0] / 0x000F), 48000 Hz, stereo, fltp, 255 kb/s
+Stream mapping:
+  Stream #0:0 -> #0:0 (copy)
+  Stream #0:1 -> #0:1 (copy)
+Press [q] to stop, [?] for help
+size=       0kB time=00:00:00.00 bitrate=N/A speed=N/A    [in#0/mpegts @ 0x561c08286780] corrupt input packet in stream 0
+    Last message repeated 2 times
+[out#0/mpegts @ 0x561c082dd500] video:4237kB audio:138kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: 3.274912%
+size=    4518kB time=00:00:04.99 bitrate=7410.1kbits/s speed= 192x    
+[download] 100% of    4.41MiB in 00:00:06 at 742.42KiB/s
+[generic] Extracting URL: http://171.213.159.164:8886/udp/239.93.0.169:5140
+[generic] 239.93.0: Downloading webpage
+WARNING: [generic] Falling back on generic information extractor
+WARNING: [generic] URL could be a direct video link, returning it as such.
+[info] 239.93.0: Downloading 1 format(s): 0
+[download] Destination: /tmp/output_6177.ts
+WARNING: The video format is unknown. Trying to download as ts according to the filename
+[mpegts @ 0x5574ee801880] Packet corrupt (stream = 0, dts = 4697158105).
+[http @ 0x5574ee802040] Stream ends prematurely at 963312, should be 18446744073709551615
+Input #0, mpegts, from 'http://171.213.159.164:8886/udp/239.93.0.169:5140':
+  Duration: N/A, start: 52190.245611, bitrate: N/A
+  Program 1 
+    Metadata:
+      service_name    : 
+      service_provider: 
+  Stream #0:0[0x1011]: Video: h264 (High) ([27][0][0][0] / 0x001B), yuv420p(top first), 1920x1080 [SAR 1:1 DAR 16:9], 25 fps, 50 tbr, 90k tbn
+  Stream #0:1[0x1100]: Audio: aac (LC) ([15][0][0][0] / 0x000F), 48000 Hz, stereo, fltp, 253 kb/s
+Output #0, mpegts, to 'file:/tmp/output_6177.ts.part':
+  Metadata:
+    encoder         : Lavf60.16.100
+  Stream #0:0: Video: h264 (High) ([27][0][0][0] / 0x001B), yuv420p(top first), 1920x1080 [SAR 1:1 DAR 16:9], q=2-31, 25 fps, 50 tbr, 90k tbn
+  Stream #0:1: Audio: aac (LC) ([15][0][0][0] / 0x000F), 48000 Hz, stereo, fltp, 253 kb/s
+Stream mapping:
+  Stream #0:0 -> #0:0 (copy)
+  Stream #0:1 -> #0:1 (copy)
+Press [q] to stop, [?] for help
+size=       0kB time=00:00:00.01 bitrate=   0.0kbits/s speed=N/A    [in#0/mpegts @ 0x5574ee801780] corrupt input packet in stream 0
+    Last message repeated 1 times
+[in#0/mpegts @ 0x5574ee801780] Error during demuxing: Input/output error
+[in#0/mpegts @ 0x5574ee801780] Error retrieving a packet from demuxer: Input/output error
+[out#0/mpegts @ 0x5574ee858bc0] video:891kB audio:22kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: 3.110986%
+size=     941kB time=00:00:01.16 bitrate=6648.7kbits/s speed= 620x    
+[download] 100% of  941.47KiB in 00:00:02 at 468.83KiB/s
+[generic] Extracting URL: http://118.120.234.54:4022/udp/239.93.0.169:5140
+[generic] 239.93.0: Downloading webpage
+WARNING: [generic] Falling back on generic information extractor
+WARNING: [generic] URL could be a direct video link, returning it as such.
+[info] 239.93.0: Downloading 1 format(s): 0
+[download] Destination: /tmp/output_4214.ts
+WARNING: The video format is unknown. Trying to download as ts according to the filename
+[http @ 0x562f9575f040] Stream ends prematurely at 0, should be 18446744073709551615
+[in#0 @ 0x562f9575e780] Error opening input: Input/output error
+Error opening input file http://118.120.234.54:4022/udp/239.93.0.169:5140.
+Error opening input files: Input/output error
+
+
+ERROR: ffmpeg exited with code 251
+[generic] Extracting URL: http://222.212.223.77:8000/udp/239.93.0.169:5140
+[generic] 239.93.0: Downloading webpage
+WARNING: [generic] Falling back on generic information extractor
+WARNING: [generic] URL could be a direct video link, returning it as such.
+[info] 239.93.0: Downloading 1 format(s): 0
+[download] Destination: /tmp/output_29876.ts
+WARNING: The video format is unknown. Trying to download as ts according to the filename
+[h264 @ 0x55d3fe23af80] non-existing PPS 0 referenced
+    Last message repeated 1 times
+[h264 @ 0x55d3fe23af80] decode_slice_header error
+[h264 @ 0x55d3fe23af80] no frame!
+[h264 @ 0x55d3fe23af80] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55d3fe23af80] decode_slice_header error
+[h264 @ 0x55d3fe23af80] no frame!
+[h264 @ 0x55d3fe23af80] non-existing PPS 0 referenced
+[h264 @ 0x55d3fe23af80] decode_slice_header error
+[h264 @ 0x55d3fe23af80] no frame!
+[h264 @ 0x55d3fe23af80] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55d3fe23af80] decode_slice_header error
+[h264 @ 0x55d3fe23af80] no frame!
+[h264 @ 0x55d3fe23af80] non-existing PPS 0 referenced
+[h264 @ 0x55d3fe23af80] decode_slice_header error
+[h264 @ 0x55d3fe23af80] no frame!
+[h264 @ 0x55d3fe23af80] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55d3fe23af80] decode_slice_header error
+[h264 @ 0x55d3fe23af80] no frame!
+[h264 @ 0x55d3fe23af80] non-existing PPS 0 referenced
+[h264 @ 0x55d3fe23af80] decode_slice_header error
+[h264 @ 0x55d3fe23af80] no frame!
+[h264 @ 0x55d3fe23af80] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55d3fe23af80] decode_slice_header error
+[h264 @ 0x55d3fe23af80] no frame!
+[h264 @ 0x55d3fe23af80] non-existing PPS 0 referenced
+[h264 @ 0x55d3fe23af80] decode_slice_header error
+[h264 @ 0x55d3fe23af80] no frame!
+[h264 @ 0x55d3fe23af80] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55d3fe23af80] decode_slice_header error
+[h264 @ 0x55d3fe23af80] no frame!
+[h264 @ 0x55d3fe23af80] non-existing PPS 0 referenced
+[h264 @ 0x55d3fe23af80] decode_slice_header error
+[h264 @ 0x55d3fe23af80] no frame!
+[h264 @ 0x55d3fe23af80] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55d3fe23af80] decode_slice_header error
+[h264 @ 0x55d3fe23af80] no frame!
+[h264 @ 0x55d3fe23af80] non-existing PPS 0 referenced
+[h264 @ 0x55d3fe23af80] decode_slice_header error
+[h264 @ 0x55d3fe23af80] no frame!
+[h264 @ 0x55d3fe23af80] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55d3fe23af80] decode_slice_header error
+[h264 @ 0x55d3fe23af80] no frame!
+[h264 @ 0x55d3fe23af80] non-existing PPS 0 referenced
+[h264 @ 0x55d3fe23af80] decode_slice_header error
+[h264 @ 0x55d3fe23af80] no frame!
+[h264 @ 0x55d3fe23af80] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55d3fe23af80] decode_slice_header error
+[h264 @ 0x55d3fe23af80] no frame!
+[h264 @ 0x55d3fe23af80] non-existing PPS 0 referenced
+[h264 @ 0x55d3fe23af80] decode_slice_header error
+[h264 @ 0x55d3fe23af80] no frame!
+[h264 @ 0x55d3fe23af80] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55d3fe23af80] decode_slice_header error
+[h264 @ 0x55d3fe23af80] no frame!
+[h264 @ 0x55d3fe23af80] non-existing PPS 0 referenced
+[h264 @ 0x55d3fe23af80] decode_slice_header error
+[h264 @ 0x55d3fe23af80] no frame!
+[h264 @ 0x55d3fe23af80] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55d3fe23af80] decode_slice_header error
+[h264 @ 0x55d3fe23af80] no frame!
+[h264 @ 0x55d3fe23af80] non-existing PPS 0 referenced
+[h264 @ 0x55d3fe23af80] decode_slice_header error
+[h264 @ 0x55d3fe23af80] no frame!
+[mpegts @ 0x55d3fe232880] Packet corrupt (stream = 0, dts = 4697194105).
+[h264 @ 0x55d3fe23af80] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55d3fe23af80] decode_slice_header error
+[h264 @ 0x55d3fe23af80] no frame!
+[h264 @ 0x55d3fe23af80] non-existing PPS 0 referenced
+[h264 @ 0x55d3fe23af80] decode_slice_header error
+[h264 @ 0x55d3fe23af80] no frame!
+[h264 @ 0x55d3fe23af80] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55d3fe23af80] decode_slice_header error
+[h264 @ 0x55d3fe23af80] no frame!
+[h264 @ 0x55d3fe23af80] non-existing PPS 0 referenced
+[h264 @ 0x55d3fe23af80] decode_slice_header error
+[h264 @ 0x55d3fe23af80] no frame!
+[h264 @ 0x55d3fe23af80] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55d3fe23af80] decode_slice_header error
+[h264 @ 0x55d3fe23af80] no frame!
+[h264 @ 0x55d3fe23af80] non-existing PPS 0 referenced
+[h264 @ 0x55d3fe23af80] decode_slice_header error
+[h264 @ 0x55d3fe23af80] no frame!
+[h264 @ 0x55d3fe23af80] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55d3fe23af80] decode_slice_header error
+[h264 @ 0x55d3fe23af80] no frame!
+[h264 @ 0x55d3fe23af80] non-existing PPS 0 referenced
+[h264 @ 0x55d3fe23af80] decode_slice_header error
+[h264 @ 0x55d3fe23af80] no frame!
+[h264 @ 0x55d3fe23af80] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55d3fe23af80] decode_slice_header error
+[h264 @ 0x55d3fe23af80] no frame!
+[h264 @ 0x55d3fe23af80] non-existing PPS 0 referenced
+[h264 @ 0x55d3fe23af80] decode_slice_header error
+[h264 @ 0x55d3fe23af80] no frame!
+[h264 @ 0x55d3fe23af80] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55d3fe23af80] decode_slice_header error
+[h264 @ 0x55d3fe23af80] no frame!
+[h264 @ 0x55d3fe23af80] non-existing PPS 0 referenced
+[h264 @ 0x55d3fe23af80] decode_slice_header error
+[h264 @ 0x55d3fe23af80] no frame!
+[mpegts @ 0x55d3fe232880] Packet corrupt (stream = 0, dts = 4697258905).
+[h264 @ 0x55d3fe23af80] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55d3fe23af80] decode_slice_header error
+[h264 @ 0x55d3fe23af80] no frame!
+[h264 @ 0x55d3fe23af80] non-existing PPS 0 referenced
+[h264 @ 0x55d3fe23af80] decode_slice_header error
+[h264 @ 0x55d3fe23af80] no frame!
+[h264 @ 0x55d3fe23af80] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55d3fe23af80] decode_slice_header error
+[h264 @ 0x55d3fe23af80] no frame!
+[h264 @ 0x55d3fe23af80] non-existing PPS 0 referenced
+[h264 @ 0x55d3fe23af80] decode_slice_header error
+[h264 @ 0x55d3fe23af80] no frame!
+[h264 @ 0x55d3fe23af80] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55d3fe23af80] decode_slice_header error
+[h264 @ 0x55d3fe23af80] no frame!
+[h264 @ 0x55d3fe23af80] non-existing PPS 0 referenced
+[h264 @ 0x55d3fe23af80] decode_slice_header error
+[h264 @ 0x55d3fe23af80] no frame!
+[h264 @ 0x55d3fe23af80] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55d3fe23af80] decode_slice_header error
+[h264 @ 0x55d3fe23af80] no frame!
+[h264 @ 0x55d3fe23af80] non-existing PPS 0 referenced
+[h264 @ 0x55d3fe23af80] decode_slice_header error
+[h264 @ 0x55d3fe23af80] no frame!
+[h264 @ 0x55d3fe23af80] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55d3fe23af80] decode_slice_header error
+[h264 @ 0x55d3fe23af80] no frame!
+[h264 @ 0x55d3fe23af80] non-existing PPS 0 referenced
+[h264 @ 0x55d3fe23af80] decode_slice_header error
+[h264 @ 0x55d3fe23af80] no frame!
+[h264 @ 0x55d3fe23af80] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55d3fe23af80] decode_slice_header error
+[h264 @ 0x55d3fe23af80] no frame!
+[h264 @ 0x55d3fe23af80] non-existing PPS 0 referenced
+[h264 @ 0x55d3fe23af80] decode_slice_header error
+[h264 @ 0x55d3fe23af80] no frame!
+[h264 @ 0x55d3fe23af80] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55d3fe23af80] decode_slice_header error
+[h264 @ 0x55d3fe23af80] no frame!
+[h264 @ 0x55d3fe23af80] non-existing PPS 0 referenced
+[h264 @ 0x55d3fe23af80] decode_slice_header error
+[h264 @ 0x55d3fe23af80] no frame!
+[h264 @ 0x55d3fe23af80] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55d3fe23af80] decode_slice_header error
+[h264 @ 0x55d3fe23af80] no frame!
+[h264 @ 0x55d3fe23af80] non-existing PPS 0 referenced
+[h264 @ 0x55d3fe23af80] decode_slice_header error
+[h264 @ 0x55d3fe23af80] no frame!
+[h264 @ 0x55d3fe23af80] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55d3fe23af80] decode_slice_header error
+[h264 @ 0x55d3fe23af80] no frame!
+[h264 @ 0x55d3fe23af80] non-existing PPS 0 referenced
+[h264 @ 0x55d3fe23af80] decode_slice_header error
+[h264 @ 0x55d3fe23af80] no frame!
+[h264 @ 0x55d3fe23af80] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55d3fe23af80] decode_slice_header error
+[h264 @ 0x55d3fe23af80] no frame!
+[h264 @ 0x55d3fe23af80] non-existing PPS 0 referenced
+[h264 @ 0x55d3fe23af80] decode_slice_header error
+[h264 @ 0x55d3fe23af80] no frame!
+[h264 @ 0x55d3fe23af80] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55d3fe23af80] decode_slice_header error
+[h264 @ 0x55d3fe23af80] no frame!
+[h264 @ 0x55d3fe23af80] non-existing PPS 0 referenced
+[h264 @ 0x55d3fe23af80] decode_slice_header error
+[h264 @ 0x55d3fe23af80] no frame!
+[h264 @ 0x55d3fe23af80] non-existing PPS 0 referenced
+    Last message repeated 2 times
+[h264 @ 0x55d3fe23af80] decode_slice_header error
+[h264 @ 0x55d3fe23af80] no frame!
+[h264 @ 0x55d3fe23af80] non-existing PPS 0 referenced
+[h264 @ 0x55d3fe23af80] decode_slice_header error
+[h264 @ 0x55d3fe23af80] no frame!
+[h264 @ 0x55d3fe23af80] non-existing PPS 0 referenced
+    Last message repeated 1 times
+[h264 @ 0x55d3fe23af80] decode_slice_header error
+[h264 @ 0x55d3fe23af80] no frame!
+Input #0, mpegts, from 'http://222.212.223.77:8000/udp/239.93.0.169:5140':
+  Duration: N/A, start: 52190.605611, bitrate: N/A
+  Program 1 
+    Metadata:
+      service_name    : 
+      service_provider: 
+  Stream #0:0[0x1011]: Video: h264 (High) ([27][0][0][0] / 0x001B), yuv420p(top first), 1920x1080 [SAR 1:1 DAR 16:9], 25 fps, 50 tbr, 90k tbn
+  Stream #0:1[0x1100]: Audio: aac (LC) ([15][0][0][0] / 0x000F), 48000 Hz, stereo, fltp, 255 kb/s
+Output #0, mpegts, to 'file:/tmp/output_29876.ts.part':
+  Metadata:
+    encoder         : Lavf60.16.100
+  Stream #0:0: Video: h264 (High) ([27][0][0][0] / 0x001B), yuv420p(top first), 1920x1080 [SAR 1:1 DAR 16:9], q=2-31, 25 fps, 50 tbr, 90k tbn
+  Stream #0:1: Audio: aac (LC) ([15][0][0][0] / 0x000F), 48000 Hz, stereo, fltp, 255 kb/s
+Stream mapping:
+  Stream #0:0 -> #0:0 (copy)
+  Stream #0:1 -> #0:1 (copy)
+Press [q] to stop, [?] for help
+size=       0kB time=00:00:00.00 bitrate=   0.0kbits/s speed=N/A    [in#0/mpegts @ 0x55d3fe232780] corrupt input packet in stream 0
+    Last message repeated 3 times
+[out#0/mpegts @ 0x55d3fe2878c0] video:3358kB audio:141kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: 3.322247%
+size=    3615kB time=00:00:04.99 bitrate=5932.4kbits/s speed= 559x    
+[download] 100% of    3.53MiB in 00:00:05 at 619.28KiB/s
+[generic] Extracting URL: http://171.95.23.45:8000/udp/239.93.0.169:5140
+[generic] 239.93.0: Downloading webpage
+WARNING: [generic] Falling back on generic information extractor
+WARNING: [generic] URL could be a direct video link, returning it as such.
+[info] 239.93.0: Downloading 1 format(s): 0
+[download] Destination: /tmp/output_3171.ts
+WARNING: The video format is unknown. Trying to download as ts according to the filename
+[http @ 0x55ccb0359040] Stream ends prematurely at 0, should be 18446744073709551615
+[in#0 @ 0x55ccb0358780] Error opening input: Input/output error
+Error opening input file http://171.95.23.45:8000/udp/239.93.0.169:5140.
+Error opening input files: Input/output error
+
+
+ERROR: ffmpeg exited with code 251
+[generic] Extracting URL: http://171.94.106.65:5000/udp/239.93.0.169:5140
+[generic] 239.93.0: Downloading webpage
+WARNING: [generic] Falling back on generic information extractor
+WARNING: [generic] URL could be a direct video link, returning it as such.
+[info] 239.93.0: Downloading 1 format(s): 0
+[download] Destination: /tmp/output_8751.ts
+WARNING: The video format is unknown. Trying to download as ts according to the filename
+[http @ 0x5595e0689040] Stream ends prematurely at 0, should be 18446744073709551615
+[in#0 @ 0x5595e0688780] Error opening input: Input/output error
+Error opening input file http://171.94.106.65:5000/udp/239.93.0.169:5140.
+Error opening input files: Input/output error
+
+
+ERROR: ffmpeg exited with code 251
+[generic] Extracting URL: http://222.208.193.245:5000/udp/239.93.0.169:5140
+[generic] 239.93.0: Downloading webpage
+WARNING: [generic] Falling back on generic information extractor
+WARNING: [generic] URL could be a direct video link, returning it as such.
+[info] 239.93.0: Downloading 1 format(s): 0
+[download] Destination: /tmp/output_2637.ts
+WARNING: The video format is unknown. Trying to download as ts according to the filename
+[http @ 0x55b11ac5e040] Stream ends prematurely at 0, should be 18446744073709551615
+[in#0 @ 0x55b11ac5d780] Error opening input: Input/output error
+Error opening input file http://222.208.193.245:5000/udp/239.93.0.169:5140.
+Error opening input files: Input/output error
+
+
+ERROR: ffmpeg exited with code 251
