@@ -1,590 +1,483 @@
 #!/bin/bash
-set -e # 遇到错误时立即退出
-set -x # 调试模式，打印执行的命令 (生产环境请注释掉此行)
+set -eo pipefail # Exit on error, treat pipe failures as errors
 
-# --- 全局配置 ---
-# city_choice=(0) # 执行全部
-city_choice=(2 7 32) # 指定多个选项时使用
+# --- Configuration ---
+# API URLs
+FETCH_SOURCE_URL="http://www.foodieguide.com/iptvsearch/hoteliptv.php"
+FETCH_CHANNEL_LIST_URL="http://www.foodieguide.com/iptvsearch/allllist.php"
 
-# 定义城市参数
-# 格式：[索引]="城市英文名 流路径 Fofa查询字符串"
-# 注意：这里的流路径和Fofa查询字符串需要根据实际情况调整，以匹配foodieguide.com的搜索逻辑
+# Bark Notification Key (Replace with your actual key or use secrets for GitHub Actions)
+BARK_API_KEY="X7a24UtJyBYFHt5Fma7jpP"
+# BARK_SERVER_URL="https://api.day.app/${BARK_API_KEY}"
+BARK_SERVER_URL="https://api.day.app/${BARK_API_KEY}" # Example, use your own
+
+# Define 31 provinces/cities parameters
 declare -A cities
-cities=(
-    [1]="AnHui_telecom rtp/238.1.78.166:7200 'udpxy && country=\"CN\" && region=\"Anhui\" && org=\"Chinanet\" && protocol=\"http\"'"
-    [2]="BeiJing_unicom rtp/239.3.1.129:8008 'udpxy && country=\"CN\" && region=\"Beijing\" && org=\"China Unicom Beijing Province Network\" && protocol=\"http\"'"
-    [3]="ChongQing_telecom rtp/235.254.196.249:1268 'udpxy && country=\"CN\" && region=\"Chongqing\" && org=\"Chinanet\" && protocol=\"http\"'"
-    [4]="ChongQing_unicom udp/225.0.4.188:7980 'udpxy && country=\"CN\" && region=\"Chongqing\" && org=\"CHINA UNICOM China169 Backbone\" && protocol=\"http\"'"
-    [5]="FuJian_telecom rtp/239.61.3.4:9542 'udpxy && country=\"CN\" && region=\"Fujian\" && org=\"Chinanet\" && protocol=\"http\"'"
-    [6]="GanSu_telecom udp/239.255.30.250:8231 'udpxy && country=\"CN\" && region=\"Gansu\" && org=\"Chinanet\" && protocol=\"http\"'"
-    [7]="GuangDong_mobile udp/239.77.1.19:5146 'udpxy && country=\"CN\" && region=\"Guangdong\" && org=\"Chinanet\" && protocol=\"http\"'"
-    [8]="GuangDong_telecom udp/239.77.1.19:5146 'udpxy && country=\"CN\" && region=\"Guangdong\" && org=\"Chinanet\" && protocol=\"http\"'"
-    [9]="GuangDong_unicom hls/80/index.m3u8 'udpxy && country=\"CN\" && region=\"Guangdong\" && org=\"CHINA UNICOM China169 Backbone\" && protocol=\"http\"'"
-    [10]="GuangXi_telecom udp/239.81.0.107:4056 'udpxy && country=\"CN\" && region=\"Guangxi\" && org=\"Chinanet\" && protocol=\"http\"'"
-    [11]="HaiNan_telecom rtp/239.253.64.14:5140 'udpxy && country=\"CN\" && region=\"Hainan\" && org=\"Chinanet\" && protocol=\"http\"'"
-    [12]="HeBei_telecom rtp/239.254.200.45:8008 'udpxy && country=\"CN\" && region=\"Hebei\" && org=\"Chinanet\" && protocol=\"http\"'"
-    [13]="HeBei_unicom rtp/239.253.92.154:6011 'udpxy && country=\"CN\" && region=\"Hebei\" && org=\"CHINA UNICOM China169 Backbone\" && protocol=\"http\"'"
-    [14]="HeiLongJiang_telecom udp/229.58.190.14:5000 'udpxy && country=\"CN\" && region=\"HeiLongJiang\" && org=\"Chinanet\" && protocol=\"http\"'"
-    [15]="HeNan_mobile rtp/225.1.4.98:1127 'udpxy && country=\"CN\" && region=\"Henan\" && org=\"Chinanet\" && protocol=\"http\"'"
-    [16]="HeNan_mobile_2 rtp/239.16.20.21:10210 'udpxy && country=\"CN\" && region=\"Henan\" && org=\"Chinanet\" && protocol=\"http\"'"
-    [17]="HeNan_telecom rtp/239.16.20.21:10210 'udpxy && country=\"CN\" && region=\"Henan\" && org=\"Chinanet\" && protocol=\"http\"'"
-    [18]="HeNan_unicom rtp/225.1.4.98:1127 'udpxy && country=\"CN\" && region=\"Henan\" && org=\"CHINA UNICOM China169 Backbone\" && protocol=\"http\"'"
-    [19]="HuBei_telecom rtp/239.69.1.40:9880 'udpxy && country=\"CN\" && region=\"Hubei\" && org=\"Chinanet\" && protocol=\"http\"'"
-    [20]="HuNan_telecom udp/239.76.245.115:1234 'udpxy && country=\"CN\" && region=\"Hunan\" && org=\"Chinanet\" && protocol=\"http\"'"
-    [21]="JiangSu_telecom rtp/239.49.8.107:8000 'udpxy && country=\"CN\" && region=\"Jiangsu\" && org=\"Chinanet\" && protocol=\"http\"'"
-    [22]="JiangXi_telecom udp/239.252.220.63:5140 'udpxy && country=\"CN\" && region=\"Jiangxi\" && org=\"Chinanet\" && protocol=\"http\"'"
-    [23]="JiLin_telecom hls/1/index.m3u8 'udpxy && country=\"CN\" && region=\"Jilin\" && org=\"Chinanet\" && protocol=\"http\"'"
-    [24]="LiaoNing_unicom rtp/232.0.0.126:1234 'udpxy && country=\"CN\" && region=\"Liaoning\" && org=\"CHINA UNICOM China169 Backbone\" && protocol=\"http\"'"
-    [25]="NeiMengGu_telecom udp/239.29.0.2:5000 'udpxy && country=\"CN\" && region=\"NeiMengGu\" && org=\"Chinanet\" && protocol=\"http\"'"
-    [26]="QingHai_unicom udp/239.120.1.64:8332 'udpxy && country=\"CN\" && region=\"Qinghai\" && org=\"CHINA UNICOM China169 Backbone\" && protocol=\"http\"'"
-    [27]="ShanDong_unicom udp/239.253.254.77:8000 'udpxy && country=\"CN\" && region=\"Shandong\" && org=\"CHINA UNICOM China169 Backbone\" && protocol=\"http\"'"
-    [28]="ShangHai_telecom udp/239.45.3.209:5140 'udpxy && country=\"CN\" && region=\"Shanghai\" && org=\"Chinanet\" && protocol=\"http\"'"
-    [29]="ShaanXi_telecom rtp/239.112.205.59:5140 'udpxy && country=\"CN\" && region=\"Shaanxi\" && org=\"Chinanet\" && protocol=\"http\"'"
-    [30]="ShanXi_telecom udp/239.1.1.7:8007 'udpxy && country=\"CN\" && region=\"Shanxi\" && org=\"Chinanet\" && protocol=\"http\"'"
-    [31]="ShanXi_unicom rtp/226.0.2.235:9792 'udpxy && country=\"CN\" && region=\"Shanxi\" && org=\"CHINA UNICOM China169 Backbone\" && protocol=\"http\"'"
-    [32]="SiChuan_telecom udp/239.93.0.169:5140 'udpxy && country=\"CN\" && region=\"Sichuan\" && org=\"Chinanet\" && protocol=\"http\"'"
-    [33]="SiChuan_unicom udp/239.93.0.169:5140 'udpxy && country=\"CN\" && region=\"Sichuan\" && org=\"CHINA UNICOM China169 Backbone\" && protocol=\"http\"'"
-    [34]="TianJin_unicom udp/225.1.1.111:5002 'udpxy && country=\"CN\" && region=\"Tianjin\" && org=\"CHINA UNICOM China169 Backbone\" && protocol=\"http\"'"
-    [35]="XinJiang_telecom udp/238.125.3.12:5140 'udpxy && country=\"CN\" && region=\"Xinjiang\" && org=\"Chinanet\" && protocol=\"http\"'"
-    [36]="YunNan_telecom udp/239.200.200.178:8884 'udpxy && country=\"CN\" && region=\"Yunnan\" && org=\"Chinanet\" && protocol=\"http\"'"
-    [37]="ZheJiang_telecom udp/233.50.201.100:5140 'udpxy && country=\"CN\" && region=\"Zhejiang\" && org=\"Chinanet\" && protocol=\"http\"'"
-)
+cities["AnHui_mobile"]="%E5%AE%89%E5%BE%BD%E7%A7%BB%E5%8A%A8"
+cities["AnHui_unicom"]="%E5%AE%89%E5%BE%BD%E8%81%94%E9%80%9A"
+cities["AnHui_telecom"]="%E5%AE%89%E5%BE%BD%E7%94%B5%E4%BF%A1"
+cities["BeiJing_mobile"]="%E5%8C%97%E4%BA%AC%E7%A7%BB%E5%8A%A8"
+cities["BeiJing_unicom"]="%E5%8C%97%E4%BA%AC%E8%81%94%E9%80%9A"
+cities["BeiJing_telecom"]="%E5%8C%97%E4%BA%AC%E7%94%B5%E4%BF%A1"
+cities["ChongQing_mobile"]="%E9%87%8D%E5%BA%86%E7%A7%BB%E5%8A%A8"
+cities["ChongQing_unicom"]="%E9%87%8D%E5%BA%86%E8%81%94%E9%80%9A"
+cities["ChongQing_telecom"]="%E9%87%8D%E5%BA%86%E7%94%B5%E4%BF%A1"
+cities["FuJian_mobile"]="%E7%A6%8F%E5%BB%BA%E7%A7%BB%E5%8A%A8"
+cities["FuJian_unicom"]="%E7%A6%8F%E5%BB%BA%E8%81%94%E9%80%9A"
+cities["FuJian_telecom"]="%E7%A6%8F%E5%BB%BA%E7%94%B5%E4%BF%A1"
+cities["GanSu_mobile"]="%E7%94%98%E8%82%83%E7%A7%BB%E5%8A%A8"
+cities["GanSu_unicom"]="%E7%94%98%E8%82%83%E8%81%94%E9%80%9A"
+cities["GanSu_telecom"]="%E7%94%98%E8%82%83%E7%94%B5%E4%BF%A1"
+# cities["GuangDong_mobile"]="%E5%B9%BF%E4%B8%9C%E7%A7%BB%E5%8A%A8" # Example: commented out
+cities["GuangDong_unicom"]="%E5%B9%BF%E4%B8%9C%E8%81%94%E9%80%9A"
+cities["GuangDong_telecom"]="%E5%B9%BF%E4%B8%9C%E7%94%B5%E4%BF%A1"
+cities["GuangXi_mobile"]="%E5%B9%BF%E8%A5%BF%E7%A7%BB%E5%8A%A8"
+cities["GuangXi_unicom"]="%E5%B9%BF%E8%A5%BF%E8%81%94%E9%80%9A"
+cities["GuangXi_telecom"]="%E5%B9%BF%E8%A5%BF%E7%94%B5%E4%BF%A1"
+cities["GuangZhou_mobile"]="%E5%B9%BF%E5%B7%9E%E7%A7%BB%E5%8A%A8"
+cities["GuangZhou_unicom"]="%E5%B9%BF%E5%B7%9E%E8%81%94%E9%80%9A"
+cities["GuangZhou_telecom"]="%E5%B9%BF%E5%B7%9E%E7%94%B5%E4%BF%A1"
+cities["GuiZhou_mobile"]="%E8%B4%B5%E5%B7%9E%E7%A7%BB%E5%8A%A8"
+cities["GuiZhou_unicom"]="%E8%B4%B5%E5%B7%9E%E8%81%94%E9%80%9A"
+cities["GuiZhou_telecom"]="%E8%B4%B5%E5%B7%9E%E7%94%B5%E4%BF%A1"
+cities["HaiNan_mobile"]="%E6%B5%B7%E5%8D%97%E7%A7%BB%E5%8A%A8"
+cities["HaiNan_unicom"]="%E6%B5%B7%E5%8D%97%E8%81%94%E9%80%9A"
+cities["HaiNan_telecom"]="%E6%B5%B7%E5%8D%97%E7%94%B5%E4%BF%A1"
+cities["HeBei_mobile"]="%E6%B2%B3%E5%8C%97%E7%A7%BB%E5%8A%A8"
+cities["HeBei_unicom"]="%E6%B2%B3%E5%8C%97%E8%81%94%E9%80%9A"
+cities["HeBei_telecom"]="%E6%B2%B3%E5%8C%97%E7%94%B5%E4%BF%A1"
+# cities["HeNan_mobile"]="%E6%B2%B3%E5%8D%97%E7%A7%BB%E5%8A%A8"
+cities["HeNan_unicom"]="%E6%B2%B3%E5%8D%97%E8%81%94%E9%80%9A"
+cities["HeNan_telecom"]="%E6%B2%B3%E5%8D%97%E7%94%B5%E4%BF%A1"
+cities["HeiLongJiang"]="%E9%BB%91%E9%BE%99%E6%B1%9F"
+# cities["HuBei_mobile"]="%E6%B9%96%E5%8C%97%E7%A7%BB%E5%8A%A8"
+cities["HuBei_unicom"]="%E6%B9%96%E5%8C%97%E8%81%94%E9%80%9A"
+cities["HuBei_telecom"]="%E6%B9%96%E5%8C%97%E7%94%B5%E4%BF%A1"
+cities["HuNan_mobile"]="%E6%B9%96%E5%8D%97%E7%A7%BB%E5%8A%A8"
+cities["HuNan_unicom"]="%E6%B9%96%E5%8D%97%E8%81%94%E9%80%9A"
+cities["HuNan_telecom"]="%E6%B9%96%E5%8D%97%E7%94%B5%E4%BF%A1"
+cities["JiLin"]="%E5%90%89%E6%9E%97"
+cities["JiangSu_mobile"]="%E6%B1%9F%E8%8B%8F%E7%A7%BB%E5%8A%A8"
+cities["JiangSu_unicom"]="%E6%B1%9F%E8%8B%8F%E8%81%94%E9%80%9A"
+cities["JiangSu_telecom"]="%E6%B1%9F%E8%8B%8F%E7%94%B5%E4%BF%A1"
+cities["JiangXi_mobile"]="%E6%B1%9F%E8%A5%BF%E7%A7%BB%E5%8A%A8"
+cities["JiangXi_unicom"]="%E6%B1%9F%E8%A5%BF%E8%81%94%E9%80%9A"
+cities["JiangXi_telecom"]="%E6%B1%9F%E8%A5%BF%E7%94%B5%E4%BF%A1"
+cities["LiaoNing_mobile"]="%E8%BE%BD%E5%AE%81%E7%A7%BB%E5%8A%A8"
+cities["LiaoNing_unicom"]="%E8%BE%BD%E5%AE%81%E8%81%94%E9%80%9A"
+cities["LiaoNing_telecom"]="%E8%BE%BD%E5%AE%81%E7%94%B5%E4%BF%A1"
+cities["NeiMengGu"]="%E5%86%85%E8%92%99"
+cities["NingXia_mobile"]="%E5%AE%81%E5%A4%8F%E7%A7%BB%E5%8A%A8"
+cities["NingXia_unicom"]="%E5%AE%81%E5%A4%8F%E8%81%94%E9%80%9A"
+cities["NingXia_telecom"]="%E5%AE%81%E5%A4%8F%E7%94%B5%E4%BF%A1"
+# cities["QingHai_mobile"]="%E9%9D%92%E6%B5%B7%E7%A7%BB%E5%8A%A8"
+cities["QingHai_unicom"]="%E9%9D%92%E6%B5%B7%E8%81%94%E9%80%9A"
+# cities["QingHai_telecom"]="%E9%9D%92%E6%B5%B7%E7%94%B5%E4%BF%A1"
+cities["ShanDong_mobile"]="%E5%B1%B1%E4%B8%9C%E7%A7%BB%E5%8A%A8"
+cities["ShanDong_unicom"]="%E5%B1%B1%E4%B8%9C%E8%81%94%E9%80%9A"
+cities["ShanDong_telecom"]="%E5%B1%B1%E4%B8%9C%E7%94%B5%E4%BF%A1"
+cities["ShanXi_mobile"]="%E5%B1%B1%E8%A5%BF%E7%A7%BB%E5%8A%A8"
+cities["ShanXi_unicom"]="%E5%B1%B1%E8%A5%BF%E8%81%94%E9%80%9A"
+cities["ShanXi_telecom"]="%E5%B1%B1%E8%A5%BF%E7%94%B5%E4%BF%A1"
+cities["ShaanXi_mobile"]="%E9%99%95%E8%A5%BF%E7%A7%BB%E5%8A%A8"
+cities["ShaanXi_unicom"]="%E9%99%95%E8%A5%BF%E8%81%94%E9%80%9A"
+cities["ShaanXi_telecom"]="%E9%99%95%E8%A5%BF%E7%94%B5%E4%BF%A1"
+cities["ShangHai_mobile"]="%E4%B8%8A%E6%B5%B7%E7%A7%BB%E5%8A%A8"
+cities["ShangHai_unicom"]="%E4%B8%8A%E6%B5%B7%E8%81%94%E9%80%9A"
+cities["ShangHai_telecom"]="%E4%B8%8A%E6%B5%B7%E7%94%B5%E4%BF%A1"
+cities["SiChuan_mobile"]="%E5%9B%9B%E5%B7%9D%E7%A7%BB%E5%8A%A8"
+cities["SiChuan_unicom"]="%E5%9B%9B%E5%B7%9D%E8%81%94%E9%80%9A"
+cities["SiChuan_telecom"]="%E5%9B%9B%E5%B7%9D%E7%94%B5%E4%BF%A1"
+cities["TianJin_mobile"]="%E5%A4%A9%E6%B4%A5%E7%A7%BB%E5%8A%A8"
+cities["TianJin_unicom"]="%E5%A4%A9%E6%B4%A5%E8%81%94%E9%80%9A"
+cities["TianJin_telecom"]="%E5%A4%A9%E6%B4%A5%E7%94%B5%E4%BF%A1"
+cities["XiZang_mobile"]="%E8%A5%BF%E8%97%8F%E7%A7%BB%E5%8A%A8"
+cities["XiZang_unicom"]="%E8%A5%BF%E8%97%8F%E8%81%94%E9%80%9A"
+cities["XiZang_telecom"]="%E8%A5%BF%E8%97%8F%E7%94%B5%E4%BF%A1"
+cities["XinJiang_mobile"]="%E6%96%B0%E7%96%86%E7%A7%BB%E5%8A%A8"
+cities["XinJiang_unicom"]="%E6%96%B0%E7%96%86%E8%81%94%E9%80%9A"
+cities["XinJiang_telecom"]="%E6%96%B0%E7%96%86%E7%94%B5%E4%BF%A1"
+cities["YunNan_mobile"]="%E4%BA%91%E5%8D%97%E7%A7%BB%E5%8A%A8"
+cities["YunNan_unicom"]="%E4%BA%91%E5%8D%97%E8%81%94%E9%80%9A"
+cities["YunNan_telecom"]="%E4%BA%91%E5%8D%97%E7%94%B5%E4%BF%A1"
+cities["ZheJiang_mobile"]="%E6%B5%99%E6%B1%9F%E7%A7%BB%E5%8A%A8"
+cities["ZheJiang_unicom"]="%E6%B5%99%E6%B1%9F%E8%81%94%E9%80%9A"
+cities["ZheJiang_telecom"]="%E6%B5%99%E6%B1%9F%E7%94%B5%E4%BF%A1"
 
-# --- 文件和目录定义 ---
-IP_DIR="./ip"
-FOFA_SEARCH_RESULT_HTML="${IP_DIR}/fofa_search_result.html" # 统一临时文件名，并放在IP_DIR下
-IP_FILE_SUFFIX="_ip.txt"
-VALID_IP_FILE_SUFFIX="_validIP.txt"
-SPEED_TEST_LOG_SUFFIX="_speedtest.log"
-RESULT_IP_FILE_SUFFIX="_result.txt"
-DOMESTIC_CACHES_FILE="domestic_caches.txt"
-MSG_FILE="msg.txt"
+# --- Global Variables & Initialization ---
+TMP_DIR=$(mktemp -d)
+# Trap to ensure cleanup on exit, HUP, INT, QUIT, TERM
+trap 'echo "Cleaning up temporary directory: $TMP_DIR"; rm -rf -- "$TMP_DIR"; exit' EXIT HUP INT QUIT TERM
 
-# Fofa Cookie，可能需要定期更新。请确保此Cookie有效，否则Fofa数据将无法获取。
-FOFA_COOKIE="befor_router=; isRedirectLang=1; is_mobile=pc; baseShowChange=false; viewOneHundredData=false; __fcd=X2E8CZ9FXFR1NI0BADA621EF2EC2E8D7"
+FINAL_RUN_SUMMARY_FILE="multicast_run_summary.txt"
+MSG_FOR_BARK_FILE="${TMP_DIR}/bark_message_content.txt"
+SUCCESS_DETAILS_FOR_BARK="${TMP_DIR}/bark_success_details.txt"
 
-# foodieguide.com 相关 URL
-FOODIEGUIDE_HOTEL_IPTV_URL="http://www.foodieguide.com/iptvsearch/hoteliptv.php"
-FOODIEGUIDE_ALLLLIST_URL="http://www.foodieguide.com/iptvsearch/allllist.php"
+# Initialize/clear global logs and result arrays
+> "${FINAL_RUN_SUMMARY_FILE}"
+> "${MSG_FOR_BARK_FILE}"
+> "${SUCCESS_DETAILS_FOR_BARK}"
 
-# 全局日志文件（在脚本开始时清空一次，并在整个脚本运行期间累积）
-GLOBAL_SUMMARY_LOG="global_summary.log"
-GLOBAL_YT_DLP_LOG="global_yt_dlp.log"
-GLOBAL_CURL_LOG="global_curl.log"
+updated_cities_array=()
+failed_cities_array=()
 
-# --- 初始化全局状态变量 ---
-updated_cities=()
-failed_cities=()
-
-# --- 辅助函数 ---
-
-# 函数：URL 编码 (只定义一次)
+# --- Functions ---
 urlencode() {
-    local old_lang=$LANG
+    old_lang=$LANG
     LANG=C
-    local old_lc_collate=$LC_COLLATE
+    old_lc_collate=$LC_COLLATE
     LC_COLLATE=C
-
     local length="${#1}"
     for ((i = 0; i < length; i++)); do
         local c="${1:i:1}"
         case $c in
-        [a-zA-Z0-9.~_-]) printf "$c" ;;
-        *) printf '%%%02X' "'$c" ;;
+            [a-zA-Z0-9.~_-]) printf "$c" ;;
+            *) printf '%%%02X' "'$c" ;;
         esac
     done
-
     LANG=$old_lang
     LC_COLLATE=$old_lc_collate
 }
 
-# 函数：获取 Fofa IP 列表
-# 参数: $1 - 城市名, $2 - Fofa 查询 URL
-get_fofa_ips() {
-    local city_name=$1
-    local fofa_query_url=$2
-    local ip_output_file="${IP_DIR}/${city_name}${IP_FILE_SUFFIX}"
+log_message() {
+    echo "$(date '+%Y-%m-%d %H:%M:%S') - $1" | tee -a "${CURRENT_CITY_DETAIL_LOG}" "${FINAL_RUN_SUMMARY_FILE}"
+}
 
-    echo "=============== fofa查找 ${city_name} 当前可用ip =================" | tee -a "$GLOBAL_SUMMARY_LOG"
-    # 使用 -s 静默模式，-L 跟踪重定向
-    if ! curl -s -L -o "$FOFA_SEARCH_RESULT_HTML" "$fofa_query_url" -H "Cookie: ${FOFA_COOKIE}"; then
-        echo "错误：curl 无法获取 ${city_name} fofa数据。" | tee -a "$GLOBAL_SUMMARY_LOG"
-        return 1
+# --- Main Processing Loop ---
+for city_key in "${!cities[@]}"; do
+    NET_VALUE="${cities[$city_key]}"
+    # Output files for this city will be in the current directory, named like AnHui_Mobile_123.txt
+    # Intermediate files for this city will be in TMP_DIR
+    RESPONSE_FILE="${TMP_DIR}/${city_key}_response.txt"
+    UNIQUE_SEARCH_RESULTS_FILE="${TMP_DIR}/${city_key}_unique_searchresults.txt"
+    SPEED_TEST_LOG="${TMP_DIR}/${city_key}_speedtest.log"
+    BEST_URL_RESPONSE_FILE="${TMP_DIR}/${city_key}_besturl_response.txt"
+    YT_DLP_DETAIL_LOG="${TMP_DIR}/${city_key}_ytdlp_detail.log" # More specific name
+    CURL_DETAIL_LOG="${TMP_DIR}/${city_key}_curl_detail.log"   # More specific name
+    VALID_URL_LIST_FILE="${TMP_DIR}/${city_key}_validurlist.txt"
+    SORTED_VALID_URL_FILE="${TMP_DIR}/${city_key}_sorted_validurl.txt"
+    CURL_LIST_TEMP_FILE="${TMP_DIR}/${city_key}_curl_list_temp.txt"
+    YT_DLP_OUTPUT_TEMP_FILE="${TMP_DIR}/${city_key}_ytdlp_output_temp.txt"
+    SPEED_TEMP_LOG_FILE="${TMP_DIR}/${city_key}_speed_temp.log" # For awk conversion
+
+    CURRENT_CITY_DETAIL_LOG="${TMP_DIR}/${city_key}_processing_details.log"
+    > "${CURRENT_CITY_DETAIL_LOG}" # Clear log for current city processing details
+
+    log_message "==== 开始处理: ${city_key} ======"
+
+    # Clear or create per-iteration files
+    > "${RESPONSE_FILE}"
+    > "${SPEED_TEST_LOG}"
+    > "${YT_DLP_DETAIL_LOG}"
+    > "${CURL_DETAIL_LOG}"
+    > "${VALID_URL_LIST_FILE}"
+
+    # 1. 获取初始源列表
+    log_message "正在从 ${FETCH_SOURCE_URL} 获取 ${city_key} 的初始源..."
+    http_code=$(curl -s -o "${RESPONSE_FILE}" -w "%{http_code}" \
+        -X POST "${FETCH_SOURCE_URL}" \
+        -H "Accept-Language: en-CN,en;q=0.9,zh-CN;q=0.8,zh;q=0.7,en-GB;q=0.6,en-US;q=0.5" \
+        -d "search=${NET_VALUE}&Submit=+&names=Tom&city=HeZhou&url=Ca94122" \
+        --connect-timeout 10 \
+        --max-time 20)
+
+    if [[ "${http_code}" -ne 200 ]] || [[ ! -s "${RESPONSE_FILE}" ]]; then
+        log_message "错误: 获取 ${city_key} 初始数据失败 (HTTP: ${http_code}, 文件空: $([[ ! -s "${RESPONSE_FILE}" ]] && echo true || echo false)). 跳过."
+        failed_cities_array+=("${city_key}")
+        continue
     fi
 
-    if [[ ! -s "$FOFA_SEARCH_RESULT_HTML" ]]; then
-        echo "错误：Fofa 返回内容为空，无法获取 ${city_name} fofa数据。" | tee -a "$GLOBAL_SUMMARY_LOG"
-        return 1
+    # 2. 提取源地址并整理
+    awk 'BEGIN { RS = "<div class=\"result\">" ; FS = "</div>" } { if ($0 !~ /暂时失效/) { print "<div class=\"result\">" $0 "</div>" } }' "${RESPONSE_FILE}" > "${TMP_DIR}/filtered_results.html"
+    grep -oP '<b><img[^>]*>\K[^<]*' "${TMP_DIR}/filtered_results.html" | grep -v '盗链' | sed 's/ //g' | sort | uniq > "${UNIQUE_SEARCH_RESULTS_FILE}"
+    
+    log_message "提取到的唯一搜索结果:"
+    cat "${UNIQUE_SEARCH_RESULTS_FILE}" | tee -a "${CURRENT_CITY_DETAIL_LOG}"
+
+    # 3. 将在用地址加入测速列表
+    # Note: Existing files are expected to be in the format ${city_key}_*.txt in the current directory
+    ipinuse=$(grep -oPm1 'http://\K[\d.]+:\d+' "./${city_key}_"*.txt 2>/dev/null || true) # Ensure command doesn't fail script if no files
+    if [[ -n "${ipinuse}" ]]; then
+        log_message "现有IP: ${ipinuse} 已加入测速队列."
+        sed -i "1i${ipinuse}" "${UNIQUE_SEARCH_RESULTS_FILE}"
+    else
+        log_message "当前无 ${city_key} 在用IP，或查找失败。"
     fi
 
-    # 检查文件内容是否包含 errorPage
-    if grep -q "errorPage" "$FOFA_SEARCH_RESULT_HTML"; then
-        local error_message=$(grep -oP '<p class="error-text"[^>]*>.*?</p>' "$FOFA_SEARCH_RESULT_HTML" | sed -n 's/<[^>]*>//gp')
-        if [[ -z "$error_message" ]]; then
-            error_message="未知错误"
+    # 4. 筛选有效性并获取完整M3U8 (up to 10)
+    log_message "==== 有效地址提取与初步验证开始 ===="
+    search_results_count=$(wc -l < "${UNIQUE_SEARCH_RESULTS_FILE}" | xargs)
+    processed_count=0
+    log_message "========= ${city_key} === 初步验证日志 =========" >> "${CURL_DETAIL_LOG}"
+    
+    while IFS= read -r base_url_ip; do
+        [[ -z "$base_url_ip" ]] && continue # Skip empty lines
+        processed_count=$((processed_count + 1))
+        
+        current_valid_urls_count=$(wc -l < "${VALID_URL_LIST_FILE}" | xargs)
+        if [[ "${current_valid_urls_count}" -ge 10 ]]; then
+            log_message "有效M3U8列表 (${VALID_URL_LIST_FILE}) 已达到10行，停止初步验证。"
+            break
         fi
-        echo "错误：${city_name} fofa数据包含错误信息: ${error_message}" | tee -a "$GLOBAL_SUMMARY_LOG"
-        return 1
-    fi
 
-    grep -oE '[0-9]+\.[0-9]+\.[0-9]+\.[0-9]+:[0-9]+' "$FOFA_SEARCH_RESULT_HTML" | sort -u >"$ip_output_file"
-    
-    if [ ! -s "$ip_output_file" ]; then
-        echo "警告：未从 Fofa 页面提取到任何 IP 地址，请检查 Fofa Cookie 或查询条件。" | tee -a "$GLOBAL_SUMMARY_LOG"
-        return 1
-    fi
+        log_message "[${processed_count}/${search_results_count}]: 验证 ${base_url_ip}"
+        
+        temp_curl_list_path="${TMP_DIR}/${city_key}_${RANDOM}_curl.list" # Unique temp file
+        http_code_validate=$(curl -s -o "${temp_curl_list_path}" -w "%{http_code}" \
+            -X GET "${FETCH_CHANNEL_LIST_URL}" \
+            -G \
+            --data-urlencode "s=${base_url_ip}" \
+            --data-urlencode "y=y" \
+            --compressed \
+            --connect-timeout 8 \
+            --max-time 20)
+        
+        echo -e "[${processed_count}/${search_results_count}]: ${base_url_ip} curl response code ${http_code_validate}" >> "${CURL_DETAIL_LOG}"
+        cat "${temp_curl_list_path}" >> "${CURL_DETAIL_LOG}" # Append content for debugging
+        echo "" >> "${CURL_DETAIL_LOG}"
 
-    echo "ip提取完成。$ip_output_file" | tee -a "$GLOBAL_SUMMARY_LOG"
-    echo "-------------------------" | tee -a "$GLOBAL_SUMMARY_LOG"
-    cat "$ip_output_file" | tee -a "$GLOBAL_SUMMARY_LOG"
-    return 0
-}
+        if [[ "${http_code_validate}" -ne 200 ]]; then
+            log_message "验证 ${base_url_ip} 失败 (HTTP: ${http_code_validate})."
+            rm -f "${temp_curl_list_path}"
+            continue
+        fi
 
-# 函数：并发测试 IP 连通性 (使用 nc)
-# 参数: $1 - 原始 IP 文件, $2 - 有效 IP 输出文件
-test_ip_connectivity_concurrent() {
-    local ip_input_file=$1
-    local valid_ip_output_file=$2
-    local MAX_PROCS=20 # 设置最大并发数，可以根据系统性能调整
-
-    echo "============= 开始并发测试 IP 连通性 (nc) ===============" | tee -a "$GLOBAL_SUMMARY_LOG"
-    rm -f "$valid_ip_output_file" # 清空旧的有效 IP 文件
-
-    # 创建一个用于控制并发的管道
-    local fifo="/tmp/$$.fifo"
-    mkfifo "$fifo"
-    exec 3<>"$fifo"
-    rm -f "$fifo"
-
-    # 初始化管道中并发槽位数量
-    for ((i = 0; i < MAX_PROCS; i++)); do
-        echo
-    done >&3
-
-    # 并发处理每个IP
-    while IFS= read -r ip; do
-        read -u 3 # 从并发槽位中取出一个令牌
-        {
-            local tmp_ip="${ip//:/ }" # 提取 IP 和端口
-            local output=$(nc -w 1 -v -z $tmp_ip 2>&1)
-            if [[ "$output" == *"succeeded"* ]]; then
-                echo "$ip" >>"$valid_ip_output_file"
+        if grep -q '暂时失效' "${temp_curl_list_path}"; then
+            log_message "${base_url_ip} 标记为暂时失效."
+        else
+            # Extract the first full M3U8 URL associated with this base_url_ip
+            extracted_m3u8_url=$(grep -oP "\s\Khttps?://${base_url_ip}[^<]*" "${temp_curl_list_path}" 2>/dev/null | head -n 1)
+            if [[ -n "${extracted_m3u8_url}" ]]; then
+                log_message "${base_url_ip} 有效, 提取到M3U8: ${extracted_m3u8_url}"
+                echo "${extracted_m3u8_url}" >> "${VALID_URL_LIST_FILE}"
+            else
+                log_message "${base_url_ip} 未找到对应的M3U8链接."
             fi
-            echo >&3 # 完成后归还一个令牌
-        } &
-    done <"$ip_input_file"
-    wait # 等待所有后台进程完成
-    exec 3>&- # 关闭管道
+        fi
+        rm -f "${temp_curl_list_path}"
+        sleep 0.1 # Be nice to the server
+    done < "${UNIQUE_SEARCH_RESULTS_FILE}"
 
-    if [ ! -s "$valid_ip_output_file" ]; then
-        echo "当前无可用的 IP，请稍候重试。" | tee -a "$GLOBAL_SUMMARY_LOG"
-        return 1
+    if [[ ! -s "${VALID_URL_LIST_FILE}" ]]; then
+        log_message "错误: ${city_key} 未找到任何有效的M3U8链接进行测速. 跳过."
+        failed_cities_array+=("${city_key}")
+        continue
     fi
-    echo "连通性测试完成，有效 IP 数量: $(wc -l <"$valid_ip_output_file")" | tee -a "$GLOBAL_SUMMARY_LOG"
-    return 0
-}
 
-# 函数：获取 foodieguide.com 上的有效 URL
-# 参数: $1 - IP:Port, $2 - 临时输出文件
-get_valid_foodieguide_url() {
-    local ip_port=$1
-    local output_file=$2
-    local full_url="http://${ip_port}" # 假设allllist.php的s参数需要完整的IP:Port
+    # 5. 测试下载速度 (up to 5 successful)
+    log_message "==== M3U8链接整理完成, 开始测速 (${VALID_URL_LIST_FILE}) ===="
+    valid_m3u8_count=$(wc -l < "${VALID_URL_LIST_FILE}" | xargs)
+    tested_m3u8_count=0
+    log_message "========= ${city_key} === 详细测速日志 =========" >> "${YT_DLP_DETAIL_LOG}"
+
+    while IFS= read -r m3u8_url_to_test; do
+        [[ -z "$m3u8_url_to_test" ]] && continue
+        tested_m3u8_count=$((tested_m3u8_count + 1))
+
+        successful_speed_tests_count=$(grep -cv '测速失败' "${SPEED_TEST_LOG}" | xargs) # Count lines NOT containing '测速失败'
+        if [[ "${successful_speed_tests_count}" -ge 5 ]]; then
+            log_message "有效测速结果已达到5个，停止测速。"
+            break
+        fi
+        
+        log_message "[${tested_m3u8_count}/${valid_m3u8_count}]: 测速 ${m3u8_url_to_test}"
+        
+        # Clear temporary download files for yt-dlp for this specific URL
+        rm -f "${TMP_DIR}/output.ts" "${TMP_DIR}/new-archive.txt" "${YT_DLP_OUTPUT_TEMP_FILE}"
+
+        # Run yt-dlp with a timeout, save its output to YT_DLP_OUTPUT_TEMP_FILE and also to YT_DLP_DETAIL_LOG
+        timeout 40s yt-dlp --ignore-config --no-cache-dir \
+            --output "${TMP_DIR}/output.ts" \
+            --download-archive "${TMP_DIR}/new-archive.txt" \
+            --external-downloader ffmpeg --external-downloader-args "ffmpeg_i:-t 5" \
+            "${m3u8_url_to_test}" > "${YT_DLP_OUTPUT_TEMP_FILE}" 2>&1 || true # Allow timeout/error to not kill script here
+
+        cat "${YT_DLP_OUTPUT_TEMP_FILE}" >> "${YT_DLP_DETAIL_LOG}" # Append full output to detailed log
+        echo "" >> "${YT_DLP_DETAIL_LOG}"
+
+        if ! grep -qE "^\s?\[download\]\s+[0-9]+(\.[0-9]+)?%" "${YT_DLP_OUTPUT_TEMP_FILE}"; then
+            log_message "下载失败: ${m3u8_url_to_test} (无下载进度)"
+            echo "测速失败: ${m3u8_url_to_test}" >> "${SPEED_TEST_LOG}"
+        else
+            speed=$(grep -P "^\s?\[download\]\s+[0-9]+(\.[0-9]+)?%" "${YT_DLP_OUTPUT_TEMP_FILE}" | grep -oP 'at\s\K[0-9.]+.*(?:iB/s)?|ETA\s\K[0-9:]+$' | tail -n 1)
+            speedinfo=$(grep -P "^\s?\[download\]\s+[0-9]+(\.[0-9]+)?%" "${YT_DLP_OUTPUT_TEMP_FILE}" | tail -n 1)
+
+            if [[ -s "${TMP_DIR}/output.ts" ]] && [[ -n "${speed}" ]]; then
+                log_message "测速成功: ${speedinfo}"
+                echo "${speed} ${m3u8_url_to_test}" >> "${SPEED_TEST_LOG}"
+            else
+                log_message "测速失败 (文件小或无速度信息): ${m3u8_url_to_test}"
+                echo "测速失败: ${m3u8_url_to_test}" >> "${SPEED_TEST_LOG}"
+            fi
+        fi
+        # Clean up per-URL download files
+        rm -f "${TMP_DIR}/output.ts" "${TMP_DIR}/new-archive.txt" "${YT_DLP_OUTPUT_TEMP_FILE}"
+    done < "${VALID_URL_LIST_FILE}"
+
+    if ! grep -qv '测速失败' "${SPEED_TEST_LOG}"; then # Check if any line DOES NOT contain '测速失败'
+        log_message "错误: ${city_key} 没有找到有效的测速结果. 跳过."
+        failed_cities_array+=("${city_key}")
+        continue
+    fi
     
-    # 清空临时文件
-    : > "$output_file"
+    # 6. 排序并选择最优源
+    log_message "对 ${SPEED_TEST_LOG} 中的速度进行排序..."
+    grep -v '测速失败' "${SPEED_TEST_LOG}" > "${TMP_DIR}/valid_speeds.tmp"
 
-    curl -X GET "${FOODIEGUIDE_ALLLLIST_URL}" \
+    if grep -qE 'MiB/s|KiB/s' "${TMP_DIR}/valid_speeds.tmp"; then
+        log_message "检测到速度单位 (KiB/s, MiB/s)，转换为KiB/s并降序排列."
+        awk '{
+            if ($1 ~ /MiB\/s/) {
+                value = $1;
+                sub(/MiB\/s/, "", value);
+                printf "%.2f %s\n", value * 1024, $2; # Output KiB value and URL
+            } else if ($1 ~ /KiB\/s/) {
+                value = $1;
+                sub(/KiB\/s/, "", value);
+                printf "%.2f %s\n", value, $2; # Output KiB value and URL
+            } else { # Fallback for other formats, print as is, might not sort correctly
+                print $0
+            }
+        }' "${TMP_DIR}/valid_speeds.tmp" | sort -k1,1nr -k2,2 > "${SORTED_VALID_URL_FILE}"
+    else # Assuming lower is better (e.g. time in ETA hh:mm:ss format)
+        log_message "未检测到明确速度单位，按时间升序排列 (假设格式为 ETA hh:mm:ss)."
+         # Sort based on time: first field (ETA), then second (hh:mm:ss like)
+        sort -k1,1 -k2,2n "${TMP_DIR}/valid_speeds.tmp" > "${SORTED_VALID_URL_FILE}"
+    fi
+    
+    if [[ ! -s "${SORTED_VALID_URL_FILE}" ]]; then
+        log_message "错误: ${city_key} 排序后无有效源. 跳过."
+        failed_cities_array+=("${city_key}")
+        continue
+    fi
+
+    # Extract the host (IP:PORT) of the best URL
+    best_full_url=$(awk '{print $2}' "${SORTED_VALID_URL_FILE}" | head -n 1)
+    best_host_ip=$(echo "${best_full_url}" | sed -n 's|.*//\([^/]*\)/.*|\1|p')
+
+    if [[ -z "${best_host_ip}" ]]; then
+        log_message "错误: ${city_key} 无法从最优URL (${best_full_url}) 中提取主机IP. 跳过."
+        failed_cities_array+=("${city_key}")
+        continue
+    fi
+    log_message "========== 最优源域名/IP: ${best_host_ip} (来自: ${best_full_url}) =========="
+
+    # 7. 获取最优源的完整频道列表
+    log_message "正在从 ${FETCH_CHANNEL_LIST_URL} 获取 ${best_host_ip} 的完整频道列表..."
+    http_code_best=$(curl -s -o "${BEST_URL_RESPONSE_FILE}" -w "%{http_code}" \
+        -X GET "${FETCH_CHANNEL_LIST_URL}" \
         -G \
-        --data-urlencode "s=${full_url}" \
+        --data-urlencode "s=${best_host_ip}" \
         --data-urlencode "y=y" \
         --compressed \
-        --connect-timeout 5 \
-        --max-time 15 \
-        -o "$output_file" 2>>"$GLOBAL_CURL_LOG" # 将curl日志输出到全局日志
+        --connect-timeout 10 \
+        --max-time 30)
 
-    if grep -q '暂时失效' "$output_file"; then
-        echo "地址 ${ip_port} 暂时失效" | tee -a "$GLOBAL_SUMMARY_LOG"
-        return 1
-    else
-        echo "地址 ${ip_port} 有效" | tee -a "$GLOBAL_SUMMARY_LOG"
-        return 0
-    fi
-}
-
-# 函数：并发测试 IP 速度 (使用 yt-dlp)
-# 参数: $1 - 有效 IP 输入文件, $2 - 流路径, $3 - 城市名, $4 - 测速日志输出文件
-test_ip_speed_concurrent_yt_dlp() {
-    local valid_ip_input_file=$1
-    local stream_path=$2
-    local city_name=$3
-    local speed_log_file="${city_name}${SPEED_TEST_LOG_SUFFIX}" # 每个城市独立的测速日志文件
-    local MAX_PROCS=5 # 设置最大并发数，yt-dlp可能更耗资源，适当调低
-
-    echo "============= 检索到有效 IP, 开始并发测速 (yt-dlp) ===============" | tee -a "$GLOBAL_SUMMARY_LOG"
-    rm -f "$speed_log_file" # 清空旧的测速日志
-
-    local fifo="/tmp/$$.fifo.speed" # 使用不同的fifo名称
-    mkfifo "$fifo"
-    exec 4<>"$fifo" # 使用文件描述符4
-    rm -f "$fifo"
-
-    for ((i = 0; i < MAX_PROCS; i++)); do
-        echo
-    done >&4
-
-    local i=0
-    local linescount=$(wc -l <"$valid_ip_input_file")
-    
-    while IFS= read -r ip_port; do
-        read -u 4 # 从并发槽位中取出一个令牌
-        {
-            i=$((i + 1))
-            local full_stream_url="http://${ip_port}/${stream_path}"
-            local temp_output_ts="/tmp/output_${RANDOM}.ts" # 唯一的临时输出文件
-            local temp_yt_log="/tmp/yt_${RANDOM}.log" # 唯一的yt-dlp临时日志
-
-            echo "[第 ${i}/${linescount} 个]: ${ip_port}" | tee -a "$GLOBAL_SUMMARY_LOG"
-
-            # 运行 yt-dlp，捕获其所有输出
-            local output=$(timeout 40 yt-dlp --ignore-config --no-cache-dir --output "$temp_output_ts" \
-                            --download-archive /dev/null --external-downloader ffmpeg \
-                            --external-downloader-args "ffmpeg:-t 5" "${full_stream_url}" 2>&1)
-            
-            echo "${output}" >>"$GLOBAL_YT_DLP_LOG" # 追加到全局yt-dlp日志
-            echo "${output}" >"$temp_yt_log" # 保存到临时文件进行分析
-
-            # 检查下载是否成功（yt-dlp会输出下载进度百分比）
-            if ! grep -qE "^\s?\[download\]\s+[0-9]+%" "$temp_yt_log"; then
-                echo "下载失败: ${ip_port}" | tee -a "$GLOBAL_SUMMARY_LOG"
-                echo "下载失败: ${ip_port}" >>"$speed_log_file"
-            elif [ -s "$temp_output_ts" ]; then # 检查文件是否存在且大小合理
-                # 提取下载速度信息 (例如 "1.23MiB/s" 或 "456KiB/s")
-                local speed_line=$(grep -oP '\[download\]\s+\d+\.?\d*(MiB|KiB|B)/s' "$temp_yt_log" | tail -n 1)
-                local speed_value=$(echo "$speed_line" | grep -oP '\d+\.?\d*(MiB|KiB|B)/s' | head -n 1)
-
-                if [[ -n "$speed_value" ]]; then
-                    echo "连接质量: ${speed_line}" | tee -a "$GLOBAL_SUMMARY_LOG"
-                    echo "${ip_port} ${speed_value}" >>"$speed_log_file"
-                else
-                    echo "测速成功，但未提取到速度信息: ${ip_port}" | tee -a "$GLOBAL_SUMMARY_LOG"
-                    echo "${ip_port} 0B/s" >>"$speed_log_file" # 记录为0B/s
-                fi
-            else
-                echo "测速失败 (无输出文件): ${ip_port}" | tee -a "$GLOBAL_SUMMARY_LOG"
-                echo "测速失败: ${ip_port}" >>"$speed_log_file"
-            fi
-
-            # 清理本次测速的临时文件
-            rm -f "$temp_output_ts" "$temp_yt_log"
-            echo >&4 # 完成后归还一个令牌
-        } &
-    done <"$valid_ip_input_file"
-    wait # 等待所有后台进程完成
-    exec 4>&- # 关闭管道
-
-    if [ ! -s "$speed_log_file" ]; then
-        echo "警告：未生成任何测速结果。" | tee -a "$GLOBAL_SUMMARY_LOG"
-        return 1
-    fi
-    echo "测速完成。" | tee -a "$GLOBAL_SUMMARY_LOG"
-    return 0
-}
-
-# 函数：清理临时文件 (保留 _result.txt)
-cleanup_temp_files() {
-    rm -f "$FOFA_SEARCH_RESULT_HTML" "/tmp/$$.fifo" "/tmp/$$.fifo.speed"
-    # 清理所有城市相关的临时文件，但保留 _result.txt
-    for option in "${!cities[@]}"; do
-        IFS=' ' read -r city_name _ _ <<<"${cities[$option]}" # 修正IFS读取
-        rm -f "${IP_DIR}/${city_name}${IP_FILE_SUFFIX}" \
-              "${IP_DIR}/${city_name}${VALID_IP_FILE_SUFFIX}" \
-              "${city_name}${SPEED_TEST_LOG_SUFFIX}"
-              # 移除了对 ${IP_DIR}/${city_name}${RESULT_IP_FILE_SUFFIX} 的清理
-    done
-}
-
-# --- 主处理函数 ---
-# 参数: $1 - 城市名, $2 - 流路径, $3 - Fofa查询字符串
-process_city() {
-    local city_name=$1
-    local stream_path=$2
-    local fofa_query_string=$3
-
-    mkdir -p "${IP_DIR}" # 确保 IP 目录存在
-
-    local ip_list_file="${IP_DIR}/${city_name}${IP_FILE_SUFFIX}"
-    local valid_ip_connectivity_file="${IP_DIR}/${city_name}${VALID_IP_FILE_SUFFIX}"
-    local best_ip_result_file="${IP_DIR}/${city_name}${RESULT_IP_FILE_SUFFIX}"
-    local city_template_file="../multicastSource/${city_name}.txt"
-    local temp_foodieguide_response_file="${IP_DIR}/foodieguide_response_${city_name}.html" # 每个城市独立的临时文件
-
-    # 1. 获取 Fofa IP 列表
-    # 将 Fofa 查询字符串进行 base64 编码
-    local encoded_fofa_query=$(echo "$fofa_query_string" | tr -d "'" | base64 -w 0)
-    local fofa_url="https://en.fofa.info/result?qbase64=${encoded_fofa_query}"
-
-    if ! get_fofa_ips "$city_name" "$fofa_url"; then
-        failed_cities+=("$city_name")
-        return # 跳过当前城市
+    if [[ "${http_code_best}" -ne 200 ]] || [[ ! -s "${BEST_URL_RESPONSE_FILE}" ]]; then
+        log_message "错误: 获取 ${best_host_ip} 的频道列表失败 (HTTP: ${http_code_best}, 文件空: $([[ ! -s "${BEST_URL_RESPONSE_FILE}" ]] && echo true || echo false)). 跳过 ${city_key}."
+        failed_cities_array+=("${city_key}")
+        continue
     fi
 
-    # 2. 遍历 IP 地址并测试连通性 (并发)
-    if ! test_ip_connectivity_concurrent "$ip_list_file" "$valid_ip_connectivity_file"; then
-        failed_cities+=("$city_name")
-        return # 跳过当前城市
-    fi
+    # 8. 生成频道列表文件 (in current directory)
+    # Final output file will be in the current directory, e.g., ./AnHui_mobile_123.txt
+    TEMP_CITY_OUTPUT_FILE="${TMP_DIR}/${city_key}_temp_output.txt"
 
-    # 3. 将当前在用 IP 加入测速队列，防止被负更新
-    local existing_ip_in_template="$(grep -oPm 1 'http://\K[\d.]+:\d+' "$city_template_file" 2>/dev/null)"
-    if [[ -n "$existing_ip_in_template" ]]; then
-        if ! grep -q "$existing_ip_in_template" "$valid_ip_connectivity_file"; then
-            sed -i "1i${existing_ip_in_template}" "$valid_ip_connectivity_file"
-            echo "现有 IP: ${existing_ip_in_template} 已加入 ${valid_ip_connectivity_file} 测速队列。" | tee -a "$GLOBAL_SUMMARY_LOG"
-        else
-            echo "现有 IP: ${existing_ip_in_template} 已在测速队列中。" | tee -a "$GLOBAL_SUMMARY_LOG"
-        fi
-    else
-        echo "当前模板文件 ${city_template_file} 中未找到现有 IP，直接测试新 IP。" | tee -a "$GLOBAL_SUMMARY_LOG"
-    fi
-
-    # 4. 对提取的有效 IP 进行测速 (并发)
-    if ! test_ip_speed_concurrent_yt_dlp "$valid_ip_connectivity_file" "$stream_path" "$city_name"; then
-        failed_cities+=("$city_name")
-        return # 跳过当前城市
-    fi
-
-    # 5. 只取前 10 个有效的 IP 进行排序和保存
-    local city_speed_log_file="${city_name}${SPEED_TEST_LOG_SUFFIX}"
-    # 统一单位到 Bytes/s 进行排序，然后转换回 MiB/s 或 KiB/s 显示
-    awk '{
-        ip = $1; speed_str = $2;
-        gsub(/MiB\/s/, "", speed_str);
-        gsub(/KiB\/s/, "", speed_str);
-        gsub(/B\/s/, "", speed_str);
-
-        if ($2 ~ /MiB\/s/) {
-            speed_bytes = speed_str * 1048576;
-        } else if ($2 ~ /KiB\/s/) {
-            speed_bytes = speed_str * 1024;
-        } else {
-            speed_bytes = speed_str; # Assume B/s if no unit
-        }
-        print speed_bytes " " ip;
-    }' "$city_speed_log_file" | sort -nr | awk '{
-        ip = $2; speed_bytes = $1;
-        if (speed_bytes >= 1048576) {
-            speed_display = sprintf("%.2fMiB/s", speed_bytes / 1048576);
-        } else if (speed_bytes >= 1024) {
-            speed_display = sprintf("%.2fKiB/s", speed_bytes / 1024);
-        } else {
-            speed_display = sprintf("%dB/s", speed_bytes);
-        }
-        print ip " " speed_display;
-    }' | uniq | head -n 10 >"$best_ip_result_file"
-
-    echo "测速日志 ${city_speed_log_file} 内容:" | tee -a "$GLOBAL_SUMMARY_LOG"
-    cat "$city_speed_log_file" | tee -a "$GLOBAL_SUMMARY_LOG"
-    echo "最佳 IP 结果 ${best_ip_result_file} 内容:" | tee -a "$GLOBAL_SUMMARY_LOG"
-    cat "$best_ip_result_file" | tee -a "$GLOBAL_SUMMARY_LOG"
-
-    local best_ip_port=$(awk 'NR==1{print $1}' "$best_ip_result_file")
-    echo "最佳 IP: $best_ip_port" | tee -a "$GLOBAL_SUMMARY_LOG"
-
-    if [[ -z "$best_ip_port" ]]; then
-        echo "当前无有效 IP，跳过更新 ${city_name}。" | tee -a "$GLOBAL_SUMMARY_LOG"
-        failed_cities+=("$city_name")
-        return
-    fi
-
-    # 6. 更新模板文件和生成 M3U
-    # 确保 output 目录存在
-    mkdir -p "../output"
-    local output_file_pattern="../output/${city_name}_NUM.txt" # 最终输出文件模式
-    local current_output_file_temp="${city_name}_temp_output.txt" # 临时文件用于收集频道列表
-
-    # 获取 best_ip_port 对应的直播源列表
-    echo "${best_ip_port} 源列表获取中 " | tee -a "$GLOBAL_SUMMARY_LOG"
-    if ! get_valid_foodieguide_url "$best_ip_port" "$temp_foodieguide_response_file"; then
-        echo "错误：无法从 ${best_ip_port} 获取有效源列表，跳过 ${city_name}。" | tee -a "$GLOBAL_SUMMARY_LOG"
-        failed_cities+=("$city_name")
-        return
-    fi
-
-    # 提取频道名称和 m3u8 链接到临时文件
-    grep -oP '^\s*<div style="float: left;"[^>]*>\K[^<]*(?=</div>)|\s\Khttps?[^<]*' "$temp_foodieguide_response_file" |
+    grep -oP '^\s*<div style="float: left;"[^>]*>\K[^<]*(?=</div>)|\s\Khttps?[^<]*' "${BEST_URL_RESPONSE_FILE}" |
         awk '{
-        if ($0 ~ /http/) {
-            gsub(/ /, "", $0);
-            if (channel != "") {
-                print channel "," $0;
+            if ($0 ~ /^http/) { # If line starts with http (is a URL)
+                gsub(/[[:space:]]/, "", $0); # Remove all spaces from URL
+                if (channel_name != "") {
+                    print channel_name "," $0;
+                    channel_name = ""; # Reset channel name after printing
+                }
+            } else { # Line is a channel name
+                channel_name=$0;
             }
-        } else {
-            channel=$0;
-        }
-    }' >"$current_output_file_temp"
+        }' > "${TEMP_CITY_OUTPUT_FILE}"
 
-    # 检查临时输出文件是否有效
-    if [ ! -s "$current_output_file_temp" ]; then
-        echo "警告：未从 ${best_ip_port} 找到任何频道列表，跳过 ${city_name}。" | tee -a "$GLOBAL_SUMMARY_LOG"
-        failed_cities+=("$city_name")
-        rm -f "$current_output_file_temp" # 清理临时文件
-        return
+    if [[ ! -s "${TEMP_CITY_OUTPUT_FILE}" ]]; then
+        log_message "错误: ${city_key} 处理后未生成有效频道数据. 跳过."
+        failed_cities_array+=("${city_key}")
+        continue
     fi
-
-    # 清除旧的输出文件（如果有）
-    find "../output" -maxdepth 1 -type f -name "${city_name}_*.txt" -delete
-
-    # 添加头部并重命名最终文件
-    sed -i "1i ${city_name},#genre#" "$current_output_file_temp"
-    local line_count_output=$(($(wc -l < "$current_output_file_temp") - 1))
-    local final_output_file="${output_file_pattern//NUM/$line_count_output}"
-    mv "$current_output_file_temp" "$final_output_file"
-
-    echo "$final_output_file 已经更新完成" | tee -a "$GLOBAL_SUMMARY_LOG"
-
-    # 更新模板文件 (这里是更新 multicastSource 下的模板文件，而不是 output 目录下的)
-    # 假设模板文件中的 IP 地址是 http://IP:PORT/stream_path 格式
-    sed -Ei "s|(https?://)[^/:]*(:[0-9]+)?|\1$best_ip_port|g" "$city_template_file"
-    echo "$city_template_file 已更新！" | tee -a "$GLOBAL_SUMMARY_LOG"
-
-    bash ../rtp2m3u.sh "$final_output_file" # 假设 rtp2m3u.sh 存在且功能正常，处理的是 output 文件
-    echo "${city_name}_${line_count_output}.m3u 已经更新完成 " | tee -a "$GLOBAL_SUMMARY_LOG"
-
-    # 将更新后的模板内容追加到 domestic_caches.txt
-    cat "$city_template_file" >>"$DOMESTIC_CACHES_FILE"
-    updated_cities+=("$city_name")
-    printf "%27s: %s\n" "${city_name}" "${best_ip_port}" >> "$MSG_FILE"
-
-    echo "==== ${city_name} 处理完成 ====" | tee -a "$GLOBAL_SUMMARY_LOG"
-    rm -f "$temp_foodieguide_response_file" # 清理当前城市的foodieguide响应临时文件
-}
-
-# --- 主执行流程 ---
-
-# 初始化全局日志文件和消息文件
-> "$GLOBAL_SUMMARY_LOG"
-> "$GLOBAL_YT_DLP_LOG"
-> "$GLOBAL_CURL_LOG"
-> "$DOMESTIC_CACHES_FILE" # 每次运行清空，确保只包含本次更新的有效数据
-> "$MSG_FILE"
-
-# 确保 IP 目录存在
-mkdir -p "${IP_DIR}"
-
-# 处理选项
-if [ ${#city_choice[@]} -eq 1 ] && [ ${city_choice[0]} -eq 0 ]; then
-    # 如果选择0，处理全部城市
-    for option_index in "${!cities[@]}"; do
-        IFS=' ' read -r city_name stream_path fofa_query_string <<<"${cities[$option_index]}"
-        process_city "$city_name" "$stream_path" "$fofa_query_string"
-    done
-else
-    # 处理指定的多个城市
-    for option_index in "${city_choice[@]}"; do
-        if [[ -n "${cities[$option_index]}" ]]; then
-            IFS=' ' read -r city_name stream_path fofa_query_string <<<"${cities[$option_index]}"
-            process_city "$city_name" "$stream_path" "$fofa_query_string"
-        else
-            echo "警告：选择无法匹配：请检查输入 $option_index。" | tee -a "$GLOBAL_SUMMARY_LOG"
-        fi
-    done
-fi
-
-# domestic.txt 频道处理
-echo "============= 开始处理 domestic.txt 频道列表 =============" | tee -a "$GLOBAL_SUMMARY_LOG"
-# 只有当 domestic_caches.txt 包含有效 http 链接时才更新 domestic.txt
-if grep -q "http" "$DOMESTIC_CACHES_FILE" && [ -s "$DOMESTIC_CACHES_FILE" ]; then
-    # 确保文件更新了以后，复制一个用来共享
-    # 假设 ../multicastSource/BeiJing_unicom_145.m3u 是一个有效的 M3U 文件
-    cat ../multicastSource/BeiJing_unicom_145.m3u > ../rtp.m3u 2>/dev/null || echo "警告: 无法复制 BeiJing_unicom_145.m3u 到 rtp.m3u" | tee -a "$GLOBAL_SUMMARY_LOG"
-
-    # 对 domestic_caches.txt 进行处理，生成最终的 domestic.txt
-    cat "$DOMESTIC_CACHES_FILE" > domestic.txt
-    # 过滤和格式化
-    grep -vP '购|購物|单音轨|画中画|购物|测试|精选|#genre#|https?-' domestic.txt | \
-    sed 's/CCTV\([^-]\)/CCTV-\1/g' | \
-    sed -E 's/[[:space:]]*(高清|HD|\[高清\]|\[超清\]|\[HDR\])//g' | \
-    awk -F, '!seen[$1]++' | sort -t, -k1,1 -V >tmp.list
-
-    # 异常处理
-    sed -i '/＋/d; /CCTV-4 中文国际 欧洲/d; /CCTV-4 中文国际 美洲/d; /CCTV-4欧洲/d; /CCTV-4美洲/d; /CCTV-16 奥林匹克/d' tmp.list
-
-    # 确保所有分类都追加到 output.list
-    echo '中央电视台,#genre#' > output.list
-    grep 'CCTV' tmp.list >> output.list
-
-    echo '卫视频道,#genre#' >> output.list
-    grep '卫视' tmp.list | sort -t, -k1,1 >> output.list
-
-    echo '香港,#genre#' >> output.list
-    grep -iE '凤凰|星空|channel-?v' tmp.list >> output.list
-    echo '香港卫视,http://zhibo.hkstv.tv/livestream/mutfysrq/playlist.m3u8' >> output.list
-
-    # /gangaotai 目前抓取的数据质量太差，还需要调整
-    # echo '港澳台,#genre#' >> output.list
-    # grep -v '#genre#' ../output/hongkong_gat_*.txt >> output.list
-    # grep -v '#genre#' ../output/taiwan_gat_*.txt >> output.list
-    # grep -v '#genre#' ../output/macau_gat_*.txt >> output.list
-
-    echo 'theTvApp,#genre#' >> output.list
-    cat '../thetvapp/thetvapplist.txt' >> output.list
-
-    echo 'moveOnJoy,#genre#' >> output.list
-    cat '../MoveOnJoy.txt' >> output.list
-
-    echo '其他频道,#genre#' >> output.list
-    grep -iEv 'CCTV|卫视|凤凰|星空|channel-?v|动画|动漫|少儿|儿童|卡通|炫动|baby|disney|nick|boomerang|cartoon|discovery-?family|[^党员]教育|课堂|空中|学习|学堂|中教|科教' tmp.list >> output.list
-
-    echo '教育,#genre#' >> output.list
-    grep -iE '[^党员]教育|课堂|空中|学习|学堂|中教|科教' tmp.list | sort -V >> output.list
-
-    echo '动画,#genre#' >> output.list
-    grep -iE '动画|动漫|少儿|儿童|卡通|炫动|baby|disney|nick|boomerang|cartoon|discovery-?family' tmp.list | sort -V >> output.list
-
-    mv output.list domestic.txt
     
-    # 生成 domestic.m3u
-    echo '#EXTM3U' > domestic.m3u # 确保 domestic.m3u 从 #EXTM3U 开始
-    grep -vE '^#EXTM3U$' ../4gtv.txt >> domestic.m3u
-    grep -vE '^#EXTM3U$' domestic.txt >> domestic.m3u # 将处理后的 domestic.txt 内容也加入 m3u
-    echo "domestic.txt 和 domestic.m3u 已更新。" | tee -a "$GLOBAL_SUMMARY_LOG"
+    # Add header and count lines
+    final_channel_count=$(wc -l < "${TEMP_CITY_OUTPUT_FILE}" | xargs)
+    FINAL_OUTPUT_FILE_PATH="./${city_key}_${final_channel_count}.txt" # Saved in current dir
+
+    {
+        echo "${city_key},#genre#"
+        cat "${TEMP_CITY_OUTPUT_FILE}"
+    } > "${FINAL_OUTPUT_FILE_PATH}"
+
+    log_message "${FINAL_OUTPUT_FILE_PATH} 已更新完成 (${final_channel_count}个频道)."
+    updated_cities_array+=("${city_key}")
+    printf "%-30s: %s\n" "${city_key}" "${best_host_ip}" >> "${SUCCESS_DETAILS_FOR_BARK}"
+
+
+    # Call external script if it exists and is executable
+    if [[ -x "../rtp2m3u.sh" ]]; then
+        log_message "调用 ../rtp2m3u.sh 处理 ${FINAL_OUTPUT_FILE_PATH}"
+        "../rtp2m3u.sh" "${FINAL_OUTPUT_FILE_PATH}"
+        log_message "${city_key}_${final_channel_count}.m3u (由rtp2m3u.sh生成) 应已更新完成."
+    else
+        log_message "警告: ../rtp2m3u.sh 不存在或不可执行。"
+    fi
+    
+    log_message "==== ${city_key} 处理完成 ===="
+
+done # End of main city loop
+
+# --- Final Summary and Notification ---
+echo "------------------------------------------------------" | tee -a "${FINAL_RUN_SUMMARY_FILE}"
+echo "脚本执行完毕." | tee -a "${FINAL_RUN_SUMMARY_FILE}"
+echo "成功更新的城市列表 (${#updated_cities_array[@]}个): ${updated_cities_array[*]}" | tee -a "${FINAL_RUN_SUMMARY_FILE}"
+echo "未能更新的城市列表 (${#failed_cities_array[@]}个): ${failed_cities_array[*]}" | tee -a "${FINAL_RUN_SUMMARY_FILE}"
+
+# Prepare Bark message content
+{
+    echo "📺 IPTV源更新报告"
+    echo "更新时间: $(TZ='Asia/Shanghai' date +'%Y/%m/%d %H:%M:%S')"
+    echo ""
+    echo "✅ ${#updated_cities_array[@]}个省市直播源已更新:"
+    if [[ -s "${SUCCESS_DETAILS_FOR_BARK}" ]]; then
+        cat "${SUCCESS_DETAILS_FOR_BARK}"
+    else
+        echo "  (无详细成功列表)"
+    fi
+    echo ""
+    if [[ "${#failed_cities_array[@]}" -gt 0 ]]; then
+        echo "❌ ${#failed_cities_array[@]}个省市数据未更新:"
+        printf "  %s\n" "${failed_cities_array[@]}"
+    else
+        echo "🎉 所有已配置城市均已成功更新！"
+    fi
+} > "${MSG_FOR_BARK_FILE}"
+
+# Send Bark notification
+if [[ -n "${BARK_API_KEY}" ]] && [[ "${BARK_API_KEY}" != "YOUR_BARK_KEY_HERE" ]]; then
+    log_message "正在发送Bark通知..."
+    bark_title_encoded=$(urlencode "IPTV源更新完成")
+    bark_body_encoded=$(urlencode "$(cat "${MSG_FOR_BARK_FILE}")")
+    
+    bark_full_url="${BARK_SERVER_URL}/${bark_title_encoded}/${bark_body_encoded}?isArchive=1&group=IPTVUpdates"
+    
+    # Using -L to follow redirects, common with notification services
+    curl_response_code=$(curl -s -L -o "${TMP_DIR}/bark_response.txt" -w "%{http_code}" "${bark_full_url}")
+    if [[ "${curl_response_code}" -eq 200 ]]; then
+        log_message "Bark通知发送成功."
+    else
+        log_message "错误: Bark通知发送失败 (HTTP: ${curl_response_code}). 响应内容:"
+        cat "${TMP_DIR}/bark_response.txt" | tee -a "${FINAL_RUN_SUMMARY_FILE}"
+    fi
 else
-    echo "警告：${DOMESTIC_CACHES_FILE} 无有效内容，不执行 domestic.txt 和 domestic.m3u 更新。" | tee -a "$GLOBAL_SUMMARY_LOG"
-    sed -i '1i 无有效文件，不执行更新！' "$MSG_FILE" # 写入消息文件
+    log_message "未配置有效的Bark API Key，跳过通知。"
 fi
 
-rm -f "$DOMESTIC_CACHES_FILE" tmp.list output.list # 清理 domestic_caches.txt, tmp.list, output.list
+log_message "脚本结束. 临时文件目录 ${TMP_DIR} 将被自动清理."
+# Trap will clean TMP_DIR on exit.
+# rm -f "${MSG_FOR_BARK_FILE}" # This is inside TMP_DIR, so trap will get it.
+# rm -f "${SUCCESS_DETAILS_FOR_BARK}" # Also in TMP_DIR.
 
-# --- Bark 通知 ---
-echo "============= 发送 Bark 通知 =============" | tee -a "$GLOBAL_SUMMARY_LOG"
-# 消息头部
-sed -i "1i\\
-=========== 国内直播源 ===========\\
-更新时间:$(TZ='Asia/Shanghai' date +%Y/%m/%d/%H:%M:%S)\\
-" "$MSG_FILE"
-
-# 更新成功的城市列表
-printf "\n%s个省市数据已更新：\n" "${#updated_cities[@]}" >> "$MSG_FILE"
-if [ ${#updated_cities[@]} -gt 0 ]; then
-    printf " %s \n" "${updated_cities[@]}" | paste -sd ' | ' - >> "$MSG_FILE"
-else
-    echo " 无" >> "$MSG_FILE"
-fi
-
-# 更新失败的城市列表
-printf "\n%s个省市数据未更新: \n" "${#failed_cities[@]}" >> "$MSG_FILE"
-if [ ${#failed_cities[@]} -gt 0 ]; then
-    printf " %s \n" "${failed_cities[@]}" | paste -sd ' | ' - >> "$MSG_FILE"
-else
-    echo " 无" >> "$MSG_FILE"
-fi
-
-msg_urlencode=$(urlencode "$(cat "$MSG_FILE")")
-# 使用 || true 避免 curl 失败导致脚本退出，同时打印错误信息
-curl -s "https://api.day.app/X7a24UtJyBYFHt5Fma7jpP/github_actions/${msg_urlencode}?isArchive=1" || echo "错误: Bark 通知发送失败。" | tee -a "$GLOBAL_SUMMARY_LOG"
-
-rm -f "$MSG_FILE" # 清理最终消息文件
-
-echo "脚本执行完毕。" | tee -a "$GLOBAL_SUMMARY_LOG"
-cleanup_temp_files # 确保所有临时文件都被清理
+exit 0
