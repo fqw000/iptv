@@ -414,6 +414,7 @@ if grep -q "http" "$DOMESTIC_CACHES_FILE" && [ -s "$DOMESTIC_CACHES_FILE" ]; the
     echo '香港,#genre#' >> output.list
     grep -iE '凤凰|星空|channel-?v' tmp.list >> output.list
     echo '香港卫视,http://zhibo.hkstv.tv/livestream/mutfysrq/playlist.m3u8' >> output.list
+    echo '星光影视',http://ali.hlspull.yximgs.com/live/zxcvbnm9852.flv' >> output.list
 
     # /gangaotai 目前抓取的数据质量太差，还需要调整
     # echo '港澳台,#genre#' >> output.list
