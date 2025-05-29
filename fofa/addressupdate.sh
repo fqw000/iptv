@@ -67,14 +67,14 @@ updated_cities=()
 
 # 函数：URL 编码
 urlencode() {
-    local old_lang=$LANG
+     old_lang=$LANG
     LANG=C
-    local old_lc_collate=$LC_COLLATE
+     old_lc_collate=$LC_COLLATE
     LC_COLLATE=C
 
-    local length="${#1}"
+     length="${#1}"
     for ((i = 0; i < length; i++)); do
-        local c="${1:i:1}"
+         c="${1:i:1}"
         case $c in
         [a-zA-Z0-9.~_-]) printf "$c" ;;
         *) printf '%%%02X' "'$c" ;;
@@ -88,10 +88,10 @@ urlencode() {
 # 函数：获取 Fofa IP 列表
 # 参数: $1 - 城市名, $2 - Fofa 查询 URL
 get_fofa_ips() {
-    local city=$1
-    local url_fofa=$2
-    local ipfile="${IP_DIR}/${city}${IP_FILE_SUFFIX}"
-    local fofa_html="${IP_DIR}/${FOFA_SEARCH_RESULT_HTML}" # 将 HTML 放在 IP_DIR 下
+     city=$1
+     url_fofa=$2
+     ipfile="${IP_DIR}/${city}${IP_FILE_SUFFIX}"
+     fofa_html="${IP_DIR}/${FOFA_SEARCH_RESULT_HTML}" # 将 HTML 放在 IP_DIR 下
 
     echo "=============== fofa查找 ${city} 当前可用ip ================="
     # 使用 -s 静默模式，-L 跟踪重定向
@@ -108,7 +108,7 @@ get_fofa_ips() {
     # 检查文件内容是否包含 errorPage
     if grep -q "errorPage" "$fofa_html"; then
         # 尝试提取更具体的错误信息，如果存在
-        local error_message=$(grep -oP '<p class="error-text"[^>]*>.*?</p>' "$fofa_html" | sed -n 's/<[^>]*>//gp')
+         error_message=$(grep -oP '<p class="error-text"[^>]*>.*?</p>' "$fofa_html" | sed -n 's/<[^>]*>//gp')
         if [[ -z "$error_message" ]]; then
             error_message="未知错误"
         fi
@@ -135,15 +135,15 @@ get_fofa_ips() {
 # 函数：并发测试 IP 连通性 (使用 nc)
 # 参数: $1 - 原始 IP 文件, $2 - 有效 IP 输出文件
 test_ip_connectivity_concurrent() {
-    local ip_input_file=$1
-    local valid_ip_output_file=$2
-    local MAX_PROCS=20 # 设置最大并发数，可以根据系统性能调整
+     ip_input_file=$1
+     valid_ip_output_file=$2
+     MAX_PROCS=20 # 设置最大并发数，可以根据系统性能调整
 
     echo "============= 开始并发测试 IP 连通性 (nc) ==============="
     rm -f "$valid_ip_output_file" # 清空旧的有效 IP 文件
 
     # 创建一个用于控制并发的管道
-    local fifo="/tmp/$$.fifo"
+     fifo="/tmp/$$.fifo"
     mkfifo "$fifo"
     exec 3<>"$fifo"
     rm -f "$fifo"
@@ -157,9 +157,9 @@ test_ip_connectivity_concurrent() {
     while IFS= read -r ip; do
         read -u 3 # 从并发槽位中取出一个令牌
         {
-            local tmp_ip="${ip//:/ }" # 提取 IP 和端口
+             tmp_ip="${ip//:/ }" # 提取 IP 和端口
             # 使用nc检测连通性，超时1秒
-            local output=$(nc -w 1 -v -z $tmp_ip 2>&1)
+             output=$(nc -w 1 -v -z $tmp_ip 2>&1)
             if [[ "$output" == *"succeeded"* ]]; then
                 echo "$ip" >>"$valid_ip_output_file"
             fi
@@ -180,17 +180,17 @@ test_ip_connectivity_concurrent() {
 # 函数：并发测试 IP 速度 (使用 curl)
 # 参数: $1 - 有效 IP 输入文件, $2 - 流路径, $3 - 城市名, $4 - 测速日志输出文件
 test_ip_speed_concurrent() {
-    local valid_ip_input_file=$1
-    local stream_path=$2
-    local city=$3
-    local speed_log_file=$4
-    local MAX_PROCS=10 # 设置最大并发数，可以根据系统性能调整
+     valid_ip_input_file=$1
+     stream_path=$2
+     city=$3
+     speed_log_file=$4
+     MAX_PROCS=10 # 设置最大并发数，可以根据系统性能调整
 
     echo "============= 检索到有效 IP, 开始并发测速 (curl) ==============="
     rm -f "$speed_log_file" # 清空旧的测速日志
 
     # 创建一个用于控制并发的管道
-    local fifo="/tmp/$$.fifo"
+     fifo="/tmp/$$.fifo"
     mkfifo "$fifo"
     exec 3<>"$fifo"
     rm -f "$fifo"
@@ -200,19 +200,19 @@ test_ip_speed_concurrent() {
         echo
     done >&3
 
-    local i=0
-    local linescount=$(wc -l <"$valid_ip_input_file")
+     i=0
+     linescount=$(wc -l <"$valid_ip_input_file")
     
     # 并发处理每个IP
     while IFS= read -r ip; do
         read -u 3 # 从并发槽位中取出一个令牌
         {
             i=$((i + 1))
-            local url="http://$ip/$stream_path"
+             url="http://$ip/$stream_path"
             # 使用 curl 的 --write-out 选项获取下载速度，更可靠
             # %{speed_download} Bytes/second
-            local speed_bytes=$(curl -s -o /dev/null --connect-timeout 3 --max-time 10 -w "%{speed_download}" "$url")
-            local speed_display=""
+             speed_bytes=$(curl -s -o /dev/null --connect-timeout 3 --max-time 10 -w "%{speed_download}" "$url")
+             speed_display=""
 
             if [[ -z "$speed_bytes" || "$speed_bytes" == "0" ]]; then
                 speed_display="0B/s"
@@ -257,17 +257,17 @@ cleanup_temp_files() {
 # --- 主处理函数 ---
 # 参数: $1 - 城市名, $2 - 流路径, $3 - 频道关键词, $4 - Fofa 查询 URL
 process_city() {
-    local city=$1
-    local stream=$2
-    local channel_key=$3 # 未在脚本中使用，但保留以便未来扩展
-    local url_fofa=$4
+     city=$1
+     stream=$2
+     channel_key=$3 # 未在脚本中使用，但保留以便未来扩展
+     url_fofa=$4
 
     mkdir -p "${IP_DIR}" # 确保 IP 目录存在
 
-    local ipfile="${IP_DIR}/${city}${IP_FILE_SUFFIX}"
-    local validIP="${IP_DIR}/${city}${VALID_IP_FILE_SUFFIX}"
-    local template="../multicastSource/${city}.txt"
-    local speed_log_file="${city}${SPEED_TEST_LOG_SUFFIX}" # 测速日志文件
+     ipfile="${IP_DIR}/${city}${IP_FILE_SUFFIX}"
+     validIP="${IP_DIR}/${city}${VALID_IP_FILE_SUFFIX}"
+     template="../multicastSource/${city}.txt"
+     speed_log_file="${city}${SPEED_TEST_LOG_SUFFIX}" # 测速日志文件
 
     # 1. 获取 Fofa IP 列表
     if ! get_fofa_ips "$city" "$url_fofa"; then
@@ -282,7 +282,7 @@ process_city() {
     fi
 
     # 3. 将当前在用 IP 加入测速队列，防止被负更新
-    local ipinuse="$(grep -oPm 1 'http://\K[\d.]+:\d+' "$template")"
+     ipinuse="$(grep -oPm 1 'http://\K[\d.]+:\d+' "$template")"
     if [[ -n "$ipinuse" ]]; then
         # 检查 ipinuse 是否已经在 validIP 中，避免重复添加
         if ! grep -q "$ipinuse" "$validIP"; then
@@ -302,7 +302,7 @@ process_city() {
     fi
 
     # 5. 只取前 10 个有效的 IP 进行排序和保存
-    local result_ip_file="${IP_DIR}/${city}${RESULT_IP_FILE_SUFFIX}"
+     result_ip_file="${IP_DIR}/${city}${RESULT_IP_FILE_SUFFIX}"
     # 统一单位到 Bytes/s 进行排序，然后转换回 MiB/s 或 KiB/s 显示
     awk '{
         ip = $1; speed_str = $2;
@@ -335,7 +335,7 @@ process_city() {
     echo "最佳 IP 结果 ${result_ip_file} 内容:"
     cat "$result_ip_file"
 
-    local best_ip=$(awk 'NR==1{print $1}' "$result_ip_file")
+     best_ip=$(awk 'NR==1{print $1}' "$result_ip_file")
     echo "最佳 IP: $best_ip"
 
     if [[ -z "$best_ip" ]]; then
@@ -369,7 +369,7 @@ if [ ${#city_choice[@]} -eq 1 ] && [ ${city_choice[0]} -eq 0 ]; then
     for option in "${!cities[@]}"; do
         IFS=' ' read -r city stream channel_key query <<<"${cities[$option]}"
         # base64 -w 0 确保没有换行符
-        local url_fofa="https://en.fofa.info/result?qbase64=$(echo "$query" | tr -d "'" | base64 -w 0)"
+         url_fofa="https://en.fofa.info/result?qbase64=$(echo "$query" | tr -d "'" | base64 -w 0)"
         process_city "$city" "$stream" "$channel_key" "$url_fofa"
     done
 else
@@ -377,7 +377,7 @@ else
     for option in "${city_choice[@]}"; do
         if [[ -n "${cities[$option]}" ]]; then
             IFS=' ' read -r city stream channel_key query <<<"${cities[$option]}"
-            local url_fofa="https://en.fofa.info/result?qbase64=$(echo "$query" | tr -d "'" | base64 -w 0)"
+             url_fofa="https://en.fofa.info/result?qbase64=$(echo "$query" | tr -d "'" | base64 -w 0)"
             process_city "$city" "$stream" "$channel_key" "$url_fofa"
         else
             echo "选择无法匹配：请检查输入 $option。"
