@@ -250,7 +250,7 @@ cleanup_temp_files() {
         rm -f "${IP_DIR}/${city_name}${IP_FILE_SUFFIX}" \
               "${IP_DIR}/${city_name}${VALID_IP_FILE_SUFFIX}" \
               "${city_name}${SPEED_TEST_LOG_SUFFIX}" \
-              "${IP_DIR}/${city_name}${RESULT_IP_FILE_SUFFIX}"
+     #        "${IP_DIR}/${city_name}${RESULT_IP_FILE_SUFFIX}"
     done
 }
 
