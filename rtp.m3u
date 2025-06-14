@@ -1,293 +1,293 @@
 #EXTM3U
 #EXTM3U x-tvg-url="https://live.fanmingming.com/e.xml"
-# Fri Jun 13 09:29:56 CST 2025
+# Sat Jun 14 09:26:57 CST 2025
 #EXTINF:-1 tvg-id="CCTV1HD" tvg-name="CCTV1HD" tvg-logo="https://live.fanmingming.com/tv/CCTV1HD.png" group-title="BeiJing_unicom",CCTV-1 HD
-http://123.118.54.158:8686/rtp/239.3.1.129:8008
+http://124.65.0.27:20000/rtp/239.3.1.129:8008
 #EXTINF:-1 tvg-id="CCTV2HD" tvg-name="CCTV2HD" tvg-logo="https://live.fanmingming.com/tv/CCTV2HD.png" group-title="BeiJing_unicom",CCTV-2 HD
-http://123.118.54.158:8686/rtp/239.3.1.60:8084
+http://124.65.0.27:20000/rtp/239.3.1.60:8084
 #EXTINF:-1 tvg-id="CCTV3HD" tvg-name="CCTV3HD" tvg-logo="https://live.fanmingming.com/tv/CCTV3HD.png" group-title="BeiJing_unicom",CCTV-3 HD
-http://123.118.54.158:8686/rtp/239.3.1.172:8001
+http://124.65.0.27:20000/rtp/239.3.1.172:8001
 #EXTINF:-1 tvg-id="CCTV4HD" tvg-name="CCTV4HD" tvg-logo="https://live.fanmingming.com/tv/CCTV4HD.png" group-title="BeiJing_unicom",CCTV-4 HD
-http://123.118.54.158:8686/rtp/239.3.1.105:8092
+http://124.65.0.27:20000/rtp/239.3.1.105:8092
 #EXTINF:-1 tvg-id="CCTV5HD" tvg-name="CCTV5HD" tvg-logo="https://live.fanmingming.com/tv/CCTV5HD.png" group-title="BeiJing_unicom",CCTV-5 HD
-http://123.118.54.158:8686/rtp/239.3.1.173:8001
+http://124.65.0.27:20000/rtp/239.3.1.173:8001
 #EXTINF:-1 tvg-id="CCTV5+HD" tvg-name="CCTV5+HD" tvg-logo="https://live.fanmingming.com/tv/CCTV5+HD.png" group-title="BeiJing_unicom",CCTV-5+ HD
-http://123.118.54.158:8686/rtp/239.3.1.130:8004
+http://124.65.0.27:20000/rtp/239.3.1.130:8004
 #EXTINF:-1 tvg-id="CCTV6HD" tvg-name="CCTV6HD" tvg-logo="https://live.fanmingming.com/tv/CCTV6HD.png" group-title="BeiJing_unicom",CCTV-6 HD
-http://123.118.54.158:8686/rtp/239.3.1.174:8001
+http://124.65.0.27:20000/rtp/239.3.1.174:8001
 #EXTINF:-1 tvg-id="CCTV7HD" tvg-name="CCTV7HD" tvg-logo="https://live.fanmingming.com/tv/CCTV7HD.png" group-title="BeiJing_unicom",CCTV-7 HD
-http://123.118.54.158:8686/rtp/239.3.1.61:8104
+http://124.65.0.27:20000/rtp/239.3.1.61:8104
 #EXTINF:-1 tvg-id="CCTV8HD" tvg-name="CCTV8HD" tvg-logo="https://live.fanmingming.com/tv/CCTV8HD.png" group-title="BeiJing_unicom",CCTV-8 HD
-http://123.118.54.158:8686/rtp/239.3.1.175:8001
+http://124.65.0.27:20000/rtp/239.3.1.175:8001
 #EXTINF:-1 tvg-id="CCTV9HD" tvg-name="CCTV9HD" tvg-logo="https://live.fanmingming.com/tv/CCTV9HD.png" group-title="BeiJing_unicom",CCTV-9 HD
-http://123.118.54.158:8686/rtp/239.3.1.62:8112
+http://124.65.0.27:20000/rtp/239.3.1.62:8112
 #EXTINF:-1 tvg-id="CCTV10HD" tvg-name="CCTV10HD" tvg-logo="https://live.fanmingming.com/tv/CCTV10HD.png" group-title="BeiJing_unicom",CCTV-10 HD
-http://123.118.54.158:8686/rtp/239.3.1.63:8116
+http://124.65.0.27:20000/rtp/239.3.1.63:8116
 #EXTINF:-1 tvg-id="CCTV11HD" tvg-name="CCTV11HD" tvg-logo="https://live.fanmingming.com/tv/CCTV11HD.png" group-title="BeiJing_unicom",CCTV-11 HD
-http://123.118.54.158:8686/rtp/239.3.1.152:8120
+http://124.65.0.27:20000/rtp/239.3.1.152:8120
 #EXTINF:-1 tvg-id="CCTV12HD" tvg-name="CCTV12HD" tvg-logo="https://live.fanmingming.com/tv/CCTV12HD.png" group-title="BeiJing_unicom",CCTV-12 HD
-http://123.118.54.158:8686/rtp/239.3.1.64:8124
+http://124.65.0.27:20000/rtp/239.3.1.64:8124
 #EXTINF:-1 tvg-id="CCTV13HD" tvg-name="CCTV13HD" tvg-logo="https://live.fanmingming.com/tv/CCTV13HD.png" group-title="BeiJing_unicom",CCTV-13 HD
-http://123.118.54.158:8686/rtp/239.3.1.124:8128
+http://124.65.0.27:20000/rtp/239.3.1.124:8128
 #EXTINF:-1 tvg-id="CCTV14HD" tvg-name="CCTV14HD" tvg-logo="https://live.fanmingming.com/tv/CCTV14HD.png" group-title="BeiJing_unicom",CCTV-14 HD
-http://123.118.54.158:8686/rtp/239.3.1.65:8132
+http://124.65.0.27:20000/rtp/239.3.1.65:8132
 #EXTINF:-1 tvg-id="CCTV15HD" tvg-name="CCTV15HD" tvg-logo="https://live.fanmingming.com/tv/CCTV15HD.png" group-title="BeiJing_unicom",CCTV-15 HD
-http://123.118.54.158:8686/rtp/239.3.1.153:8136
+http://124.65.0.27:20000/rtp/239.3.1.153:8136
 #EXTINF:-1 tvg-id="CCTV16奥林匹克[HDR]" tvg-name="CCTV16奥林匹克[HDR]" tvg-logo="https://live.fanmingming.com/tv/CCTV16奥林匹克[HDR].png" group-title="BeiJing_unicom",CCTV-16 奥林匹克[HDR]
-http://123.118.54.158:8686/rtp/239.3.1.183:8001
+http://124.65.0.27:20000/rtp/239.3.1.183:8001
 #EXTINF:-1 tvg-id="CCTV16奥林匹克HD" tvg-name="CCTV16奥林匹克HD" tvg-logo="https://live.fanmingming.com/tv/CCTV16奥林匹克HD.png" group-title="BeiJing_unicom",CCTV-16 奥林匹克HD
-http://123.118.54.158:8686/rtp/239.3.1.184:8001
+http://124.65.0.27:20000/rtp/239.3.1.184:8001
 #EXTINF:-1 tvg-id="CCTV17HD" tvg-name="CCTV17HD" tvg-logo="https://live.fanmingming.com/tv/CCTV17HD.png" group-title="BeiJing_unicom",CCTV-17 HD
-http://123.118.54.158:8686/rtp/239.3.1.151:8144
+http://124.65.0.27:20000/rtp/239.3.1.151:8144
 #EXTINF:-1 tvg-id="BRTV北京卫视HD" tvg-name="BRTV北京卫视HD" tvg-logo="https://live.fanmingming.com/tv/BRTV北京卫视HD.png" group-title="BeiJing_unicom",BRTV北京卫视HD
-http://123.118.54.158:8686/rtp/239.3.1.241:8000
+http://124.65.0.27:20000/rtp/239.3.1.241:8000
 #EXTINF:-1 tvg-id="BRTV新闻HD" tvg-name="BRTV新闻HD" tvg-logo="https://live.fanmingming.com/tv/BRTV新闻HD.png" group-title="BeiJing_unicom",BRTV新闻HD
-http://123.118.54.158:8686/rtp/239.3.1.159:8000
+http://124.65.0.27:20000/rtp/239.3.1.159:8000
 #EXTINF:-1 tvg-id="BRTV影视HD" tvg-name="BRTV影视HD" tvg-logo="https://live.fanmingming.com/tv/BRTV影视HD.png" group-title="BeiJing_unicom",BRTV影视HD
-http://123.118.54.158:8686/rtp/239.3.1.158:8000
+http://124.65.0.27:20000/rtp/239.3.1.158:8000
 #EXTINF:-1 tvg-id="BRTV文艺HD" tvg-name="BRTV文艺HD" tvg-logo="https://live.fanmingming.com/tv/BRTV文艺HD.png" group-title="BeiJing_unicom",BRTV文艺HD
-http://123.118.54.158:8686/rtp/239.3.1.242:8000
+http://124.65.0.27:20000/rtp/239.3.1.242:8000
 #EXTINF:-1 tvg-id="BRTV财经HD" tvg-name="BRTV财经HD" tvg-logo="https://live.fanmingming.com/tv/BRTV财经HD.png" group-title="BeiJing_unicom",BRTV财经HD
-http://123.118.54.158:8686/rtp/239.3.1.116:8000
+http://124.65.0.27:20000/rtp/239.3.1.116:8000
 #EXTINF:-1 tvg-id="BRTV生活HD" tvg-name="BRTV生活HD" tvg-logo="https://live.fanmingming.com/tv/BRTV生活HD.png" group-title="BeiJing_unicom",BRTV生活HD
-http://123.118.54.158:8686/rtp/239.3.1.117:8000
+http://124.65.0.27:20000/rtp/239.3.1.117:8000
 #EXTINF:-1 tvg-id="BRTV青年HD" tvg-name="BRTV青年HD" tvg-logo="https://live.fanmingming.com/tv/BRTV青年HD.png" group-title="BeiJing_unicom",BRTV青年HD
-http://123.118.54.158:8686/#rtp/239.3.1.118:8000
+http://124.65.0.27:20000/#rtp/239.3.1.118:8000
 #EXTINF:-1 tvg-id="BRTV纪实科教HD" tvg-name="BRTV纪实科教HD" tvg-logo="https://live.fanmingming.com/tv/BRTV纪实科教HD.png" group-title="BeiJing_unicom",BRTV纪实科教HD
-http://123.118.54.158:8686/rtp/239.3.1.115:8000
+http://124.65.0.27:20000/rtp/239.3.1.115:8000
 #EXTINF:-1 tvg-id="BRTV卡酷少儿HD" tvg-name="BRTV卡酷少儿HD" tvg-logo="https://live.fanmingming.com/tv/BRTV卡酷少儿HD.png" group-title="BeiJing_unicom",BRTV卡酷少儿HD
-http://123.118.54.158:8686/rtp/239.3.1.189:8000
+http://124.65.0.27:20000/rtp/239.3.1.189:8000
 #EXTINF:-1 tvg-id="BRTV冬奥纪实HD" tvg-name="BRTV冬奥纪实HD" tvg-logo="https://live.fanmingming.com/tv/BRTV冬奥纪实HD.png" group-title="BeiJing_unicom",BRTV冬奥纪实HD
-http://123.118.54.158:8686/#rtp/239.3.1.243:8000
+http://124.65.0.27:20000/#rtp/239.3.1.243:8000
 #EXTINF:-1 tvg-id="BRTV冬奥纪实[HDR]" tvg-name="BRTV冬奥纪实[HDR]" tvg-logo="https://live.fanmingming.com/tv/BRTV冬奥纪实[HDR].png" group-title="BeiJing_unicom",BRTV冬奥纪实[HDR]
-http://123.118.54.158:8686/#rtp/239.3.1.120:8000
+http://124.65.0.27:20000/#rtp/239.3.1.120:8000
 #EXTINF:-1 tvg-id="BRTV冬奥纪实[超清]" tvg-name="BRTV冬奥纪实[超清]" tvg-logo="https://live.fanmingming.com/tv/BRTV冬奥纪实[超清].png" group-title="BeiJing_unicom",BRTV冬奥纪实[超清]
-http://123.118.54.158:8686/#rtp/239.3.1.121:8000
+http://124.65.0.27:20000/#rtp/239.3.1.121:8000
 #EXTINF:-1 tvg-id="BRTV体育休闲[超清]" tvg-name="BRTV体育休闲[超清]" tvg-logo="https://live.fanmingming.com/tv/BRTV体育休闲[超清].png" group-title="BeiJing_unicom",BRTV体育休闲[超清]
-http://123.118.54.158:8686/rtp/239.3.1.243:8000
+http://124.65.0.27:20000/rtp/239.3.1.243:8000
 #EXTINF:-1 tvg-id="BTV国际频道" tvg-name="BTV国际频道" tvg-logo="https://live.fanmingming.com/tv/BTV国际频道.png" group-title="BeiJing_unicom",BTV国际频道
-http://123.118.54.158:8686/rtp/239.3.1.235:8000
+http://124.65.0.27:20000/rtp/239.3.1.235:8000
 #EXTINF:-1 tvg-id="爱上4K[超清]" tvg-name="爱上4K[超清]" tvg-logo="https://live.fanmingming.com/tv/爱上4K[超清].png" group-title="BeiJing_unicom",爱上4K[超清]
-http://123.118.54.158:8686/rtp/239.3.1.236:2000
+http://124.65.0.27:20000/rtp/239.3.1.236:2000
 #EXTINF:-1 tvg-id="4K超清[超清]" tvg-name="4K超清[超清]" tvg-logo="https://live.fanmingming.com/tv/4K超清[超清].png" group-title="BeiJing_unicom",4K超清[超清]
-http://123.118.54.158:8686/rtp/239.3.1.249:8001
+http://124.65.0.27:20000/rtp/239.3.1.249:8001
 #EXTINF:-1 tvg-id="淘电影HD" tvg-name="淘电影HD" tvg-logo="https://live.fanmingming.com/tv/淘电影HD.png" group-title="BeiJing_unicom",淘电影HD
-http://123.118.54.158:8686/rtp/239.3.1.250:8001
+http://124.65.0.27:20000/rtp/239.3.1.250:8001
 #EXTINF:-1 tvg-id="每日影院HD" tvg-name="每日影院HD" tvg-logo="https://live.fanmingming.com/tv/每日影院HD.png" group-title="BeiJing_unicom",每日影院HD
-http://123.118.54.158:8686/#rtp/239.3.1.111:8001
+http://124.65.0.27:20000/#rtp/239.3.1.111:8001
 #EXTINF:-1 tvg-id="星影" tvg-name="星影" tvg-logo="https://live.fanmingming.com/tv/星影.png" group-title="BeiJing_unicom",星影
-http://123.118.54.158:8686/rtp/239.3.1.94:4120
+http://124.65.0.27:20000/rtp/239.3.1.94:4120
 #EXTINF:-1 tvg-id="动作影院" tvg-name="动作影院" tvg-logo="https://live.fanmingming.com/tv/动作影院.png" group-title="BeiJing_unicom",动作影院
-http://123.118.54.158:8686/rtp/239.3.1.92:4120
+http://124.65.0.27:20000/rtp/239.3.1.92:4120
 #EXTINF:-1 tvg-id="光影" tvg-name="光影" tvg-logo="https://live.fanmingming.com/tv/光影.png" group-title="BeiJing_unicom",光影
-http://123.118.54.158:8686/rtp/239.3.1.84:4120
+http://124.65.0.27:20000/rtp/239.3.1.84:4120
 #EXTINF:-1 tvg-id="喜剧影院" tvg-name="喜剧影院" tvg-logo="https://live.fanmingming.com/tv/喜剧影院.png" group-title="BeiJing_unicom",喜剧影院
-http://123.118.54.158:8686/rtp/239.3.1.91:4120
+http://124.65.0.27:20000/rtp/239.3.1.91:4120
 #EXTINF:-1 tvg-id="家庭影院" tvg-name="家庭影院" tvg-logo="https://live.fanmingming.com/tv/家庭影院.png" group-title="BeiJing_unicom",家庭影院
-http://123.118.54.158:8686/rtp/239.3.1.93:4120
+http://124.65.0.27:20000/rtp/239.3.1.93:4120
 #EXTINF:-1 tvg-id="精选" tvg-name="精选" tvg-logo="https://live.fanmingming.com/tv/精选.png" group-title="BeiJing_unicom",精选
-http://123.118.54.158:8686/rtp/239.3.1.74:4120
+http://124.65.0.27:20000/rtp/239.3.1.74:4120
 #EXTINF:-1 tvg-id="经典电影" tvg-name="经典电影" tvg-logo="https://live.fanmingming.com/tv/经典电影.png" group-title="BeiJing_unicom",经典电影
-http://123.118.54.158:8686/rtp/239.3.1.195:9024
+http://124.65.0.27:20000/rtp/239.3.1.195:9024
 #EXTINF:-1 tvg-id="纪实人文HD" tvg-name="纪实人文HD" tvg-logo="https://live.fanmingming.com/tv/纪实人文HD.png" group-title="BeiJing_unicom",纪实人文HD
-http://123.118.54.158:8686/rtp/239.3.1.212:8060
+http://124.65.0.27:20000/rtp/239.3.1.212:8060
 #EXTINF:-1 tvg-id="金鹰纪实HD" tvg-name="金鹰纪实HD" tvg-logo="https://live.fanmingming.com/tv/金鹰纪实HD.png" group-title="BeiJing_unicom",金鹰纪实HD
-http://123.118.54.158:8686/rtp/239.3.1.58:8156
+http://124.65.0.27:20000/rtp/239.3.1.58:8156
 #EXTINF:-1 tvg-id="风尚生活HD" tvg-name="风尚生活HD" tvg-logo="https://live.fanmingming.com/tv/风尚生活HD.png" group-title="BeiJing_unicom",风尚生活HD
-http://123.118.54.158:8686/#rtp/239.3.1.114:8001
+http://124.65.0.27:20000/#rtp/239.3.1.114:8001
 #EXTINF:-1 tvg-id="地理" tvg-name="地理" tvg-logo="https://live.fanmingming.com/tv/地理.png" group-title="BeiJing_unicom",地理
-http://123.118.54.158:8686/rtp/239.3.1.71:4120
+http://124.65.0.27:20000/rtp/239.3.1.71:4120
 #EXTINF:-1 tvg-id="淘剧场HD" tvg-name="淘剧场HD" tvg-logo="https://live.fanmingming.com/tv/淘剧场HD.png" group-title="BeiJing_unicom",淘剧场HD
-http://123.118.54.158:8686/rtp/239.3.1.95:8001
+http://124.65.0.27:20000/rtp/239.3.1.95:8001
 #EXTINF:-1 tvg-id="幸福剧场HD" tvg-name="幸福剧场HD" tvg-logo="https://live.fanmingming.com/tv/幸福剧场HD.png" group-title="BeiJing_unicom",幸福剧场HD
-http://123.118.54.158:8686/#rtp/239.3.1.112:8001
+http://124.65.0.27:20000/#rtp/239.3.1.112:8001
 #EXTINF:-1 tvg-id="淘娱乐HD" tvg-name="淘娱乐HD" tvg-logo="https://live.fanmingming.com/tv/淘娱乐HD.png" group-title="BeiJing_unicom",淘娱乐HD
-http://123.118.54.158:8686/rtp/239.3.1.100:8001
+http://124.65.0.27:20000/rtp/239.3.1.100:8001
 #EXTINF:-1 tvg-id="幸福娱乐HD" tvg-name="幸福娱乐HD" tvg-logo="https://live.fanmingming.com/tv/幸福娱乐HD.png" group-title="BeiJing_unicom",幸福娱乐HD
-http://123.118.54.158:8686/#rtp/239.3.1.113:8001
+http://124.65.0.27:20000/#rtp/239.3.1.113:8001
 #EXTINF:-1 tvg-id="淘BabyHD" tvg-name="淘BabyHD" tvg-logo="https://live.fanmingming.com/tv/淘BabyHD.png" group-title="BeiJing_unicom",淘BabyHD
-http://123.118.54.158:8686/rtp/239.3.1.238:8001
+http://124.65.0.27:20000/rtp/239.3.1.238:8001
 #EXTINF:-1 tvg-id="萌宠TVHD" tvg-name="萌宠TVHD" tvg-logo="https://live.fanmingming.com/tv/萌宠TVHD.png" group-title="BeiJing_unicom",萌宠TVHD
-http://123.118.54.158:8686/rtp/239.3.1.102:8001
+http://124.65.0.27:20000/rtp/239.3.1.102:8001
 #EXTINF:-1 tvg-id="湖南卫视HD" tvg-name="湖南卫视HD" tvg-logo="https://live.fanmingming.com/tv/湖南卫视HD.png" group-title="BeiJing_unicom",湖南卫视HD
-http://123.118.54.158:8686/rtp/239.3.1.132:8012
+http://124.65.0.27:20000/rtp/239.3.1.132:8012
 #EXTINF:-1 tvg-id="东方卫视HD" tvg-name="东方卫视HD" tvg-logo="https://live.fanmingming.com/tv/东方卫视HD.png" group-title="BeiJing_unicom",东方卫视HD
-http://123.118.54.158:8686/rtp/239.3.1.136:8032
+http://124.65.0.27:20000/rtp/239.3.1.136:8032
 #EXTINF:-1 tvg-id="浙江卫视HD" tvg-name="浙江卫视HD" tvg-logo="https://live.fanmingming.com/tv/浙江卫视HD.png" group-title="BeiJing_unicom",浙江卫视HD
-http://123.118.54.158:8686/rtp/239.3.1.137:8036
+http://124.65.0.27:20000/rtp/239.3.1.137:8036
 #EXTINF:-1 tvg-id="江苏卫视HD" tvg-name="江苏卫视HD" tvg-logo="https://live.fanmingming.com/tv/江苏卫视HD.png" group-title="BeiJing_unicom",江苏卫视HD
-http://123.118.54.158:8686/rtp/239.3.1.135:8028
+http://124.65.0.27:20000/rtp/239.3.1.135:8028
 #EXTINF:-1 tvg-id="深圳卫视HD" tvg-name="深圳卫视HD" tvg-logo="https://live.fanmingming.com/tv/深圳卫视HD.png" group-title="BeiJing_unicom",深圳卫视HD
-http://123.118.54.158:8686/rtp/239.3.1.134:8020
+http://124.65.0.27:20000/rtp/239.3.1.134:8020
 #EXTINF:-1 tvg-id="广东卫视HD" tvg-name="广东卫视HD" tvg-logo="https://live.fanmingming.com/tv/广东卫视HD.png" group-title="BeiJing_unicom",广东卫视HD
-http://123.118.54.158:8686/rtp/239.3.1.142:8048
+http://124.65.0.27:20000/rtp/239.3.1.142:8048
 #EXTINF:-1 tvg-id="安徽卫视HD" tvg-name="安徽卫视HD" tvg-logo="https://live.fanmingming.com/tv/安徽卫视HD.png" group-title="BeiJing_unicom",安徽卫视HD
-http://123.118.54.158:8686/rtp/239.3.1.211:8064
+http://124.65.0.27:20000/rtp/239.3.1.211:8064
 #EXTINF:-1 tvg-id="天津卫视HD" tvg-name="天津卫视HD" tvg-logo="https://live.fanmingming.com/tv/天津卫视HD.png" group-title="BeiJing_unicom",天津卫视HD
-http://123.118.54.158:8686/rtp/239.3.1.141:1234
+http://124.65.0.27:20000/rtp/239.3.1.141:1234
 #EXTINF:-1 tvg-id="重庆卫视HD" tvg-name="重庆卫视HD" tvg-logo="https://live.fanmingming.com/tv/重庆卫视HD.png" group-title="BeiJing_unicom",重庆卫视HD
-http://123.118.54.158:8686/rtp/239.3.1.122:8160
+http://124.65.0.27:20000/rtp/239.3.1.122:8160
 #EXTINF:-1 tvg-id="山东卫视HD" tvg-name="山东卫视HD" tvg-logo="https://live.fanmingming.com/tv/山东卫视HD.png" group-title="BeiJing_unicom",山东卫视HD
-http://123.118.54.158:8686/rtp/239.3.1.209:8052
+http://124.65.0.27:20000/rtp/239.3.1.209:8052
 #EXTINF:-1 tvg-id="黑龙江卫视HD" tvg-name="黑龙江卫视HD" tvg-logo="https://live.fanmingming.com/tv/黑龙江卫视HD.png" group-title="BeiJing_unicom",黑龙江卫视HD
-http://123.118.54.158:8686/rtp/239.3.1.133:8016
+http://124.65.0.27:20000/rtp/239.3.1.133:8016
 #EXTINF:-1 tvg-id="河北卫视HD" tvg-name="河北卫视HD" tvg-logo="https://live.fanmingming.com/tv/河北卫视HD.png" group-title="BeiJing_unicom",河北卫视HD
-http://123.118.54.158:8686/rtp/239.3.1.148:8072
+http://124.65.0.27:20000/rtp/239.3.1.148:8072
 #EXTINF:-1 tvg-id="辽宁卫视HD" tvg-name="辽宁卫视HD" tvg-logo="https://live.fanmingming.com/tv/辽宁卫视HD.png" group-title="BeiJing_unicom",辽宁卫视HD
-http://123.118.54.158:8686/rtp/239.3.1.210:8056
+http://124.65.0.27:20000/rtp/239.3.1.210:8056
 #EXTINF:-1 tvg-id="湖北卫视HD" tvg-name="湖北卫视HD" tvg-logo="https://live.fanmingming.com/tv/湖北卫视HD.png" group-title="BeiJing_unicom",湖北卫视HD
-http://123.118.54.158:8686/rtp/239.3.1.138:8044
+http://124.65.0.27:20000/rtp/239.3.1.138:8044
 #EXTINF:-1 tvg-id="吉林卫视HD" tvg-name="吉林卫视HD" tvg-logo="https://live.fanmingming.com/tv/吉林卫视HD.png" group-title="BeiJing_unicom",吉林卫视HD
-http://123.118.54.158:8686/rtp/239.3.1.240:8172
+http://124.65.0.27:20000/rtp/239.3.1.240:8172
 #EXTINF:-1 tvg-id="贵州卫视HD" tvg-name="贵州卫视HD" tvg-logo="https://live.fanmingming.com/tv/贵州卫视HD.png" group-title="BeiJing_unicom",贵州卫视HD
-http://123.118.54.158:8686/rtp/239.3.1.149:8076
+http://124.65.0.27:20000/rtp/239.3.1.149:8076
 #EXTINF:-1 tvg-id="东南卫视HD" tvg-name="东南卫视HD" tvg-logo="https://live.fanmingming.com/tv/东南卫视HD.png" group-title="BeiJing_unicom",东南卫视HD
-http://123.118.54.158:8686/rtp/239.3.1.156:8148
+http://124.65.0.27:20000/rtp/239.3.1.156:8148
 #EXTINF:-1 tvg-id="江西卫视HD" tvg-name="江西卫视HD" tvg-logo="https://live.fanmingming.com/tv/江西卫视HD.png" group-title="BeiJing_unicom",江西卫视HD
-http://123.118.54.158:8686/rtp/239.3.1.123:8164
+http://124.65.0.27:20000/rtp/239.3.1.123:8164
 #EXTINF:-1 tvg-id="海南卫视" tvg-name="海南卫视" tvg-logo="https://live.fanmingming.com/tv/海南卫视.png" group-title="BeiJing_unicom",海南卫视
-http://123.118.54.158:8686/rtp/239.3.1.45:8304
+http://124.65.0.27:20000/rtp/239.3.1.45:8304
 #EXTINF:-1 tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="https://live.fanmingming.com/tv/云南卫视.png" group-title="BeiJing_unicom",云南卫视
-http://123.118.54.158:8686/rtp/239.3.1.26:8108
+http://124.65.0.27:20000/rtp/239.3.1.26:8108
 #EXTINF:-1 tvg-id="兵团卫视" tvg-name="兵团卫视" tvg-logo="https://live.fanmingming.com/tv/兵团卫视.png" group-title="BeiJing_unicom",兵团卫视
-http://123.118.54.158:8686/rtp/239.3.1.144:4120
+http://124.65.0.27:20000/rtp/239.3.1.144:4120
 #EXTINF:-1 tvg-id="厦门卫视" tvg-name="厦门卫视" tvg-logo="https://live.fanmingming.com/tv/厦门卫视.png" group-title="BeiJing_unicom",厦门卫视
-http://123.118.54.158:8686/rtp/239.3.1.143:4120
+http://124.65.0.27:20000/rtp/239.3.1.143:4120
 #EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://live.fanmingming.com/tv/四川卫视.png" group-title="BeiJing_unicom",四川卫视
-http://123.118.54.158:8686/rtp/239.3.1.29:8288
+http://124.65.0.27:20000/rtp/239.3.1.29:8288
 #EXTINF:-1 tvg-id="南方卫视" tvg-name="南方卫视" tvg-logo="https://live.fanmingming.com/tv/南方卫视.png" group-title="BeiJing_unicom",南方卫视
-http://123.118.54.158:8686/rtp/239.3.1.161:8001
+http://124.65.0.27:20000/rtp/239.3.1.161:8001
 #EXTINF:-1 tvg-id="宁夏卫视" tvg-name="宁夏卫视" tvg-logo="https://live.fanmingming.com/tv/宁夏卫视.png" group-title="BeiJing_unicom",宁夏卫视
-http://123.118.54.158:8686/rtp/239.3.1.46:8124
+http://124.65.0.27:20000/rtp/239.3.1.46:8124
 #EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="https://live.fanmingming.com/tv/山西卫视.png" group-title="BeiJing_unicom",山西卫视
-http://123.118.54.158:8686/rtp/239.3.1.42:8172
+http://124.65.0.27:20000/rtp/239.3.1.42:8172
 #EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://live.fanmingming.com/tv/广西卫视.png" group-title="BeiJing_unicom",广西卫视
-http://123.118.54.158:8686/rtp/239.3.1.39:8300
+http://124.65.0.27:20000/rtp/239.3.1.39:8300
 #EXTINF:-1 tvg-id="新疆卫视" tvg-name="新疆卫视" tvg-logo="https://live.fanmingming.com/tv/新疆卫视.png" group-title="BeiJing_unicom",新疆卫视
-http://123.118.54.158:8686/rtp/239.3.1.48:8160
+http://124.65.0.27:20000/rtp/239.3.1.48:8160
 #EXTINF:-1 tvg-id="河南卫视" tvg-name="河南卫视" tvg-logo="https://live.fanmingming.com/tv/河南卫视.png" group-title="BeiJing_unicom",河南卫视
-http://123.118.54.158:8686/rtp/239.3.1.27:8128
+http://124.65.0.27:20000/rtp/239.3.1.27:8128
 #EXTINF:-1 tvg-id="甘肃卫视" tvg-name="甘肃卫视" tvg-logo="https://live.fanmingming.com/tv/甘肃卫视.png" group-title="BeiJing_unicom",甘肃卫视
-http://123.118.54.158:8686/rtp/239.3.1.49:8188
+http://124.65.0.27:20000/rtp/239.3.1.49:8188
 #EXTINF:-1 tvg-id="西藏卫视" tvg-name="西藏卫视" tvg-logo="https://live.fanmingming.com/tv/西藏卫视.png" group-title="BeiJing_unicom",西藏卫视
-http://123.118.54.158:8686/rtp/239.3.1.47:8164
+http://124.65.0.27:20000/rtp/239.3.1.47:8164
 #EXTINF:-1 tvg-id="三沙卫视" tvg-name="三沙卫视" tvg-logo="https://live.fanmingming.com/tv/三沙卫视.png" group-title="BeiJing_unicom",三沙卫视
-http://123.118.54.158:8686/rtp/239.3.1.155:4120
+http://124.65.0.27:20000/rtp/239.3.1.155:4120
 #EXTINF:-1 tvg-id="陕西卫视" tvg-name="陕西卫视" tvg-logo="https://live.fanmingming.com/tv/陕西卫视.png" group-title="BeiJing_unicom",陕西卫视
-http://123.118.54.158:8686/rtp/239.3.1.41:8140
+http://124.65.0.27:20000/rtp/239.3.1.41:8140
 #EXTINF:-1 tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="https://live.fanmingming.com/tv/青海卫视.png" group-title="BeiJing_unicom",青海卫视
-http://123.118.54.158:8686/rtp/239.3.1.44:8184
+http://124.65.0.27:20000/rtp/239.3.1.44:8184
 #EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://live.fanmingming.com/tv/内蒙古卫视.png" group-title="BeiJing_unicom",内蒙古卫视
-http://123.118.54.158:8686/rtp/239.3.1.43:8176
+http://124.65.0.27:20000/rtp/239.3.1.43:8176
 #EXTINF:-1 tvg-id="中国交通HD" tvg-name="中国交通HD" tvg-logo="https://live.fanmingming.com/tv/中国交通HD.png" group-title="BeiJing_unicom",中国交通HD
-http://123.118.54.158:8686/rtp/239.3.1.188:8001
+http://124.65.0.27:20000/rtp/239.3.1.188:8001
 #EXTINF:-1 tvg-id="朝阳融媒HD" tvg-name="朝阳融媒HD" tvg-logo="https://live.fanmingming.com/tv/朝阳融媒HD.png" group-title="BeiJing_unicom",朝阳融媒HD
-http://123.118.54.158:8686/rtp/239.3.1.163:8001
+http://124.65.0.27:20000/rtp/239.3.1.163:8001
 #EXTINF:-1 tvg-id="通州融媒HD" tvg-name="通州融媒HD" tvg-logo="https://live.fanmingming.com/tv/通州融媒HD.png" group-title="BeiJing_unicom",通州融媒HD
-http://123.118.54.158:8686/rtp/239.3.1.221:8001
+http://124.65.0.27:20000/rtp/239.3.1.221:8001
 #EXTINF:-1 tvg-id="密云电视台HD" tvg-name="密云电视台HD" tvg-logo="https://live.fanmingming.com/tv/密云电视台HD.png" group-title="BeiJing_unicom",密云电视台HD
-http://123.118.54.158:8686/rtp/239.3.1.154:8001
+http://124.65.0.27:20000/rtp/239.3.1.154:8001
 #EXTINF:-1 tvg-id="延庆电视台" tvg-name="延庆电视台" tvg-logo="https://live.fanmingming.com/tv/延庆电视台.png" group-title="BeiJing_unicom",延庆电视台
-http://123.118.54.158:8686/rtp/239.3.1.187:8001
+http://124.65.0.27:20000/rtp/239.3.1.187:8001
 #EXTINF:-1 tvg-id="房山电视台" tvg-name="房山电视台" tvg-logo="https://live.fanmingming.com/tv/房山电视台.png" group-title="BeiJing_unicom",房山电视台
-http://123.118.54.158:8686/rtp/239.3.1.96:8001
+http://124.65.0.27:20000/rtp/239.3.1.96:8001
 #EXTINF:-1 tvg-id="CCTV4中文国际欧洲HD" tvg-name="CCTV4中文国际欧洲HD" tvg-logo="https://live.fanmingming.com/tv/CCTV4中文国际欧洲HD.png" group-title="BeiJing_unicom",CCTV-4 中文国际 欧洲HD
-http://123.118.54.158:8686/rtp/239.3.1.213:4220
+http://124.65.0.27:20000/rtp/239.3.1.213:4220
 #EXTINF:-1 tvg-id="CCTV4中文国际美洲HD" tvg-name="CCTV4中文国际美洲HD" tvg-logo="https://live.fanmingming.com/tv/CCTV4中文国际美洲HD.png" group-title="BeiJing_unicom",CCTV-4 中文国际 美洲HD
-http://123.118.54.158:8686/rtp/239.3.1.214:4220
+http://124.65.0.27:20000/rtp/239.3.1.214:4220
 #EXTINF:-1 tvg-id="CGTN新闻HD" tvg-name="CGTN新闻HD" tvg-logo="https://live.fanmingming.com/tv/CGTN新闻HD.png" group-title="BeiJing_unicom",CGTN 新闻HD
-http://123.118.54.158:8686/rtp/239.3.1.215:4220
+http://124.65.0.27:20000/rtp/239.3.1.215:4220
 #EXTINF:-1 tvg-id="CGTN记录HD" tvg-name="CGTN记录HD" tvg-logo="https://live.fanmingming.com/tv/CGTN记录HD.png" group-title="BeiJing_unicom",CGTN 记录HD
-http://123.118.54.158:8686/rtp/239.3.1.216:4220
+http://124.65.0.27:20000/rtp/239.3.1.216:4220
 #EXTINF:-1 tvg-id="CGTN西班牙语HD" tvg-name="CGTN西班牙语HD" tvg-logo="https://live.fanmingming.com/tv/CGTN西班牙语HD.png" group-title="BeiJing_unicom",CGTN 西班牙语HD
-http://123.118.54.158:8686/rtp/239.3.1.217:4220
+http://124.65.0.27:20000/rtp/239.3.1.217:4220
 #EXTINF:-1 tvg-id="CGTN法语HD" tvg-name="CGTN法语HD" tvg-logo="https://live.fanmingming.com/tv/CGTN法语HD.png" group-title="BeiJing_unicom",CGTN 法语HD
-http://123.118.54.158:8686/rtp/239.3.1.218:4220
+http://124.65.0.27:20000/rtp/239.3.1.218:4220
 #EXTINF:-1 tvg-id="CGTN阿拉伯语HD" tvg-name="CGTN阿拉伯语HD" tvg-logo="https://live.fanmingming.com/tv/CGTN阿拉伯语HD.png" group-title="BeiJing_unicom",CGTN 阿拉伯语HD
-http://123.118.54.158:8686/rtp/239.3.1.219:4220
+http://124.65.0.27:20000/rtp/239.3.1.219:4220
 #EXTINF:-1 tvg-id="CGTN俄语HD" tvg-name="CGTN俄语HD" tvg-logo="https://live.fanmingming.com/tv/CGTN俄语HD.png" group-title="BeiJing_unicom",CGTN 俄语HD
-http://123.118.54.158:8686/rtp/239.3.1.220:4220
+http://124.65.0.27:20000/rtp/239.3.1.220:4220
 #EXTINF:-1 tvg-id="睛彩竞技HD" tvg-name="睛彩竞技HD" tvg-logo="https://live.fanmingming.com/tv/睛彩竞技HD.png" group-title="BeiJing_unicom",睛彩竞技HD
-http://123.118.54.158:8686/rtp/239.3.1.125:8001
+http://124.65.0.27:20000/rtp/239.3.1.125:8001
 #EXTINF:-1 tvg-id="睛彩篮球HD" tvg-name="睛彩篮球HD" tvg-logo="https://live.fanmingming.com/tv/睛彩篮球HD.png" group-title="BeiJing_unicom",睛彩篮球HD
-http://123.118.54.158:8686/rtp/239.3.1.126:8001
+http://124.65.0.27:20000/rtp/239.3.1.126:8001
 #EXTINF:-1 tvg-id="睛彩羽毛球HD" tvg-name="睛彩羽毛球HD" tvg-logo="https://live.fanmingming.com/tv/睛彩羽毛球HD.png" group-title="BeiJing_unicom",睛彩羽毛球HD
-http://123.118.54.158:8686/rtp/239.3.1.127:8001
+http://124.65.0.27:20000/rtp/239.3.1.127:8001
 #EXTINF:-1 tvg-id="睛彩广场舞HD" tvg-name="睛彩广场舞HD" tvg-logo="https://live.fanmingming.com/tv/睛彩广场舞HD.png" group-title="BeiJing_unicom",睛彩广场舞HD
-http://123.118.54.158:8686/rtp/239.3.1.128:8001
+http://124.65.0.27:20000/rtp/239.3.1.128:8001
 #EXTINF:-1 tvg-id="茶频道HD" tvg-name="茶频道HD" tvg-logo="https://live.fanmingming.com/tv/茶频道HD.png" group-title="BeiJing_unicom",茶频道HD
-http://123.118.54.158:8686/rtp/239.3.1.165:8001
+http://124.65.0.27:20000/rtp/239.3.1.165:8001
 #EXTINF:-1 tvg-id="体育赛事HD" tvg-name="体育赛事HD" tvg-logo="https://live.fanmingming.com/tv/体育赛事HD.png" group-title="BeiJing_unicom",体育赛事HD
-http://123.118.54.158:8686/rtp/239.3.1.157:8176
+http://124.65.0.27:20000/rtp/239.3.1.157:8176
 #EXTINF:-1 tvg-id="淘精彩HD" tvg-name="淘精彩HD" tvg-logo="https://live.fanmingming.com/tv/淘精彩HD.png" group-title="BeiJing_unicom",淘精彩HD
-http://123.118.54.158:8686/rtp/239.3.1.178:8001
+http://124.65.0.27:20000/rtp/239.3.1.178:8001
 #EXTINF:-1 tvg-id="快乐垂钓HD" tvg-name="快乐垂钓HD" tvg-logo="https://live.fanmingming.com/tv/快乐垂钓HD.png" group-title="BeiJing_unicom",快乐垂钓HD
-http://123.118.54.158:8686/rtp/239.3.1.164:8001
+http://124.65.0.27:20000/rtp/239.3.1.164:8001
 #EXTINF:-1 tvg-id="大健康HD" tvg-name="大健康HD" tvg-logo="https://live.fanmingming.com/tv/大健康HD.png" group-title="BeiJing_unicom",大健康HD
-http://123.118.54.158:8686/rtp/239.3.1.251:8001
+http://124.65.0.27:20000/rtp/239.3.1.251:8001
 #EXTINF:-1 tvg-id="CETV1HD" tvg-name="CETV1HD" tvg-logo="https://live.fanmingming.com/tv/CETV1HD.png" group-title="BeiJing_unicom",CETV1HD
-http://123.118.54.158:8686/rtp/239.3.1.57:8152
+http://124.65.0.27:20000/rtp/239.3.1.57:8152
 #EXTINF:-1 tvg-id="CETV2" tvg-name="CETV2" tvg-logo="https://live.fanmingming.com/tv/CETV2.png" group-title="BeiJing_unicom",CETV2
-http://123.118.54.158:8686/rtp/239.3.1.54:4120
+http://124.65.0.27:20000/rtp/239.3.1.54:4120
 #EXTINF:-1 tvg-id="CETV3" tvg-name="CETV3" tvg-logo="https://live.fanmingming.com/tv/CETV3.png" group-title="BeiJing_unicom",CETV3
-http://123.118.54.158:8686/rtp/239.3.1.55:4120
+http://124.65.0.27:20000/rtp/239.3.1.55:4120
 #EXTINF:-1 tvg-id="CETV4" tvg-name="CETV4" tvg-logo="https://live.fanmingming.com/tv/CETV4.png" group-title="BeiJing_unicom",CETV4
-http://123.118.54.158:8686/rtp/239.3.1.56:4120
+http://124.65.0.27:20000/rtp/239.3.1.56:4120
 #EXTINF:-1 tvg-id="少儿动画" tvg-name="少儿动画" tvg-logo="https://live.fanmingming.com/tv/少儿动画.png" group-title="BeiJing_unicom",少儿动画
-http://123.118.54.158:8686/rtp/239.3.1.199:9000
+http://124.65.0.27:20000/rtp/239.3.1.199:9000
 #EXTINF:-1 tvg-id="热播剧场" tvg-name="热播剧场" tvg-logo="https://live.fanmingming.com/tv/热播剧场.png" group-title="BeiJing_unicom",热播剧场
-http://123.118.54.158:8686/rtp/239.3.1.194:9020
+http://124.65.0.27:20000/rtp/239.3.1.194:9020
 #EXTINF:-1 tvg-id="解密" tvg-name="解密" tvg-logo="https://live.fanmingming.com/tv/解密.png" group-title="BeiJing_unicom",解密
-http://123.118.54.158:8686/rtp/239.3.1.75:4120
+http://124.65.0.27:20000/rtp/239.3.1.75:4120
 #EXTINF:-1 tvg-id="军事" tvg-name="军事" tvg-logo="https://live.fanmingming.com/tv/军事.png" group-title="BeiJing_unicom",军事
-http://123.118.54.158:8686/rtp/239.3.1.76:4120
+http://124.65.0.27:20000/rtp/239.3.1.76:4120
 #EXTINF:-1 tvg-id="军旅剧场" tvg-name="军旅剧场" tvg-logo="https://live.fanmingming.com/tv/军旅剧场.png" group-title="BeiJing_unicom",军旅剧场
-http://123.118.54.158:8686/rtp/239.3.1.68:4120
+http://124.65.0.27:20000/rtp/239.3.1.68:4120
 #EXTINF:-1 tvg-id="动画" tvg-name="动画" tvg-logo="https://live.fanmingming.com/tv/动画.png" group-title="BeiJing_unicom",动画
-http://123.118.54.158:8686/rtp/239.3.1.80:4120
+http://124.65.0.27:20000/rtp/239.3.1.80:4120
 #EXTINF:-1 tvg-id="古装剧场" tvg-name="古装剧场" tvg-logo="https://live.fanmingming.com/tv/古装剧场.png" group-title="BeiJing_unicom",古装剧场
-http://123.118.54.158:8686/rtp/239.3.1.69:4120
+http://124.65.0.27:20000/rtp/239.3.1.69:4120
 #EXTINF:-1 tvg-id="台球" tvg-name="台球" tvg-logo="https://live.fanmingming.com/tv/台球.png" group-title="BeiJing_unicom",台球
-http://123.118.54.158:8686/rtp/239.3.1.85:4120
+http://124.65.0.27:20000/rtp/239.3.1.85:4120
 #EXTINF:-1 tvg-id="嘉佳卡通" tvg-name="嘉佳卡通" tvg-logo="https://live.fanmingming.com/tv/嘉佳卡通.png" group-title="BeiJing_unicom",嘉佳卡通
-http://123.118.54.158:8686/rtp/239.3.1.147:9268
+http://124.65.0.27:20000/rtp/239.3.1.147:9268
 #EXTINF:-1 tvg-id="国学" tvg-name="国学" tvg-logo="https://live.fanmingming.com/tv/国学.png" group-title="BeiJing_unicom",国学
-http://123.118.54.158:8686/rtp/239.3.1.77:4120
+http://124.65.0.27:20000/rtp/239.3.1.77:4120
 #EXTINF:-1 tvg-id="城市剧场" tvg-name="城市剧场" tvg-logo="https://live.fanmingming.com/tv/城市剧场.png" group-title="BeiJing_unicom",城市剧场
-http://123.118.54.158:8686/rtp/239.3.1.67:4120
+http://124.65.0.27:20000/rtp/239.3.1.67:4120
 #EXTINF:-1 tvg-id="墨宝" tvg-name="墨宝" tvg-logo="https://live.fanmingming.com/tv/墨宝.png" group-title="BeiJing_unicom",墨宝
-http://123.118.54.158:8686/rtp/239.3.1.83:4120
+http://124.65.0.27:20000/rtp/239.3.1.83:4120
 #EXTINF:-1 tvg-id="好学生" tvg-name="好学生" tvg-logo="https://live.fanmingming.com/tv/好学生.png" group-title="BeiJing_unicom",好学生
-http://123.118.54.158:8686/rtp/239.3.1.81:4120
+http://124.65.0.27:20000/rtp/239.3.1.81:4120
 #EXTINF:-1 tvg-id="山东教育" tvg-name="山东教育" tvg-logo="https://live.fanmingming.com/tv/山东教育.png" group-title="BeiJing_unicom",山东教育
-http://123.118.54.158:8686/rtp/239.3.1.52:4120
+http://124.65.0.27:20000/rtp/239.3.1.52:4120
 #EXTINF:-1 tvg-id="戏曲" tvg-name="戏曲" tvg-logo="https://live.fanmingming.com/tv/戏曲.png" group-title="BeiJing_unicom",戏曲
-http://123.118.54.158:8686/rtp/239.3.1.78:4120
+http://124.65.0.27:20000/rtp/239.3.1.78:4120
 #EXTINF:-1 tvg-id="收视指南" tvg-name="收视指南" tvg-logo="https://live.fanmingming.com/tv/收视指南.png" group-title="BeiJing_unicom",收视指南
-http://123.118.54.158:8686/rtp/239.3.1.193:8012
+http://124.65.0.27:20000/rtp/239.3.1.193:8012
 #EXTINF:-1 tvg-id="早教" tvg-name="早教" tvg-logo="https://live.fanmingming.com/tv/早教.png" group-title="BeiJing_unicom",早教
-http://123.118.54.158:8686/rtp/239.3.1.79:4120
+http://124.65.0.27:20000/rtp/239.3.1.79:4120
 #EXTINF:-1 tvg-id="武侠剧场" tvg-name="武侠剧场" tvg-logo="https://live.fanmingming.com/tv/武侠剧场.png" group-title="BeiJing_unicom",武侠剧场
-http://123.118.54.158:8686/rtp/239.3.1.90:4120
+http://124.65.0.27:20000/rtp/239.3.1.90:4120
 #EXTINF:-1 tvg-id="武术" tvg-name="武术" tvg-logo="https://live.fanmingming.com/tv/武术.png" group-title="BeiJing_unicom",武术
-http://123.118.54.158:8686/rtp/239.3.1.87:4120
+http://124.65.0.27:20000/rtp/239.3.1.87:4120
 #EXTINF:-1 tvg-id="爱生活" tvg-name="爱生活" tvg-logo="https://live.fanmingming.com/tv/爱生活.png" group-title="BeiJing_unicom",爱生活
-http://123.118.54.158:8686/rtp/239.3.1.86:4120
+http://124.65.0.27:20000/rtp/239.3.1.86:4120
 #EXTINF:-1 tvg-id="美人" tvg-name="美人" tvg-logo="https://live.fanmingming.com/tv/美人.png" group-title="BeiJing_unicom",美人
-http://123.118.54.158:8686/rtp/239.3.1.73:4120
+http://124.65.0.27:20000/rtp/239.3.1.73:4120
 #EXTINF:-1 tvg-id="美妆" tvg-name="美妆" tvg-logo="https://live.fanmingming.com/tv/美妆.png" group-title="BeiJing_unicom",美妆
-http://123.118.54.158:8686/rtp/239.3.1.72:4120
+http://124.65.0.27:20000/rtp/239.3.1.72:4120
 #EXTINF:-1 tvg-id="财富天下" tvg-name="财富天下" tvg-logo="https://live.fanmingming.com/tv/财富天下.png" group-title="BeiJing_unicom",财富天下
-http://123.118.54.158:8686/rtp/239.3.1.53:9136
+http://124.65.0.27:20000/rtp/239.3.1.53:9136
 #EXTINF:-1 tvg-id="足球" tvg-name="足球" tvg-logo="https://live.fanmingming.com/tv/足球.png" group-title="BeiJing_unicom",足球
-http://123.118.54.158:8686/rtp/239.3.1.89:4120
+http://124.65.0.27:20000/rtp/239.3.1.89:4120
 #EXTINF:-1 tvg-id="金鹰卡通" tvg-name="金鹰卡通" tvg-logo="https://live.fanmingming.com/tv/金鹰卡通.png" group-title="BeiJing_unicom",金鹰卡通
-http://123.118.54.158:8686/rtp/239.3.1.51:9252
+http://124.65.0.27:20000/rtp/239.3.1.51:9252
 #EXTINF:-1 tvg-id="鉴赏" tvg-name="鉴赏" tvg-logo="https://live.fanmingming.com/tv/鉴赏.png" group-title="BeiJing_unicom",鉴赏
-http://123.118.54.158:8686/rtp/239.3.1.82:4120
+http://124.65.0.27:20000/rtp/239.3.1.82:4120
 #EXTINF:-1 tvg-id="音乐现场" tvg-name="音乐现场" tvg-logo="https://live.fanmingming.com/tv/音乐现场.png" group-title="BeiJing_unicom",音乐现场
-http://123.118.54.158:8686/rtp/239.3.1.70:4120
+http://124.65.0.27:20000/rtp/239.3.1.70:4120
 #EXTINF:-1 tvg-id="高网" tvg-name="高网" tvg-logo="https://live.fanmingming.com/tv/高网.png" group-title="BeiJing_unicom",高网
-http://123.118.54.158:8686/rtp/239.3.1.88:4120
+http://124.65.0.27:20000/rtp/239.3.1.88:4120
 #EXTINF:-1 tvg-id="魅力时尚" tvg-name="魅力时尚" tvg-logo="https://live.fanmingming.com/tv/魅力时尚.png" group-title="BeiJing_unicom",魅力时尚
-http://123.118.54.158:8686/rtp/239.3.1.196:9012
+http://124.65.0.27:20000/rtp/239.3.1.196:9012
