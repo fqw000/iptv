@@ -1,14 +1,22 @@
 #!/bin/bash
-set -e # 遇到错误时立即退出
-# set -x # 调试模式，打印执行的命令
+set -eo pipefail
 
-# --- 全局配置 ---
-# city_choice=(0) # 选择 0 表示执行全部城市
-city_choice=(2 7 32) # 指定多个城市选项
+# === 全局配置 ===
+DEBUG=0  # 设为1开启调试模式
+MAX_CONCURRENT_TESTS=10      # 最大并发测试数
+MAX_CONCURRENT_SPEED_TESTS=5 # 最大并发测速数
+MAX_RETRIES=3                # 最大重试次数
+RETRY_DELAY=2                # 重试延迟(秒)
 
-# 定义城市选项
-declare -A cities
-cities=(
+# FOFA Cookie (需要定期更新)
+FOFA_COOKIE="_ga=GA1.1.240673.1747447102; __fcd=HXOVQHJG6KERUJLF790BA272BE1E39D5; _ga_CX7MDY134G=GS2.1.s1747447102$o1$g1$t1747447616$j0$l0$h0; Hm_lvt_4275507ba9b9ea6b942c7a3f7c66da90=1747617563; isRedirectLang=1; befor_router=; is_mobile=pc"
+
+# 城市选择 (0=全部, 或多个数字)
+# city_choice=(0) # 执行全部
+city_choice=(2 7 32) # 指定多个城市
+
+# 城市数据定义
+declare -A cities=(
     [1]="AnHui_telecom_191 rtp/238.1.78.166:7200 安徽电信 'udpxy && country=\"CN\" && region=\"Anhui\" && org=\"Chinanet\" && protocol=\"http\"'"
     [2]="BeiJing_unicom_145 rtp/239.3.1.129:8008 北京联通 'udpxy && country=\"CN\" && region=\"Beijing\" && org=\"China Unicom Beijing Province Network\" && protocol=\"http\"'"
     [3]="ChongQing_telecom_161 rtp/235.254.196.249:1268 重庆电信 'udpxy && country=\"CN\" && region=\"Chongqing\" && org=\"Chinanet\" && protocol=\"http\"'"
@@ -48,11 +56,11 @@ cities=(
     [37]="ZheJiang_telecom_320 udp/233.50.201.100:5140 浙江电信 'udpxy && country=\"CN\" && region=\"Zhejiang\" && org=\"Chinanet\" && protocol=\"http\"'"
 )
 
-# --- 文件和目录定义 ---
+# === 文件和目录定义 ===
 IP_DIR="./ip"
-# 使用 mktemp 创建一个唯一的临时文件目录，更安全
-TMP_DIR=$(mktemp -d) 
-FOFA_SEARCH_RESULT_HTML="${TMP_DIR}/fofa_search_result.html"
+mkdir -p "$IP_DIR"
+
+FOFA_SEARCH_RESULT_HTML="fofa_search_result.html"
 IP_FILE_SUFFIX="_ip.txt"
 VALID_IP_FILE_SUFFIX="_validIP.txt"
 SPEED_TEST_LOG_SUFFIX="_speedtest.log"
@@ -60,52 +68,33 @@ RESULT_IP_FILE_SUFFIX="_result.txt"
 DOMESTIC_CACHES_FILE="domestic_caches.txt"
 MSG_FILE="msg.txt"
 
-# 建议将 Cookie 存放在环境变量或外部文件中，此处为示例
-FOFA_COOKIE="${FOFA_COOKIE:-"your_default_cookie_here"}" # 从环境变量读取，如果没有则使用默认值
+# === 全局状态变量 ===
+declare -a updated_cities=()
+declare -a failed_cities=()
 
-# --- 初始化全局状态变量 ---
-failed_cities=()
-updated_cities=()
+# === 辅助函数 ===
 
-# --- 辅助函数 ---
-
-# NEW: 脚本退出时自动清理临时文件
-cleanup() {
-    echo "正在清理临时文件..."
-    rm -rf "$TMP_DIR"
-    rm -f "${IP_DIR}/*${IP_FILE_SUFFIX}" \
-          "${IP_DIR}/*${VALID_IP_FILE_SUFFIX}" \
-          "${IP_DIR}/*${RESULT_IP_FILE_SUFFIX}" \
-          "*${SPEED_TEST_LOG_SUFFIX}" \
-          "$DOMESTIC_CACHES_FILE" \
-          "tmp.list" \
-          "output.list" \
-          "$MSG_FILE"
-    echo "清理完毕。"
-}
-trap cleanup EXIT
-
-# NEW: 检查依赖的命令是否存在
-check_dependencies() {
-    local missing_deps=()
-    for cmd in curl nc bc base64 grep sed awk sort mktemp; do
-        if ! command -v "$cmd" &> /dev/null; then
-            missing_deps+=("$cmd")
-        fi
-    done
-
-    if [ ${#missing_deps[@]} -gt 0 ]; then
-        echo "错误：缺少必要的命令: ${missing_deps[*]}. 请先安装它们。" >&2
-        exit 1
-    fi
+# 日志函数
+log() {
+    local level=$1
+    local message=$2
+    local timestamp=$(date "+%Y-%m-%d %H:%M:%S")
+    
+    case $level in
+        ERROR) echo -e "\033[1;31m[$timestamp] [$level] $message\033[0m" >&2 ;;
+        WARNING) echo -e "\033[1;33m[$timestamp] [$level] $message\033[0m" ;;
+        SUCCESS) echo -e "\033[1;32m[$timestamp] [$level] $message\033[0m" ;;
+        INFO) echo -e "\033[1;37m[$timestamp] [$level] $message\033[0m" ;;
+        DEBUG) [ "$DEBUG" = "1" ] && echo -e "\033[1;36m[$timestamp] [$level] $message\033[0m" ;;
+        *) echo "[$timestamp] [$level] $message" ;;
+    esac
 }
 
-
-# 函数：URL 编码
+# URL编码
 urlencode() {
-    local old_lang=$LANG
+    old_lang=$LANG
     LANG=C
-    local old_lc_collate=$LC_COLLATE
+    old_lc_collate=$LC_COLLATE
     LC_COLLATE=C
 
     local length="${#1}"
@@ -121,194 +110,274 @@ urlencode() {
     LC_COLLATE=$old_lc_collate
 }
 
-# 函数：获取 Fofa IP 列表
-get_fofa_ips() {
-    local city=$1
-    local url_fofa=$2
-    local ipfile="${IP_DIR}/${city}${IP_FILE_SUFFIX}"
+# 带重试的curl请求
+curl_with_retry() {
+    local url=$1
+    local output=$2
+    local attempt=0
+    local success=0
 
-    echo "=============== fofa查找 ${city} 当前可用ip ================="
-    # 使用 -s 静默模式，-L 跟踪重定向，--fail 在服务器错误时无声失败并返回22
-    if ! curl -sL --fail -o "$FOFA_SEARCH_RESULT_HTML" "$url_fofa" -H "Cookie: ${FOFA_COOKIE}"; then
-        echo "错误：curl 无法获取 ${city} fofa数据 (可能网络问题或Cookie失效)。"
+    while [ $attempt -lt $MAX_RETRIES ]; do
+        if curl -s -L -o "$output" "$url" -H "Cookie: ${FOFA_COOKIE}"; then
+            success=1
+            break
+        fi
+        attempt=$((attempt+1))
+        log WARNING "请求失败 (尝试 $attempt/$MAX_RETRIES), 等待 $RETRY_DELAY 秒后重试..."
+        sleep $RETRY_DELAY
+    done
+
+    if [ $success -eq 0 ]; then
+        log ERROR "无法获取数据，URL: $url"
         return 1
     fi
-
-    if [[ ! -s "$FOFA_SEARCH_RESULT_HTML" ]]; then
-        echo "错误：Fofa 返回内容为空，无法获取 ${city} fofa数据。"
-        return 1
-    fi
-
-    # 提取 IP 地址
-    grep -oE '[0-9]+\.[0-9]+\.[0-9]+\.[0-9]+:[0-9]+' "$FOFA_SEARCH_RESULT_HTML" | sort -u >"$ipfile"
-    
-    if [ ! -s "$ipfile" ]; then
-        echo "警告：未从 Fofa 页面提取到任何 IP 地址，请检查 Fofa Cookie 或查询条件。"
-        return 1
-    fi
-
-    echo "ip提取完成。$ipfile"
-    echo "-------------------------"
-    cat "$ipfile"
     return 0
 }
 
-# 函数：并发测试 IP 连通性 (使用 nc)
-# UPDATED: 使用 `nc` 退出码判断，更可靠
+# 从FOFA获取IP
+get_fofa_ips() {
+    local city=$1
+    local query=$2
+    local ipfile="$IP_DIR/${city}${IP_FILE_SUFFIX}"
+    local fofa_html="$IP_DIR/$FOFA_SEARCH_RESULT_HTML"
+
+    log INFO "正在获取 ${city} 的IP列表..."
+    
+    local encoded_query=$(echo "$query" | tr -d "'" | base64 -w 0)
+    local url_fofa="https://en.fofa.info/result?qbase64=$encoded_query"
+
+    if ! curl_with_retry "$url_fofa" "$fofa_html"; then
+        return 1
+    fi
+
+    # 检查错误页面
+    if grep -q "errorPage" "$fofa_html"; then
+        local error_message=$(grep -oP '<p class="error-text"[^>]*>.*?</p>' "$fofa_html" | sed -n 's/<[^>]*>//gp')
+        log ERROR "FOFA返回错误: ${error_message:-未知错误}"
+        return 1
+    fi
+
+    # 提取IP
+    grep -oE '[0-9]+\.[0-9]+\.[0-9]+\.[0-9]+:[0-9]+' "$fofa_html" | sort -u > "$ipfile"
+    
+    if [ ! -s "$ipfile" ]; then
+        log WARNING "未提取到有效IP地址"
+        return 1
+    fi
+
+    log SUCCESS "获取到 $(wc -l < "$ipfile") 个IP地址"
+    return 0
+}
+
+# 并发测试IP连通性
 test_ip_connectivity_concurrent() {
     local ip_input_file=$1
     local valid_ip_output_file=$2
-    local MAX_PROCS=20 # 设置最大并发数
+    local tmp_fifo="/tmp/$$.fifo"
 
-    echo "============= 开始并发测试 IP 连通性 (nc) ==============="
-    rm -f "$valid_ip_output_file" # 清空旧的有效 IP 文件
+    log INFO "开始并发测试IP连通性 (最大并发数: $MAX_CONCURRENT_TESTS)"
+    
+    rm -f "$valid_ip_output_file"
+    mkfifo "$tmp_fifo"
+    exec 3<>"$tmp_fifo"
+    rm -f "$tmp_fifo"
 
-    local fifo="${TMP_DIR}/fifo_$$"
-    mkfifo "$fifo"
-    exec 3<>"$fifo"
-    rm -f "$fifo"
-
-    for ((i = 0; i < MAX_PROCS; i++)); do
-        echo
-    done >&3
+    for ((i=0; i<MAX_CONCURRENT_TESTS; i++)); do
+        echo >&3
+    done
 
     while IFS= read -r ip; do
-        read -ru 3 # 从并发槽位中取出一个令牌
+        read -u 3
         {
-            local host=${ip%:*}
-            local port=${ip#*:}
-            # 使用nc检测连通性，超时1秒，检查退出码
-            if nc -w 1 -z "$host" "$port" &> /dev/null; then
-                echo "$ip" >>"$valid_ip_output_file"
+            local tmp_ip="${ip//:/ }"
+            if nc -w 1 -v -z $tmp_ip 2>&1 | grep -q "succeeded"; then
+                echo "$ip" >> "$valid_ip_output_file"
+                log DEBUG "测试通过: $ip"
+            else
+                log DEBUG "测试失败: $ip"
             fi
-            echo >&3 # 完成后归还一个令牌
+            echo >&3
         } &
-    done <"$ip_input_file"
-    wait # 等待所有后台进程完成
-    exec 3>&- # 关闭管道
+    done < "$ip_input_file"
+    
+    wait
+    exec 3>&-
 
     if [ ! -s "$valid_ip_output_file" ]; then
-        echo "当前无可用的 IP，请稍候重试。"
+        log WARNING "没有可用的有效IP"
         return 1
     fi
-    echo "连通性测试完成，有效 IP 数量: $(wc -l <"$valid_ip_output_file")"
+
+    log SUCCESS "找到 $(wc -l < "$valid_ip_output_file") 个有效IP"
     return 0
 }
 
-# 函数：并发测试 IP 速度 (使用 curl)
-# 参数: $1 - 有效 IP 输入文件, $2 - 流路径, $3 - 城市名, $4 - 测速日志输出文件
+# 测速函数
+test_single_ip_speed() {
+    local ip=$1
+    local stream_path=$2
+    local url="http://$ip/$stream_path"
+    
+    local speed_bytes=$(curl -s -o /dev/null --connect-timeout 3 --max-time 10 -w "%{speed_download}" "$url" || echo 0)
+    local speed_display=""
+    
+    if (( $(echo "$speed_bytes >= 1048576" | bc -l) )); then
+        speed_display=$(printf "%.2fMiB/s" $(echo "$speed_bytes / 1048576" | bc -l))
+    elif (( $(echo "$speed_bytes >= 1024" | bc -l) )); then
+        speed_display=$(printf "%.2fKiB/s" $(echo "$speed_bytes / 1024" | bc -l))
+    else
+        speed_display="${speed_bytes}B/s"
+    fi
+    
+    echo "$ip $speed_display"
+}
+
+# 并发测速
 test_ip_speed_concurrent() {
     local valid_ip_input_file=$1
     local stream_path=$2
-    local city=$3 # city 参数保留，以备将来使用
+    local city=$3
     local speed_log_file=$4
-    local MAX_PROCS=10 # 设置最大并发数
+    local tmp_fifo="/tmp/$$.fifo"
 
-    echo "============= 检索到有效 IP, 开始并发测速 (curl) ==============="
-    rm -f "$speed_log_file" # 清空旧的测速日志
-
-    local fifo="${TMP_DIR}/fifo_$$"
-    mkfifo "$fifo"
-    exec 3<>"$fifo"
-    rm -f "$fifo"
-
-    for ((i = 0; i < MAX_PROCS; i++)); do
-        echo
-    done >&3
-
-    local i=0
-    local linescount=$(wc -l <"$valid_ip_input_file")
+    log INFO "开始并发测速 (最大并发数: $MAX_CONCURRENT_SPEED_TESTS)"
     
-    # 并发处理每个IP
+    rm -f "$speed_log_file"
+    mkfifo "$tmp_fifo"
+    exec 3<>"$tmp_fifo"
+    rm -f "$tmp_fifo"
+
+    for ((i=0; i<MAX_CONCURRENT_SPEED_TESTS; i++)); do
+        echo >&3
+    done
+
+    local total_ips=$(wc -l < "$valid_ip_input_file")
+    local processed=0
+
     while IFS= read -r ip; do
-        read -ru 3 # 从并发槽位中取出一个令牌
+        read -u 3
         {
-            i=$((i + 1))
-            local url="http://${ip}/${stream_path}"
-            # 使用 curl 的 --write-out 选项获取下载速度
-            local speed_bytes
-            speed_bytes=$(curl -s -o /dev/null --connect-timeout 3 --max-time 10 -w "%{speed_download}" "$url")
-            speed_bytes=${speed_bytes%.*} # 去掉小数部分，转为整数
-
-            if [[ -n "$speed_bytes" && "$speed_bytes" -gt 0 ]]; then
-                # 直接记录IP和速度（Bytes/s），便于后续统一处理
-                echo "$ip $speed_bytes" >>"$speed_log_file"
-                # 计算可读的速度用于实时显示
-                local speed_display
-                if (( speed_bytes >= 1048576 )); then # 1MB = 1024*1024 Bytes
-                    speed_display=$(printf "%.2fMiB/s" "$(echo "$speed_bytes / 1048576" | bc -l)")
-                elif (( speed_bytes >= 1024 )); then # 1KB = 1024 Bytes
-                    speed_display=$(printf "%.2fKiB/s" "$(echo "$speed_bytes / 1024" | bc -l)")
-                else
-                    speed_display="${speed_bytes}B/s"
+            processed=$((processed + 1))
+            log INFO "测速进度: $processed/$total_ips - $ip"
+            
+            local best_speed=0
+            local total_speed=0
+            local valid_tests=0
+            
+            # 测试3次取最佳值
+            for ((i=1; i<=3; i++)); do
+                local result=$(test_single_ip_speed "$ip" "$stream_path")
+                local current_speed=$(echo "$result" | awk '{print $2}' | grep -oE '[0-9.]+')
+                local unit=$(echo "$result" | awk '{print $2}' | grep -oE '[A-Za-z]+/s')
+                
+                if [ -n "$current_speed" ] && [ "$current_speed" != "0" ]; then
+                    # 统一转换为KB/s比较
+                    case $unit in
+                        MiB/s) current_speed_kb=$(echo "$current_speed * 1024" | bc) ;;
+                        KiB/s) current_speed_kb="$current_speed" ;;
+                        B/s) current_speed_kb=$(echo "$current_speed / 1024" | bc -l) ;;
+                        *) current_speed_kb=0 ;;
+                    esac
+                    
+                    total_speed=$(echo "$total_speed + $current_speed_kb" | bc -l)
+                    valid_tests=$((valid_tests + 1))
+                    
+                    if (( $(echo "$current_speed_kb > $best_speed" | bc -l) )); then
+                        best_speed=$current_speed_kb
+                    fi
                 fi
-                echo "第 $i/$linescount 个：$ip $speed_display"
+                sleep 1
+            done
+            
+            if [ $valid_tests -gt 0 ]; then
+                local avg_speed_kb=$(echo "$total_speed / $valid_tests" | bc -l)
+                # 转换回合适的单位显示
+                if (( $(echo "$avg_speed_kb >= 1024" | bc -l) )); then
+                    avg_speed_display=$(printf "%.2fMiB/s" $(echo "$avg_speed_kb / 1024" | bc -l))
+                else
+                    avg_speed_display=$(printf "%.2fKiB/s" "$avg_speed_kb")
+                fi
+                
+                echo "$ip $avg_speed_display" >> "$speed_log_file"
+                log DEBUG "测速结果: $ip 平均: $avg_speed_display"
             else
-                 echo "第 $i/$linescount 个：$ip 测速失败或速度为0"
+                log DEBUG "测速失败: $ip"
             fi
-
-            echo >&3 # 完成后归还一个令牌
+            
+            echo >&3
         } &
-    done <"$valid_ip_input_file"
-    wait # 等待所有后台进程完成
-    exec 3>&- # 关闭管道
+    done < "$valid_ip_input_file"
+    
+    wait
+    exec 3>&-
 
     if [ ! -s "$speed_log_file" ]; then
-        echo "警告：未生成任何有效的测速结果。"
+        log WARNING "没有生成测速结果"
         return 1
     fi
-    echo "测速完成。"
+
+    log SUCCESS "测速完成"
     return 0
 }
 
-
-# --- 主处理函数 ---
-# 参数: $1 - 城市名, $2 - 流路径, $3 - Fofa 查询 URL
+# 处理单个城市
 process_city() {
-    local city=$1
-    local stream=$2
-    # local channel_key=$3 # 未使用，保留
-    local url_fofa=$4
-
-    mkdir -p "${IP_DIR}" # 确保 IP 目录存在
-
-    local ipfile="${IP_DIR}/${city}${IP_FILE_SUFFIX}"
-    local validIP="${IP_DIR}/${city}${VALID_IP_FILE_SUFFIX}"
-    local template="../multicastSource/${city}.txt"
-    local speed_log_file="${city}${SPEED_TEST_LOG_SUFFIX}"
-    local result_ip_file="${IP_DIR}/${city}${RESULT_IP_FILE_SUFFIX}"
-
-    # 1. 获取 Fofa IP 列表
-    if ! get_fofa_ips "$city" "$url_fofa"; then
+    local option=$1
+    IFS=' ' read -r city stream channel_key query <<<"${cities[$option]}"
+    local url_fofa_query=$(echo "$query" | tr -d "'")
+    
+    log INFO "开始处理城市: $city"
+    
+    # 1. 获取IP列表
+    if ! get_fofa_ips "$city" "$url_fofa_query"; then
         failed_cities+=("$city")
-        return
+        return 1
     fi
 
     # 2. 测试连通性
+    local ipfile="$IP_DIR/${city}${IP_FILE_SUFFIX}"
+    local validIP="$IP_DIR/${city}${VALID_IP_FILE_SUFFIX}"
+    
     if ! test_ip_connectivity_concurrent "$ipfile" "$validIP"; then
         failed_cities+=("$city")
-        return
+        return 1
     fi
 
-    # 3. 将当前在用 IP 加入测速队列
-    local ip_in_use
-    ip_in_use=$(grep -oPm 1 'http://\K[\d.]+:\d+' "$template" || true) # 使用 || true 避免在文件不存在或无匹配时出错
-    if [[ -n "$ip_in_use" ]] && ! grep -qF "$ip_in_use" "$validIP"; then
-        sed -i "1i${ip_in_use}" "$validIP"
-        echo "现有 IP: ${ip_in_use} 已加入测速队列。"
+    # 3. 添加当前使用中的IP到测速列表
+    local template="../multicastSource/${city}.txt"
+    local ipinuse=$(grep -oPm1 'http://\K[\d.]+:\d+' "$template" 2>/dev/null || true)
+    
+    if [ -n "$ipinuse" ] && ! grep -q "$ipinuse" "$validIP"; then
+        sed -i "1i${ipinuse}" "$validIP"
+        log INFO "添加当前使用IP到测速列表: $ipinuse"
     fi
 
     # 4. 测速
+    local speed_log_file="${city}${SPEED_TEST_LOG_SUFFIX}"
+    
     if ! test_ip_speed_concurrent "$validIP" "$stream" "$city" "$speed_log_file"; then
         failed_cities+=("$city")
-        return
+        return 1
     fi
 
-    # 5. 对结果进行排序，格式化并选出最佳 IP
-    # awk-sort-awk 管道：1. 读取ip和速度(bytes) 2. 按速度降序排 3. 格式化速度单位并输出
-    sort -k2 -nr "$speed_log_file" | awk '
-    !seen[$1]++ {
-        ip = $1; speed_bytes = $2;
+    # 5. 选择最佳IP
+    local result_ip_file="$IP_DIR/${city}${RESULT_IP_FILE_SUFFIX}"
+    awk '{
+        ip = $1; speed_str = $2;
+        gsub(/MiB\/s/, "", speed_str);
+        gsub(/KiB\/s/, "", speed_str);
+        gsub(/B\/s/, "", speed_str);
+
+        if ($2 ~ /MiB\/s/) {
+            speed_bytes = speed_str * 1048576;
+        } else if ($2 ~ /KiB\/s/) {
+            speed_bytes = speed_str * 1024;
+        } else {
+            speed_bytes = speed_str;
+        }
+        print speed_bytes " " ip;
+    }' "$speed_log_file" | sort -nr | awk '{
+        ip = $2; speed_bytes = $1;
         if (speed_bytes >= 1048576) {
             speed_display = sprintf("%.2fMiB/s", speed_bytes / 1048576);
         } else if (speed_bytes >= 1024) {
@@ -317,166 +386,193 @@ process_city() {
             speed_display = sprintf("%dB/s", speed_bytes);
         }
         print ip " " speed_display;
-    }' | head -n 10 >"$result_ip_file"
+    }' | uniq | head -n 10 > "$result_ip_file"
 
-    echo "最佳 IP 结果 ${result_ip_file} 内容:"
-    cat "$result_ip_file"
-
-    local best_ip
-    best_ip=$(awk 'NR==1{print $1}' "$result_ip_file")
-
-    if [[ -z "$best_ip" ]]; then
-        echo "当前无有效 IP，跳过更新 ${city}。"
+    # 6. 更新模板文件
+    local best_ip=$(awk 'NR==1{print $1}' "$result_ip_file")
+    if [ -z "$best_ip" ]; then
+        log WARNING "未找到最佳IP"
         failed_cities+=("$city")
-        return
+        return 1
     fi
 
-    echo "最佳 IP: $best_ip"
-
-    # 6. 更新模板文件和生成 M3U
-    sed -i -E "s|(https?://)[^/:]+(:[0-9]+)?|\1${best_ip}|g" "$template"
-    echo "$template 已更新！"
+    sed -Ei "s|(https?://)[^/:]*(:[0-9]+)?|\1$best_ip|g" "$template"
+    bash ../rtp2m3u.sh "$template"
     
-    if [ -f ../rtp2m3u.sh ]; then
-        bash ../rtp2m3u.sh "$template"
-        echo "$template m3u 已更新！"
-    else
-        echo "警告: ../rtp2m3u.sh 脚本不存在，跳过 m3u 生成。"
-    fi
-    
-    cat "$template" >>"$DOMESTIC_CACHES_FILE"
+    # 7. 更新结果
+    cat "$template" >> "$DOMESTIC_CACHES_FILE"
     updated_cities+=("$city")
-    printf " %-24s: %s\n" "${city}" "${best_ip}" >>"$MSG_FILE"
-}
-
-# --- 主执行流程 ---
-
-# NEW: 检查依赖
-check_dependencies
-
-# 初始化文件
-> "$DOMESTIC_CACHES_FILE"
-> "$MSG_FILE"
-
-# 处理城市选择
-process_options() {
-    local option=$1
-    if [[ -n "${cities[$option]}" ]]; then
-        # 使用 read -r -a 将字符串分割到数组，避免带空格的查询问题
-        local -a city_details
-        read -r -a city_details <<< "${cities[$option]}"
-        
-        local city="${city_details[0]}"
-        local stream="${city_details[1]}"
-        # channel_key is city_details[2]
-        # 从第四个元素开始都是查询部分
-        local query_part="${city_details[@]:3}"
-        # 移除查询两端的单引号
-        query_part="${query_part#\'}"
-        query_part="${query_part%\'}"
-        
-        local url_fofa="https://en.fofa.info/result?qbase64=$(echo -n "$query_part" | base64 -w 0)"
-        process_city "$city" "$stream" "$url_fofa"
-    else
-        echo "选择无法匹配：请检查输入 $option。"
-    fi
-}
-
-if [ ${#city_choice[@]} -eq 1 ] && [ ${city_choice[0]} -eq 0 ]; then
-    for key in "${!cities[@]}"; do
-        process_options "$key"
-    done
-else
-    for key in "${city_choice[@]}"; do
-        process_options "$key"
-    done
-fi
-
-
-# domestic.txt 频道处理
-echo "============= 开始处理 domestic.txt 频道列表 ============="
-if grep -q "http" "$DOMESTIC_CACHES_FILE" && [ -s "$DOMESTIC_CACHES_FILE" ]; then
-    # 对所有更新的源进行去重和格式化处理
-    cat "$DOMESTIC_CACHES_FILE" | \
-    grep -vP '购|購物|单音轨|画中画|购物|测试|精选|#genre#|https?-' | \
-    sed 's/CCTV\([^-]\)/CCTV-\1/g' | \
-    sed -E 's/[[:space:]]*(高清|HD|\[高清\]|\[超清\]|\[HDR\])//g' | \
-    awk -F, '!seen[$1]++' | \
-    sort -t, -k1,1 -V > tmp.list
-
-    # 异常频道处理
-    sed -i '/＋/d; /CCTV-4 中文国际 欧洲/d; /CCTV-4 中文国际 美洲/d; /CCTV-4欧洲/d; /CCTV-4美洲/d; /CCTV-16 奥林匹克/d' tmp.list
-
-    # --- 开始构建最终列表 output.list ---
-    {
-        echo '中央电视台,#genre#'
-        grep 'CCTV' tmp.list
-
-        echo '卫视频道,#genre#'
-        grep '卫视' tmp.list | sort -t, -k1,1
-
-        echo '香港,#genre#'
-        grep -iE '凤凰|星空|channel-?v' tmp.list
-        echo '香港卫视,http://zhibo.hkstv.tv/livestream/mutfysrq/playlist.m3u8'
-        echo '星光影视,http://ali.hlspull.yximgs.com/live/zxcvbnm9852.flv'
-
-        echo 'theTvApp,#genre#'
-        cat '../thetvapp/thetvapplist.txt' 2>/dev/null || echo "# a"
-
-        echo 'moveOnJoy,#genre#'
-        cat '../MoveOnJoy.txt' 2>/dev/null || echo "# a"
-
-        echo '其他频道,#genre#'
-        grep -iEv 'CCTV|卫视|凤凰|星空|channel-?v|动画|动漫|少儿|儿童|卡通|炫动|baby|disney|nick|boomerang|cartoon|discovery-?family|[^党员]教育|课堂|空中|学习|学堂|中教|科教' tmp.list
-
-        echo '教育,#genre#'
-        grep -iE '[^党员]教育|课堂|空中|学习|学堂|中教|科教' tmp.list | sort -V
-
-        echo '动画,#genre#'
-        grep -iE '动画|动漫|少儿|儿童|卡通|炫动|baby|disney|nick|boomerang|cartoon|discovery-?family' tmp.list | sort -V
-    } > output.list
-
-    mv output.list domestic.txt
+    printf " %24s: %s\n" "${city}" "${best_ip}" >> "$MSG_FILE"
     
-    # 生成 M3U 文件
-    echo '#EXTM3U' > domestic.m3u
-    # 确保文件存在，如果不存在则忽略错误
-    cat ../4gtv.txt 2>/dev/null | grep -vE '^#EXTM3U$' >> domestic.m3u
-    cat domestic.txt | grep -vE '^#EXTM3U$' >> domestic.m3u
-    echo "domestic.txt 和 domestic.m3u 已更新。"
-else
-    echo "警告：${DOMESTIC_CACHES_FILE} 无有效内容，不执行 domestic.txt 和 domestic.m3u 更新。"
-    echo "无有效文件，不执行更新！" > "$MSG_FILE"
-fi
+    log SUCCESS "城市 $city 处理完成，最佳IP: $best_ip"
+    return 0
+}
 
-# --- Bark 通知 ---
-# 只有在 MSG_FILE 有内容时才发送（即至少有一个城市被处理）
-if [ -s "$MSG_FILE" ]; then
-    echo "============= 发送 Bark 通知 ============="
-    # 构建消息头部
-    final_msg="=========== 国内直播源 ===========\n"
-    final_msg+="更新时间:$(TZ='Asia/Shanghai' date +%Y/%m/%d/%H:%M:%S)\n\n"
-    final_msg+=$(cat "$MSG_FILE")
+# 处理频道列表
+process_domestic_list() {
+    log INFO "开始处理频道列表..."
+    
+    # 检查输入文件
+    if ! grep -q "http" "$DOMESTIC_CACHES_FILE" || [ ! -s "$DOMESTIC_CACHES_FILE" ]; then
+        log WARNING "无有效内容，跳过更新"
+        echo "无有效文件，不执行更新！" >> "$MSG_FILE"
+        return 1
+    fi
 
-    # 添加成功和失败列表
-    final_msg+="\n\n${#updated_cities[@]}个省市数据已更新：\n"
+    # 1. 准备基础文件
+    cp "$DOMESTIC_CACHES_FILE" domestic.txt
+    cp ../multicastSource/BeiJing_unicom_145.m3u ../rtp.m3u 2>/dev/null || true
+
+    # 2. 创建临时文件
+    local temp_file=$(mktemp)
+    
+    # 3. 过滤和处理频道
+    grep -vP '购|購物|单音轨|画中画|购物|测试|精选|#genre#|https?-' "$DOMESTIC_CACHES_FILE" | \
+    sed -e 's/CCTV\([^-]\)/CCTV-\1/g' \
+        -e 's/[[:space:]]*\(高清\|HD\|\[高清\]\|\[超清\]\|\[HDR\]\)//g' | \
+    awk -F, '{
+        name = $1;
+        gsub(/[[:space:]]+/, " ", name);
+        sub(/^ /, "", name);
+        sub(/ $/, "", name);
+        
+        # 修正: 下面的 if 语句缺少一个右括号
+        if (!(name in best) || (length($0) > length(best[name]))) {
+            best[name] = $0;
+        }
+    } END {
+        for (name in best) {
+            print best[name];
+        }
+    }' | \
+    sort -t, -k1,1 -V | \
+    sed -e '/＋/d' \
+        -e '/CCTV-4 中文国际 欧洲/d' \
+        -e '/CCTV-4 中文国际 美洲/d' \
+        -e '/CCTV-4欧洲/d' \
+        -e '/CCTV-4美洲/d' \
+        -e '/CCTV-16 奥林匹克/d' > "$temp_file"
+
+    # 4. 生成分类频道列表
+    echo "中央电视台,#genre#" > domestic.txt
+    grep "CCTV" "$temp_file" >> domestic.txt
+
+    echo "卫视频道,#genre#" >> domestic.txt
+    grep "卫视" "$temp_file" | sort -t, -k1,1 >> domestic.txt
+
+    echo "香港频道,#genre#" >> domestic.txt
+    grep -iE '凤凰|星空|channel-?v' "$temp_file" >> domestic.txt
+    echo "香港卫视,http://zhibo.hkstv.tv/livestream/mutfysrq/playlist.m3u8" >> domestic.txt
+    echo "星光影视,http://ali.hlspull.yximgs.com/live/zxcvbnm9852.flv" >> domestic.txt
+
+    echo "theTvApp,#genre#" >> domestic.txt
+    [ -f '../thetvapp/thetvapplist.txt' ] && cat '../thetvapp/thetvapplist.txt' >> domestic.txt
+
+    echo "moveOnJoy,#genre#" >> domestic.txt
+    [ -f '../MoveOnJoy.txt' ] && cat '../MoveOnJoy.txt' >> domestic.txt
+
+    echo "教育频道,#genre#" >> domestic.txt
+    grep -iE '[^党员]教育|课堂|空中|学习|学堂|中教|科教' "$temp_file" | sort -V >> domestic.txt
+
+    echo "动画频道,#genre#" >> domestic.txt
+    grep -iE '动画|动漫|少儿|儿童|卡通|炫动|baby|disney|nick|boomerang|cartoon|discovery-?family' "$temp_file" | sort -V >> domestic.txt
+
+    echo "其他频道,#genre#" >> domestic.txt
+    grep -iEv 'CCTV|卫视|凤凰|星空|channel-?v|动画|动漫|少儿|儿童|卡通|炫动|baby|disney|nick|boomerang|cartoon|discovery-?family|[^党员]教育|课堂|空中|学习|学堂|中教|科教' "$temp_file" >> domestic.txt
+
+    # 5. 生成M3U文件
+    echo "#EXTM3U" > domestic.m3u
+    [ -f '../4gtv.txt' ] && grep -vE '^#EXTM3U$' '../4gtv.txt' >> domestic.m3u
+    grep -vE '^#EXTM3U$' domestic.txt >> domestic.m3u
+
+    rm "$temp_file"
+    log SUCCESS "频道列表处理完成"
+}
+
+# 发送通知
+send_notification() {
+    log INFO "准备发送通知..."
+    
+    # 消息头部
+    sed -i "1i\\
+=========== 国内直播源 ===========\\
+更新时间:$(TZ='Asia/Shanghai' date +%Y/%m/%d/%H:%M:%S)\\
+" "$MSG_FILE"
+
+    # 更新成功的城市
+    printf "\n%s个省市数据已更新：\n" "${#updated_cities[@]}" >> "$MSG_FILE"
     if [ ${#updated_cities[@]} -gt 0 ]; then
-        final_msg+=$(printf " %s |" "${updated_cities[@]}")
+        printf " %s \n" "${updated_cities[@]}" | paste -sd ' | ' - >> "$MSG_FILE"
     else
-        final_msg+=" 无"
+        echo " 无" >> "$MSG_FILE"
     fi
 
-    final_msg+="\n\n${#failed_cities[@]}个省市数据未更新:\n"
+    # 更新失败的城市
+    printf "\n%s个省市数据未更新: \n" "${#failed_cities[@]}" >> "$MSG_FILE"
     if [ ${#failed_cities[@]} -gt 0 ]; then
-        final_msg+=$(printf " %s |" "${failed_cities[@]}")
+        printf " %s \n" "${failed_cities[@]}" | paste -sd ' | ' - >> "$MSG_FILE"
     else
-        final_msg+=" 无"
+        echo " 无" >> "$MSG_FILE"
+    fi
+
+    # 发送Bark通知
+    if [ -n "$BARK_TOKEN" ]; then
+        local msg_urlencode=$(urlencode "$(cat "$MSG_FILE")")
+        curl -s "https://api.day.app/$BARK_TOKEN/github_actions/${msg_urlencode}?isArchive=1" || \
+        log WARNING "Bark通知发送失败"
     fi
     
-    msg_urlencode=$(urlencode "$final_msg")
-    # 使用 || true 避免 curl 失败导致脚本退出
-    curl -s "https://api.day.app/X7a24UtJyBYFHt5Fma7jpP/github_actions/${msg_urlencode}?isArchive=1" || echo "错误: Bark 通知发送失败。"
-fi
+    log SUCCESS "通知发送完成"
+}
 
-echo "脚本执行完毕。"
-# cleanup 函数将通过 trap 自动调用
+# 清理函数
+cleanup() {
+    log INFO "正在清理临时文件..."
+    rm -f "$IP_DIR/$FOFA_SEARCH_RESULT_HTML" "$DOMESTIC_CACHES_FILE" tmp.list
+    for option in "${!cities[@]}"; do
+        IFS=' ' read -r city_name _ _ _ <<<"${cities[$option]}"
+        rm -f "$IP_DIR/${city_name}${IP_FILE_SUFFIX}" \
+              "$IP_DIR/${city_name}${VALID_IP_FILE_SUFFIX}" \
+              "${city_name}${SPEED_TEST_LOG_SUFFIX}"
+    done
+    log SUCCESS "清理完成"
+}
+
+# === 主函数 ===
+main() {
+    # 初始化文件
+    > "$DOMESTIC_CACHES_FILE"
+    > "$MSG_FILE"
+
+    # 处理城市选择
+    if [ ${#city_choice[@]} -eq 1 ] && [ ${city_choice[0]} -eq 0 ]; then
+        log INFO "开始处理所有城市..."
+        for option in "${!cities[@]}"; do
+            process_city "$option" || continue
+        done
+    else
+        log INFO "开始处理指定城市..."
+        for option in "${city_choice[@]}"; do
+            if [ -n "${cities[$option]}" ]; then
+                process_city "$option" || continue
+            else
+                log WARNING "无效的城市选项: $option"
+            fi
+        done
+    fi # <-- 修正: 添加了 fi 来结束 if/else 结构
+
+    # 处理频道列表
+    process_domestic_list
+
+    # 发送通知
+    send_notification
+
+    # 清理
+    cleanup
+    
+    log SUCCESS "脚本执行完毕"
+    exit 0
+}
+
+# === 执行主函数 ===
+main "$@"
