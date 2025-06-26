@@ -558,7 +558,7 @@ main() {
                 log WARNING "无效的城市选项: $option"
             fi
         done
-    done
+
 
     # 处理频道列表
     process_domestic_list
