@@ -387,71 +387,119 @@ else
     done
 fi
 
-# domestic.txt 频道处理
-echo "============= 开始处理 domestic.txt 频道列表 ============="
-# 只有当 domestic_caches.txt 包含有效 http 链接时才更新 domestic.txt
-if grep -q "http" "$DOMESTIC_CACHES_FILE" && [ -s "$DOMESTIC_CACHES_FILE" ]; then
-    # 确保文件更新了以后，复制一个用来共享
-    # 假设 ../multicastSource/BeiJing_unicom_145.m3u 是一个有效的 M3U 文件
-    cat ../multicastSource/BeiJing_unicom_145.m3u > ../rtp.m3u 2>/dev/null || echo "警告: 无法复制 BeiJing_unicom_145.m3u 到 rtp.m3u"
+# domestic.txt 频道处理 - 优化版
+process_domestic_list() {
+    echo "============= 开始优化处理频道列表 =============" | tee -a "$LOG_FILE"
+    
+    # 检查输入文件有效性
+    if ! grep -q "http" "$DOMESTIC_CACHES_FILE" || [ ! -s "$DOMESTIC_CACHES_FILE" ]; then
+        echo "警告：${DOMESTIC_CACHES_FILE} 无有效内容，跳过更新" | tee -a "$LOG_FILE"
+        echo "无有效文件，不执行更新！" >> "$MSG_FILE"
+        return 1
+    fi
 
-    # 对 domestic_caches.txt 进行处理，生成最终的 domestic.txt
-    # 先将所有缓存内容复制到 domestic.txt
+    # 1. 准备基础文件
+    echo ">> 准备基础文件..." | tee -a "$LOG_FILE"
     cat "$DOMESTIC_CACHES_FILE" > domestic.txt
-    # 过滤和格式化
+    cp ../multicastSource/BeiJing_unicom_145.m3u ../rtp.m3u 2>/dev/null || 
+        echo "警告: 无法复制 BeiJing_unicom_145.m3u" | tee -a "$LOG_FILE"
+
+    # 2. 提取IP并测速（如果尚未执行）
+    if [ ! -f "$IP_SPEED_FILE" ]; then
+        perform_ip_speed_test
+    fi
+
+    # 3. 智能频道选择
+    echo ">> 执行智能频道选择..." | tee -a "$LOG_FILE"
+    declare -A ip_scores
+    while IFS=, read -r ip speed _; do
+        [ "$ip" = "IP地址" ] && continue
+        ip_scores["$ip"]=$speed
+    done < "$IP_SPEED_FILE"
+
+    # 4. 高级过滤和处理
+    echo ">> 执行高级过滤和处理..." | tee -a "$LOG_FILE"
+    temp_file=$(mktemp)
+    
+    # 应用多级过滤
     grep -vP '购|購物|单音轨|画中画|购物|测试|精选|#genre#|https?-' domestic.txt | \
-    sed 's/CCTV\([^-]\)/CCTV-\1/g' | \
-    sed -E 's/[[:space:]]*(高清|HD|\[高清\]|\[超清\]|\[HDR\])//g' | \
-    awk -F, '!seen[$1]++' | sort -t, -k1,1 -V >tmp.list
+    sed -e 's/CCTV\([^-]\)/CCTV-\1/g' \
+        -e 's/[[:space:]]*\(高清\|HD\|\[高清\]\|\[超清\]\|\[HDR\]\)//g' | \
+    awk -F, '{
+        # 提取IP并获取评分
+        ip = $2;
+        gsub(/^http:\/\//, "", ip);
+        gsub(/\/.*$/, "", ip);
+        split(ip, parts, ":");
+        ip = parts[1];
+        score = ip_scores[ip] + 0;
+        
+        # 标准化频道名
+        name = $1;
+        gsub(/[[:space:]]+/, " ", name);
+        sub(/^ /, "", name);
+        sub(/ $/, "", name);
+        
+        # 只保留每个频道最高分的版本
+        if (!(name in best) || score > best_score[name]) {
+            best[name] = $0;
+            best_score[name] = score;
+        }
+    } END {
+        for (name in best) {
+            print best[name];
+        }
+    }' | \
+    sort -t, -k1,1 -V | \
+    sed -e '/＋/d' \
+        -e '/CCTV-4 中文国际 欧洲/d' \
+        -e '/CCTV-4 中文国际 美洲/d' \
+        -e '/CCTV-4欧洲/d' \
+        -e '/CCTV-4美洲/d' \
+        -e '/CCTV-16 奥林匹克/d' > "$temp_file"
 
-    # 异常处理
-    sed -i '/＋/d; /CCTV-4 中文国际 欧洲/d; /CCTV-4 中文国际 美洲/d; /CCTV-4欧洲/d; /CCTV-4美洲/d; /CCTV-16 奥林匹克/d' tmp.list
+    # 5. 生成分类输出
+    echo ">> 生成分类频道列表..." | tee -a "$LOG_FILE"
+    echo "中央电视台,#genre#" > domestic.txt
+    grep "CCTV" "$temp_file" >> domestic.txt
 
-    echo '中央电视台,#genre#' > output.list
-    grep 'CCTV' tmp.list >> output.list
+    echo "卫视频道,#genre#" >> domestic.txt
+    grep "卫视" "$temp_file" | sort -t, -k1,1 >> domestic.txt
 
-    echo '卫视频道,#genre#' >> output.list
-    grep '卫视' tmp.list | sort -t, -k1,1 >> output.list
+    echo "香港频道,#genre#" >> domestic.txt
+    grep -iE '凤凰|星空|channel-?v' "$temp_file" >> domestic.txt
+    echo "香港卫视,http://zhibo.hkstv.tv/livestream/mutfysrq/playlist.m3u8" >> domestic.txt
+    echo "星光影视,http://ali.hlspull.yximgs.com/live/zxcvbnm9852.flv" >> domestic.txt
 
-    echo '香港,#genre#' >> output.list
-    grep -iE '凤凰|星空|channel-?v' tmp.list >> output.list
-    echo '香港卫视,http://zhibo.hkstv.tv/livestream/mutfysrq/playlist.m3u8' >> output.list
-    echo '星光影视,http://ali.hlspull.yximgs.com/live/zxcvbnm9852.flv' >> output.list
+    echo "theTvApp,#genre#" >> domestic.txt
+    [ -f '../thetvapp/thetvapplist.txt' ] && cat '../thetvapp/thetvapplist.txt' >> domestic.txt
 
-    # /gangaotai 目前抓取的数据质量太差，还需要调整
-    # echo '港澳台,#genre#' >> output.list
-    # grep -v '#genre#' ../output/hongkong_gat_*.txt >> output.list
-    # grep -v '#genre#' ../output/taiwan_gat_*.txt >> output.list
-    # grep -v '#genre#' ../output/macau_gat_*.txt >> output.list
+    echo "moveOnJoy,#genre#" >> domestic.txt
+    [ -f '../MoveOnJoy.txt' ] && cat '../MoveOnJoy.txt' >> domestic.txt
 
-    echo 'theTvApp,#genre#' >> output.list
-    cat '../thetvapp/thetvapplist.txt' >> output.list
+    echo "教育频道,#genre#" >> domestic.txt
+    grep -iE '[^党员]教育|课堂|空中|学习|学堂|中教|科教' "$temp_file" | sort -V >> domestic.txt
 
-    echo 'moveOnJoy,#genre#' >> output.list
-    cat '../MoveOnJoy.txt' >> output.list
+    echo "动画频道,#genre#" >> domestic.txt
+    grep -iE '动画|动漫|少儿|儿童|卡通|炫动|baby|disney|nick|boomerang|cartoon|discovery-?family' "$temp_file" | sort -V >> domestic.txt
 
-    echo '其他频道,#genre#' >> output.list
-    grep -iEv 'CCTV|卫视|凤凰|星空|channel-?v|动画|动漫|少儿|儿童|卡通|炫动|baby|disney|nick|boomerang|cartoon|discovery-?family|[^党员]教育|课堂|空中|学习|学堂|中教|科教' tmp.list >> output.list
+    echo "其他频道,#genre#" >> domestic.txt
+    grep -iEv 'CCTV|卫视|凤凰|星空|channel-?v|动画|动漫|少儿|儿童|卡通|炫动|baby|disney|nick|boomerang|cartoon|discovery-?family|[^党员]教育|课堂|空中|学习|学堂|中教|科教' "$temp_file" >> domestic.txt
 
-    echo '教育,#genre#' >> output.list
-    grep -iE '[^党员]教育|课堂|空中|学习|学堂|中教|科教' tmp.list | sort -V >> output.list
+    # 6. 生成M3U文件
+    echo ">> 生成M3U文件..." | tee -a "$LOG_FILE"
+    echo "#EXTM3U" > domestic.m3u
+    [ -f '../4gtv.txt' ] && grep -vE '^#EXTM3U$' '../4gtv.txt' >> domestic.m3u
+    grep -vE '^#EXTM3U$' domestic.txt >> domestic.m3u
 
-    echo '动画,#genre#' >> output.list
-    grep -iE '动画|动漫|少儿|儿童|卡通|炫动|baby|disney|nick|boomerang|cartoon|discovery-?family' tmp.list | sort -V >> output.list # 添加 sort -V
+    rm "$temp_file"
+    echo "频道列表优化完成" | tee -a "$LOG_FILE"
+}
 
-    mv output.list domestic.txt
-    # 这里将 pixman 的 4gtv 补充到 domestic.m3u，注意 domestic.m3u 之前可能未被清空
-    # 建议先清空 domestic.m3u 或者明确追加
-    echo '#EXTM3U' > domestic.m3u # 确保 domestic.m3u 从 #EXTM3U 开始
-    grep -vE '^#EXTM3U$' ../4gtv.txt >> domestic.m3u
-    grep -vE '^#EXTM3U$' domestic.txt >> domestic.m3u # 将处理后的 domestic.txt 内容也加入 m3u
-    echo "domestic.txt 和 domestic.m3u 已更新。"
-else
-    echo "警告：${DOMESTIC_CACHES_FILE} 无有效内容，不执行 domestic.txt 和 domestic.m3u 更新。"
-    sed -i '1i 无有效文件，不执行更新！' "$MSG_FILE" # 写入消息文件
-fi
-
-# rm -f "$DOMESTIC_CACHES_FILE" tmp.list # 清理 domestic_caches.txt 和 tmp.list
+# 在原有位置替换为调用新函数
+echo "============= 开始处理 domestic.txt 频道列表 ============="
+process_domestic_list
+rm -f "$DOMESTIC_CACHES_FILE" tmp.list # 清理 domestic_caches.txt 和 tmp.list
 
 # --- Bark 通知 ---
 echo "============= 发送 Bark 通知 ============="
