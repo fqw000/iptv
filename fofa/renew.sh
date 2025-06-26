@@ -326,7 +326,7 @@ process_city() {
     IFS=' ' read -r city stream channel_key query <<<"${cities[$option]}"
     local url_fofa_query=$(echo "$query" | tr -d "'")
     
-    log INFO "//===========开始处理城市: $city"
+    log INFO "开始处理城市: $city"
     
     # 1. 获取IP列表
     if ! get_fofa_ips "$city" "$url_fofa_query"; then
@@ -345,24 +345,18 @@ process_city() {
 
     # 3. 添加当前使用中的IP到测速列表
     local template="../multicastSource/${city}.txt"
-    # 检查文件是否存在
-    if [ ! -f "$template" ]; then
-        log ERROR "模板文件不存在: $template"
-        exit 1
-    fi
-
-    # 提取 IP
     local ipinuse=$(grep -oPm1 'http://\K[\d.]+:\d+' "$template" 2>/dev/null || true)
-    if [ -z "$ipinuse" ]; then
-        log ERROR "模板文件中未找到有效的 IP 地址: $template"
-        exit 1
+    
+    # [start] 优化日志：明确显示当前使用IP的处理情况
+    if [ -n "$ipinuse" ]; then
+        if ! grep -qF "$ipinuse" "$validIP"; then
+            sed -i "1i${ipinuse}" "$validIP"
+            log INFO "添加当前使用IP到测速列表: $ipinuse"
+        else
+            log INFO "当前使用IP $ipinuse 已在本次扫描列表中，无需重复添加"
+        fi
     fi
-
-    # 添加到测速列表
-    if ! grep -q "$ipinuse" "$validIP"; then
-        sed -i "1i${ipinuse}" "$validIP"
-        log INFO "添加当前使用IP到测速列表: $ipinuse"
-    fi
+    # [end] 优化日志
 
     # 4. 测速
     local speed_log_file="${city}${SPEED_TEST_LOG_SUFFIX}"
@@ -448,7 +442,6 @@ process_domestic_list() {
         sub(/^ /, "", name);
         sub(/ $/, "", name);
         
-        # 修正: 下面的 if 语句缺少一个右括号
         if (!(name in best) || (length($0) > length(best[name]))) {
             best[name] = $0;
         }
@@ -527,14 +520,23 @@ send_notification() {
         echo " 无" >> "$MSG_FILE"
     fi
 
+    # [start] 优化Bark通知逻辑
     # 发送Bark通知
     if [ -n "$BARK_TOKEN" ]; then
+        log INFO "检测到 BARK_TOKEN，尝试发送通知..."
         local msg_urlencode=$(urlencode "$(cat "$MSG_FILE")")
-        curl -s "https://api.day.app/$BARK_TOKEN/github_actions/${msg_urlencode}?isArchive=1" || \
-        log WARNING "Bark通知发送失败"
+        # 使用 -f 选项，当服务器返回错误时(如4xx, 5xx)，curl会以错误码退出
+        # 这样就能准确判断是否发送成功
+        if curl -sf "https://api.day.app/$BARK_TOKEN/github_actions/${msg_urlencode}?isArchive=1" > /dev/null; then
+            log SUCCESS "Bark 通知已成功发送"
+        else
+            log ERROR "Bark 通知发送失败。请检查 BARK_TOKEN 是否正确或网络连接是否正常。"
+        fi
+    else
+        log WARNING "BARK_TOKEN 未设置，跳过发送通知"
     fi
-    
-    log SUCCESS "通知发送完成"
+    log INFO "通知模块执行完毕"
+    # [end] 优化Bark通知逻辑
 }
 
 # 清理函数
@@ -571,7 +573,7 @@ main() {
                 log WARNING "无效的城市选项: $option"
             fi
         done
-    fi # <-- 修正: 添加了 fi 来结束 if/else 结构
+    fi
 
     # 处理频道列表
     process_domestic_list
