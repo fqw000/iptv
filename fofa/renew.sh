@@ -326,7 +326,7 @@ process_city() {
     IFS=' ' read -r city stream channel_key query <<<"${cities[$option]}"
     local url_fofa_query=$(echo "$query" | tr -d "'")
     
-    log INFO "开始处理城市: $city"
+    log INFO "//===========开始处理城市: $city"
     
     # 1. 获取IP列表
     if ! get_fofa_ips "$city" "$url_fofa_query"; then
@@ -345,9 +345,21 @@ process_city() {
 
     # 3. 添加当前使用中的IP到测速列表
     local template="../multicastSource/${city}.txt"
+    # 检查文件是否存在
+    if [ ! -f "$template" ]; then
+        log ERROR "模板文件不存在: $template"
+        exit 1
+    fi
+
+    # 提取 IP
     local ipinuse=$(grep -oPm1 'http://\K[\d.]+:\d+' "$template" 2>/dev/null || true)
-    
-    if [ -n "$ipinuse" ] && ! grep -q "$ipinuse" "$validIP"; then
+    if [ -z "$ipinuse" ]; then
+        log ERROR "模板文件中未找到有效的 IP 地址: $template"
+        exit 1
+    fi
+
+    # 添加到测速列表
+    if ! grep -q "$ipinuse" "$validIP"; then
         sed -i "1i${ipinuse}" "$validIP"
         log INFO "添加当前使用IP到测速列表: $ipinuse"
     fi
