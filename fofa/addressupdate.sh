@@ -451,7 +451,7 @@ else
     sed -i '1i 无有效文件，不执行更新！' "$MSG_FILE" # 写入消息文件
 fi
 
-rm -f "$DOMESTIC_CACHES_FILE" tmp.list # 清理 domestic_caches.txt 和 tmp.list
+# rm -f "$DOMESTIC_CACHES_FILE" tmp.list # 清理 domestic_caches.txt 和 tmp.list
 
 # --- Bark 通知 ---
 echo "============= 发送 Bark 通知 ============="
