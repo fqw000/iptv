@@ -405,6 +405,50 @@ process_domestic_list() {
         echo "警告: 无法复制 BeiJing_unicom_145.m3u" 
 
     # 2. 提取IP并测速（如果尚未执行）
+    # 1. IP测速函数
+perform_ip_speed_test() {
+    echo ">> 正在执行IP测速..."
+    
+    # 提取所有唯一IP
+    grep -oE 'http://[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}' "$DOMESTIC_CACHES_FILE" \
+        | cut -d/ -f3 | sort -u > unique_ips.txt
+    
+    # 测试每个IP的速度
+    echo "IP地址,平均速度(KB/s),测试时间" > "$IP_SPEED_FILE"
+    while read -r ip; do
+        echo "测试IP: $ip"
+        
+        test_url=$(grep -m1 "$ip" "$DOMESTIC_CACHES_FILE" | cut -d, -f2)
+        [ -z "$test_url" ] && continue
+        
+        total_speed=0
+        valid_tests=0
+        for i in {1..3}; do
+            speed=$(curl -o /dev/null -L -s -w "%{speed_download}" \
+                    --connect-timeout 3 --max-time 5 "$test_url" | \
+                    awk '{printf "%.0f", $1/1024}')
+            
+            if [ "$speed" -gt 0 ]; then
+                total_speed=$((total_speed + speed))
+                valid_tests=$((valid_tests + 1))
+                echo "  测试$i: ${speed}KB/s"
+            else
+                echo "  测试$i: 失败"
+            fi
+            sleep 1
+        done
+        
+        if [ "$valid_tests" -gt 0 ]; then
+            avg_speed=$((total_speed / valid_tests))
+            echo "$ip,$avg_speed,$(date +"%Y-%m-%d %H:%M:%S")" >> "$IP_SPEED_FILE"
+            echo "  平均速度: ${avg_speed}KB/s"
+        else
+            echo "$ip,0,$(date +"%Y-%m-%d %H:%M:%S")" >> "$IP_SPEED_FILE"
+            echo "  测试失败，记录速度为0"
+        fi
+    done < unique_ips.txt
+}
+ # 调用测速函数
     if [ ! -f "$IP_SPEED_FILE" ]; then
         perform_ip_speed_test
     fi
