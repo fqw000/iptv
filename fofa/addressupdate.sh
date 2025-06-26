@@ -12,8 +12,8 @@ RETRY_DELAY=2                # 重试延迟(秒)
 FOFA_COOKIE="_ga=GA1.1.240673.1747447102; __fcd=HXOVQHJG6KERUJLF790BA272BE1E39D5; _ga_CX7MDY134G=GS2.1.s1747447102$o1$g1$t1747447616$j0$l0$h0; Hm_lvt_4275507ba9b9ea6b942c7a3f7c66da90=1747617563; isRedirectLang=1; befor_router=; is_mobile=pc"
 
 # 城市选择 (0=全部, 或多个数字)
-# city_choice=(0) # 执行全部
-city_choice=(2 7 32) # 指定多个城市
+city_choice=(0) # 执行全部
+# city_choice=(2 7 32) # 指定多个城市
 
 # 城市数据定义
 declare -A cities=(
@@ -436,7 +436,8 @@ process_domestic_list() {
         sub(/^ /, "", name);
         sub(/ $/, "", name);
         
-        if (!(name in best) || (length($0) > length(best[name])) {
+        # 修正: 下面的 if 语句缺少一个右括号
+        if (!(name in best) || (length($0) > length(best[name]))) {
             best[name] = $0;
         }
     } END {
@@ -558,7 +559,7 @@ main() {
                 log WARNING "无效的城市选项: $option"
             fi
         done
-
+    fi # <-- 修正: 添加了 fi 来结束 if/else 结构
 
     # 处理频道列表
     process_domestic_list
