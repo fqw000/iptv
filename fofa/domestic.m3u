@@ -1,6 +1,6 @@
 #EXTM3U
 #EXTM3U x-tvg-url="https://live.fanmingming.com/e.xml"
-# Sun Jun 29 09:47:28 CST 2025
+# Mon Jun 30 09:42:46 CST 2025
 #EXTINF:-1 tvg-id="CCTV1" tvg-name="CCTV1" tvg-logo="https://live.fanmingming.com/tv/CCTV1.png" group-title="中央电视台",CCTV-1
 http://111.201.164.65:10000/rtp/239.3.1.129:8008
 #EXTINF:-1 tvg-id="CCTV1超清" tvg-name="CCTV1超清" tvg-logo="https://live.fanmingming.com/tv/CCTV1超清.png" group-title="中央电视台",CCTV-1超清
