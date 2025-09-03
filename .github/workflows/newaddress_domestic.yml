@@ -8,6 +8,10 @@ on:
 jobs:
   run-script:
     runs-on: ubuntu-latest
+    env:
+      API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      ZONE_ID: ${{ secrets.CLOUDFLARE_ZONE_ID }}
+      CLOUDFLARE_EMAIL: ${{ secrets.CLOUDFLARE_EMAIL }}
 
     steps:
     - name: Checkout Repository
