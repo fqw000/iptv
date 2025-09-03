@@ -348,9 +348,10 @@ process_city() {
 
 
 # 经可用的ip更新到域名的解析记录
-API_TOKEN=${{ secrets.CLOUDFLARE_APIKEY }}  # 替换为你的 API Token
-ZONE_ID=${{ secrets.CLOUDFLARE_ZONEID }}               # 替换为你的 Zone ID
-CLOUDFLARE_EMAIL=${{ secrets.CLOUDFLARE_EMAIL }} # 替换为你的 Cloudflare 账号邮箱
+# 在yml配置环境引用
+# API_TOKEN=${{ secrets.CLOUDFLARE_APIKEY }}  # 替换为你的 API Token
+# ZONE_ID=${{ secrets.CLOUDFLARE_ZONEID }}               # 替换为你的 Zone ID
+# CLOUDFLARE_EMAIL=${{ secrets.CLOUDFLARE_EMAIL }} # 替换为你的 Cloudflare 账号邮箱
 ZONE_NAME="wangqifei.eu.org"           # 你的主域名
 CITY=${city}                        # 要检查的城市
 TARGET_IP=$(echo $best_ip | grep -oE '[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}')                   # 想要更新为的新 IP 地址
