@@ -28,7 +28,7 @@ jobs:
       #working-directory: iptv/fofa
       run: |
         cd $GITHUB_WORKSPACE/fofa
-        bash ./addressupdate.sh.bak
+        bash ./addressupdate.sh
         # bash ./renew.sh
         # bash ./rtp2m3u.sh './zubo_fofa.txt'
         bash ../rtp2m3u.sh domestic.txt
