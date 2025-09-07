@@ -106,6 +106,8 @@ get_fofa_ips() {
         echo "错误：Fofa 返回内容为空，无法获取 ${city} fofa数据。"
         return 1
     fi
+    
+    echo "$fofa_html"
 
     # 检查文件内容是否包含 errorPage
     if grep -q "errorPage" "$fofa_html"; then
