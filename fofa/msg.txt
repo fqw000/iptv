@@ -1,0 +1,16 @@
+=========== 国内直播源更新报告 ===========
+更新时间: 2025/10/20/09:40:44
+
+✅ 成功更新 (0个):
+  无
+
+❌ 更新失败 (2个):
+  ✗ BeiJing_unicom_145 - 获取FofaIP: Fofa Cookie已失效，请更新FOFA_COOKIE
+  ✗ SiChuan_telecom_333 - 获取FofaIP: Fofa Cookie已失效，请更新FOFA_COOKIE
+
+======================================
+
+详细失败日志:
+[失败] BeiJing_unicom_145 - 获取FofaIP: Fofa Cookie已失效，请更新FOFA_COOKIE
+[失败] SiChuan_telecom_333 - 获取FofaIP: Fofa Cookie已失效，请更新FOFA_COOKIE
+无有效文件，不执行更新！
