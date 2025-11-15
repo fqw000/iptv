@@ -29,7 +29,7 @@ jobs:
       run: |
         cd $GITHUB_WORKSPACE/fofa
         # bash ./addressupdate.sh
-        bash ./update.sh
+        bash ./update.sh.bak
         # bash ./renew.sh
         # bash ./rtp2m3u.sh './zubo_fofa.txt'
         bash ../rtp2m3u.sh domestic.txt
