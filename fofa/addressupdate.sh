@@ -139,48 +139,168 @@ get_fofa_ips() {
 
 # 函数：并发测试 IP 连通性 (使用 nc)
 # 参数: $1 - 原始 IP 文件, $2 - 有效 IP 输出文件
+# test_ip_connectivity_concurrent() {
+#         ip_input_file=$1
+#         valid_ip_output_file=$2
+#         MAX_PROCS=20 # 设置最大并发数，可以根据系统性能调整
+
+#         echo "============= 开始并发测试 IP 连通性 (nc) ==============="
+#         rm -f "$valid_ip_output_file" # 清空旧的有效 IP 文件
+
+#         # 创建一个用于控制并发的管道
+#         fifo="/tmp/$$.fifo"
+#         mkfifo "$fifo"
+#         exec 3<>"$fifo"
+#         rm -f "$fifo"
+
+#         # 初始化管道中并发槽位数量
+#         for ((i = 0; i < MAX_PROCS; i++)); do
+#             echo
+#         done >&3
+
+#         # 并发处理每个IP
+#         while IFS= read -r ip; do
+#             read -u 3 # 从并发槽位中取出一个令牌
+#             {
+#                 tmp_ip="${ip//:/ }" # 提取 IP 和端口
+#                 # 使用nc检测连通性，超时1秒
+#                 output=$(nc -w 1 -v -z $tmp_ip 2>&1)
+#                 if [[ "$output" == *"succeeded"* ]]; then
+#                     echo "$ip" >>"$valid_ip_output_file"
+#                 fi
+#                 echo >&3 # 完成后归还一个令牌
+#             } &
+#         done <"$ip_input_file"
+#         wait # 等待所有后台进程完成
+#         exec 3>&- # 关闭管道
+
+#         if [ ! -s "$valid_ip_output_file" ]; then
+#             echo "当前无可用的 IP，请稍候重试。"
+#             return 1
+#         fi
+#         echo "连通性测试完成，有效 IP 数量: $(wc -l <"$valid_ip_output_file")"
+#         return 0
+#     }
+
+# 函数：并发测试 IP 连通性 (测试udpxy组播转发)
 test_ip_connectivity_concurrent() {
-        ip_input_file=$1
-        valid_ip_output_file=$2
-        MAX_PROCS=20 # 设置最大并发数，可以根据系统性能调整
-
-        echo "============= 开始并发测试 IP 连通性 (nc) ==============="
-        rm -f "$valid_ip_output_file" # 清空旧的有效 IP 文件
-
-        # 创建一个用于控制并发的管道
-        fifo="/tmp/$$.fifo"
-        mkfifo "$fifo"
-        exec 3<>"$fifo"
-        rm -f "$fifo"
-
-        # 初始化管道中并发槽位数量
-        for ((i = 0; i < MAX_PROCS; i++)); do
-            echo
-        done >&3
-
-        # 并发处理每个IP
-        while IFS= read -r ip; do
-            read -u 3 # 从并发槽位中取出一个令牌
-            {
-                tmp_ip="${ip//:/ }" # 提取 IP 和端口
-                # 使用nc检测连通性，超时1秒
-                output=$(nc -w 1 -v -z $tmp_ip 2>&1)
-                if [[ "$output" == *"succeeded"* ]]; then
-                    echo "$ip" >>"$valid_ip_output_file"
-                fi
-                echo >&3 # 完成后归还一个令牌
-            } &
-        done <"$ip_input_file"
-        wait # 等待所有后台进程完成
-        exec 3>&- # 关闭管道
-
-        if [ ! -s "$valid_ip_output_file" ]; then
-            echo "当前无可用的 IP，请稍候重试。"
-            return 1
+    local ip_input_file=$1
+    local valid_ip_output_file=$2
+    local city=$3  # 需要城市参数来获取对应的组播地址
+    local MAX_PROCS=5  # 降低并发数，避免网络压力
+    
+    echo "============= 开始测试 udpxy 组播转发能力 ==============="
+    rm -f "$valid_ip_output_file"
+    
+    # 从cities数组获取该城市的组播流地址
+    local multicast_url=""
+    for key in "${!cities[@]}"; do
+        IFS=' ' read -r name stream _ _ <<< "${cities[$key]}"
+        if [[ "$name" == "$city" ]]; then
+            multicast_url="$stream"
+            break
         fi
-        echo "连通性测试完成，有效 IP 数量: $(wc -l <"$valid_ip_output_file")"
-        return 0
+    done
+    
+    if [[ -z "$multicast_url" ]]; then
+        echo "错误：无法找到城市 $city 的组播流地址"
+        return 1
+    fi
+    
+    echo "使用组播流地址: $multicast_url"
+    
+    # 构建测试URL
+    local test_url=""
+    if [[ $multicast_url == udp/* ]]; then
+        local channel=$(echo $multicast_url | cut -d'/' -f2)
+        test_url="http://IP_PLACEHOLDER/udp/$channel"
+    elif [[ $multicast_url == rtp/* ]]; then
+        local channel=$(echo $multicast_url | cut -d'/' -f2)
+        test_url="http://IP_PLACEHOLDER/udp/$channel"  # udpxy通常用/udp/路径
+    elif [[ $multicast_url == hls/* ]]; then
+        test_url="http://IP_PLACEHOLDER/$multicast_url"
+    else
+        test_url="http://IP_PLACEHOLDER/$multicast_url"
+    fi
+    
+    echo "测试URL模板: $test_url"
+    
+    # 统计
+    local total=$(wc -l < "$ip_input_file")
+    local count=0
+    local valid_count=0
+    
+    # 测试单个IP的函数
+    test_single_ip() {
+        local ip=$1
+        local output_file=$2
+        local url_template=$3
+        local city_name=$4
+        
+        count=$((count + 1))
+        echo -ne "测试进度: $count/$total | 有效: $valid_count\r"
+        
+        # 替换IP占位符
+        local test_url="${url_template/IP_PLACEHOLDER/$ip}"
+        
+        # 方法1：尝试获取流数据（限时1秒）
+        local start_time=$(date +%s%N)
+        
+        # 使用curl获取少量数据测试
+        if timeout 3 curl -s --max-time 2 "$test_url" 2>/dev/null | head -c 1024 | grep -q -P "[\x00-\x08\x0B\x0C\x0E-\x1F]"; then
+            # 检测到二进制数据（可能是视频流）
+            local end_time=$(date +%s%N)
+            local duration=$(( (end_time - start_time) / 1000000 ))
+            
+            if [[ $duration -lt 2000 ]]; then  # 2秒内响应
+                echo "$ip" >> "$output_file"
+                valid_count=$((valid_count + 1))
+                echo -ne "\r"
+                echo "✓ [$city_name] $ip 可用 (${duration}ms)"
+                return 0
+            fi
+        fi
+        
+        # 方法2：测试状态页面
+        if timeout 3 curl -s "http://$ip/status" 2>/dev/null | grep -q "udpxy"; then
+            echo "$ip" >> "$output_file"
+            valid_count=$((valid_count + 1))
+            echo -ne "\r"
+            echo "✓ [$city_name] $ip 可用 (状态页)"
+            return 0
+        fi
+        
+        echo -ne "\r"
+        echo "✗ [$city_name] $ip 不可用"
+        return 1
     }
+    
+    export -f test_single_ip
+    
+    # 并发处理
+    while IFS= read -r ip; do
+        test_single_ip "$ip" "$valid_ip_output_file" "$test_url" "$city" &
+        
+        # 控制并发数
+        if [[ $(jobs -r | wc -l) -ge $MAX_PROCS ]]; then
+            wait -n
+        fi
+    done < "$ip_input_file"
+    
+    wait
+    
+    echo -e "\n========================================"
+    if [ ! -s "$valid_ip_output_file" ]; then
+        echo "当前无可用的 IP，请稍候重试。"
+        return 1
+    fi
+    
+    echo "连通性测试完成，有效 IP 数量: $valid_count"
+    echo "有效IP列表:"
+    cat "$valid_ip_output_file"
+    return 0
+}
+
 
 
 # 函数：并发测试 IP 速度 (使用 curl)
