@@ -12,6 +12,7 @@ jobs:
       API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
       ZONE_ID: ${{ secrets.CLOUDFLARE_ZONE_ID }}
       CLOUDFLARE_EMAIL: ${{ secrets.CLOUDFLARE_EMAIL }}
+      FOFA_COOKIE: ${{ secrets.FOFA_COOKIE }}
 
     steps:
     - name: Checkout Repository
