@@ -1,5 +1,5 @@
 #!/bin/bash
-# set -e # 遇到错误时立即退出
+# set -euo # 遇到错误时立即退出
 set -x # 调试模式，打印执行的命令
 
 # --- 全局配置 ---
@@ -139,7 +139,7 @@ get_fofa_ips() {
 
 # 函数：并发测试 IP 连通性 (使用 nc)
 # 参数: $1 - 原始 IP 文件, $2 - 有效 IP 输出文件
-    test_ip_connectivity_concurrent() {
+test_ip_connectivity_concurrent() {
         ip_input_file=$1
         valid_ip_output_file=$2
         MAX_PROCS=20 # 设置最大并发数，可以根据系统性能调整
