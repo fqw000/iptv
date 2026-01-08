@@ -139,48 +139,114 @@ get_fofa_ips() {
 
 # 函数：并发测试 IP 连通性 (使用 nc)
 # 参数: $1 - 原始 IP 文件, $2 - 有效 IP 输出文件
-    # test_ip_connectivity_concurrent() {
-    #     ip_input_file=$1
-    #     valid_ip_output_file=$2
-    #     MAX_PROCS=20 # 设置最大并发数，可以根据系统性能调整
+    test_ip_connectivity_concurrent() {
+        ip_input_file=$1
+        valid_ip_output_file=$2
+        MAX_PROCS=20 # 设置最大并发数，可以根据系统性能调整
 
-    #     echo "============= 开始并发测试 IP 连通性 (nc) ==============="
-    #     rm -f "$valid_ip_output_file" # 清空旧的有效 IP 文件
+        echo "============= 开始并发测试 IP 连通性 (nc) ==============="
+        rm -f "$valid_ip_output_file" # 清空旧的有效 IP 文件
 
-    #     # 创建一个用于控制并发的管道
-    #     fifo="/tmp/$$.fifo"
-    #     mkfifo "$fifo"
-    #     exec 3<>"$fifo"
-    #     rm -f "$fifo"
+        # 创建一个用于控制并发的管道
+        fifo="/tmp/$$.fifo"
+        mkfifo "$fifo"
+        exec 3<>"$fifo"
+        rm -f "$fifo"
 
-    #     # 初始化管道中并发槽位数量
-    #     for ((i = 0; i < MAX_PROCS; i++)); do
-    #         echo
-    #     done >&3
+        # 初始化管道中并发槽位数量
+        for ((i = 0; i < MAX_PROCS; i++)); do
+            echo
+        done >&3
 
-    #     # 并发处理每个IP
-    #     while IFS= read -r ip; do
-    #         read -u 3 # 从并发槽位中取出一个令牌
-    #         {
-    #             tmp_ip="${ip//:/ }" # 提取 IP 和端口
-    #             # 使用nc检测连通性，超时1秒
-    #             output=$(nc -w 1 -v -z $tmp_ip 2>&1)
-    #             if [[ "$output" == *"succeeded"* ]]; then
-    #                 echo "$ip" >>"$valid_ip_output_file"
-    #             fi
-    #             echo >&3 # 完成后归还一个令牌
-    #         } &
-    #     done <"$ip_input_file"
-    #     wait # 等待所有后台进程完成
-    #     exec 3>&- # 关闭管道
+        # 并发处理每个IP
+        while IFS= read -r ip; do
+            read -u 3 # 从并发槽位中取出一个令牌
+            {
+                tmp_ip="${ip//:/ }" # 提取 IP 和端口
+                # 使用nc检测连通性，超时1秒
+                output=$(nc -w 1 -v -z $tmp_ip 2>&1)
+                if [[ "$output" == *"succeeded"* ]]; then
+                    echo "$ip" >>"$valid_ip_output_file"
+                fi
+                echo >&3 # 完成后归还一个令牌
+            } &
+        done <"$ip_input_file"
+        wait # 等待所有后台进程完成
+        exec 3>&- # 关闭管道
 
-    #     if [ ! -s "$valid_ip_output_file" ]; then
-    #         echo "当前无可用的 IP，请稍候重试。"
-    #         return 1
-    #     fi
-    #     echo "连通性测试完成，有效 IP 数量: $(wc -l <"$valid_ip_output_file")"
-    #     return 0
-    # }
+        if [ ! -s "$valid_ip_output_file" ]; then
+            echo "当前无可用的 IP，请稍候重试。"
+            return 1
+        fi
+        echo "连通性测试完成，有效 IP 数量: $(wc -l <"$valid_ip_output_file")"
+        return 0
+    }
+
+
+# 函数：并发测试 IP 速度 (使用 curl)
+# 参数: $1 - 有效 IP 输入文件, $2 - 流路径, $3 - 城市名, $4 - 测速日志输出文件
+#  test_ip_speed_concurrent() {
+#       valid_ip_input_file=$1
+#       stream_path=$2
+#       city=$3
+#       speed_log_file=$4
+#       MAX_PROCS=10 # 设置最大并发数，可以根据系统性能调整
+
+#      echo "============= 检索到有效 IP, 开始并发测速 (curl) ==============="
+#      rm -f "$speed_log_file" # 清空旧的测速日志
+
+#      # 创建一个用于控制并发的管道
+#       fifo="/tmp/$$.fifo"
+#      mkfifo "$fifo"
+#      exec 3<>"$fifo"
+#      rm -f "$fifo"
+
+#      # 初始化管道中并发槽位数量
+#      for ((i = 0; i < MAX_PROCS; i++)); do
+#          echo
+#      done >&3
+
+#       i=0
+#       linescount=$(wc -l <"$valid_ip_input_file")
+    
+#      # 并发处理每个IP
+#      while IFS= read -r ip; do
+#          read -u 3 # 从并发槽位中取出一个令牌
+#          {
+#              i=$((i + 1))
+#               url="http://$ip/$stream_path"
+#              # 使用 curl 的 --write-out 选项获取下载速度，更可靠
+#              # %{speed_download} Bytes/second
+#               speed_bytes=$(curl -s -o /dev/null --connect-timeout 3 --max-time 10 -w "%{speed_download}" "$url")
+#               speed_display=""
+
+#              if [[ -z "$speed_bytes" || "$speed_bytes" == "0" ]]; then
+#                  speed_display="0B/s"
+#              elif (( $(echo "$speed_bytes >= 1048576" | bc -l) )); then # 1MB = 1024*1024 Bytes
+#                  speed_display=$(printf "%.2fMiB/s" $(echo "$speed_bytes / 1048576" | bc -l))
+#              elif (( $(echo "$speed_bytes >= 1024" | bc -l) )); then # 1KB = 1024 Bytes
+#                  speed_display=$(printf "%.2fKiB/s" $(echo "$speed_bytes / 1024" | bc -l))
+#              else
+#                  speed_display="${speed_bytes}B/s"
+#              fi
+            
+#              echo "第 $i/$linescount 个：$ip $speed_display"
+#              echo "$ip $speed_display" >>"$speed_log_file" # 写入测速日志
+
+#              echo >&3 # 完成后归还一个令牌
+#          } &
+#      done <"$valid_ip_input_file"
+#      wait # 等待所有后台进程完成
+#      exec 3>&- # 关闭管道
+
+#      if [ ! -s "$speed_log_file" ]; then
+#          echo "警告：未生成任何测速结果。"
+#          return 1
+#      fi
+#      echo "测速完成。"
+#      return 0
+#  }
+
 # 修改 test_ip_speed_concurrent 函数
 test_ip_speed_concurrent() {
     valid_ip_input_file=$1
@@ -256,70 +322,6 @@ test_ip_speed_concurrent() {
     awk -v total=$(wc -l <"$valid_ip_input_file") '{print NR " " $0}' "$valid_ip_input_file" | \
     xargs -P $MAX_PROCS -n 2 -I {} bash -c 'test_speed "$@"' _ {} "$stream_path" "$speed_log_file"
     
-    if [ ! -s "$speed_log_file" ]; then
-        echo "警告：未生成任何测速结果。"
-        return 1
-    fi
-    echo "测速完成。"
-    return 0
-}
-
-# 函数：并发测试 IP 速度 (使用 curl)
-# 参数: $1 - 有效 IP 输入文件, $2 - 流路径, $3 - 城市名, $4 - 测速日志输出文件
-test_ip_speed_concurrent() {
-     valid_ip_input_file=$1
-     stream_path=$2
-     city=$3
-     speed_log_file=$4
-     MAX_PROCS=10 # 设置最大并发数，可以根据系统性能调整
-
-    echo "============= 检索到有效 IP, 开始并发测速 (curl) ==============="
-    rm -f "$speed_log_file" # 清空旧的测速日志
-
-    # 创建一个用于控制并发的管道
-     fifo="/tmp/$$.fifo"
-    mkfifo "$fifo"
-    exec 3<>"$fifo"
-    rm -f "$fifo"
-
-    # 初始化管道中并发槽位数量
-    for ((i = 0; i < MAX_PROCS; i++)); do
-        echo
-    done >&3
-
-     i=0
-     linescount=$(wc -l <"$valid_ip_input_file")
-    
-    # 并发处理每个IP
-    while IFS= read -r ip; do
-        read -u 3 # 从并发槽位中取出一个令牌
-        {
-            i=$((i + 1))
-             url="http://$ip/$stream_path"
-            # 使用 curl 的 --write-out 选项获取下载速度，更可靠
-            # %{speed_download} Bytes/second
-             speed_bytes=$(curl -s -o /dev/null --connect-timeout 3 --max-time 10 -w "%{speed_download}" "$url")
-             speed_display=""
-
-            if [[ -z "$speed_bytes" || "$speed_bytes" == "0" ]]; then
-                speed_display="0B/s"
-            elif (( $(echo "$speed_bytes >= 1048576" | bc -l) )); then # 1MB = 1024*1024 Bytes
-                speed_display=$(printf "%.2fMiB/s" $(echo "$speed_bytes / 1048576" | bc -l))
-            elif (( $(echo "$speed_bytes >= 1024" | bc -l) )); then # 1KB = 1024 Bytes
-                speed_display=$(printf "%.2fKiB/s" $(echo "$speed_bytes / 1024" | bc -l))
-            else
-                speed_display="${speed_bytes}B/s"
-            fi
-            
-            echo "第 $i/$linescount 个：$ip $speed_display"
-            echo "$ip $speed_display" >>"$speed_log_file" # 写入测速日志
-
-            echo >&3 # 完成后归还一个令牌
-        } &
-    done <"$valid_ip_input_file"
-    wait # 等待所有后台进程完成
-    exec 3>&- # 关闭管道
-
     if [ ! -s "$speed_log_file" ]; then
         echo "警告：未生成任何测速结果。"
         return 1
