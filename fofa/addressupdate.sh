@@ -57,8 +57,8 @@ SPEED_TEST_LOG_SUFFIX="_speedtest.log"
 RESULT_IP_FILE_SUFFIX="_result.txt"
 DOMESTIC_CACHES_FILE="domestic_caches.txt"
 MSG_FILE="msg.txt"
-
-FOFA_COOKIE="isRedirectLang=1; is_mobile=pc; baseShowChange=false; viewOneHundredData=false; is_flag_login=1; befor_router=%2Ff_login%3Fpath%3D%252Ff_login%253Fpath%253D%25252Ff_login%25253Fpath%25253D%2525252Ff_login%2525253Fpath%2525253D%252525252Ff_login%252525253Fpath%252525253D%25252525252Ff_login%25252525253Fpath%25252525253D%2525252525252Ff_login%2525252525253Fpath%2525252525253D%252525252525252Fvip; __fcd=RX4TTM7RUW9TIQ8QFD1117C10F3C06A1"
+FOFA_COOKIE="${FOFA_COOKIE}"
+# FOFA_COOKIE="isRedirectLang=1; is_mobile=pc; baseShowChange=false; viewOneHundredData=false; is_flag_login=1; befor_router=%2Ff_login%3Fpath%3D%252Ff_login%253Fpath%253D%25252Ff_login%25253Fpath%25253D%2525252Ff_login%2525253Fpath%2525253D%252525252Ff_login%252525253Fpath%252525253D%25252525252Ff_login%25252525253Fpath%25252525253D%2525252525252Ff_login%2525252525253Fpath%2525252525253D%252525252525252Fvip; __fcd=RX4TTM7RUW9TIQ8QFD1117C10F3C06A1"
 # FOFA_COOKIE="_ga=GA1.1.240673.1747447102; __fcd=HXOVQHJG6KERUJLF790BA272BE1E39D5; _ga_CX7MDY134G=GS2.1.s1747447102$o1$g1$t1747447616$j0$l0$h0; Hm_lvt_4275507ba9b9ea6b942c7a3f7c66da90=1747617563; isRedirectLang=1; befor_router=; is_mobile=pc" # Fofa Cookie，可能需要定期更新
 # FOFA_COOKIE="befor_router=; isRedirectLang=1; is_mobile=pc; baseShowChange=false; viewOneHundredData=false; __fcd=X2E8CZ9FXFR1NI0BADA621EF2EC2E8D7" # Fofa Cookie，可能需要定期更新
 
