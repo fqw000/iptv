@@ -4,7 +4,7 @@ set -x # 调试模式，打印执行的命令
 
 # --- 全局配置 ---
 # city_choice=(0) # 执行全部
-city_choice=(2 32) # 指定多个选项时使用
+city_choice=(2 18 32) # 指定多个选项时使用
 
 # 定义城市选项
 declare -A cities
