@@ -353,79 +353,79 @@ process_city() {
     fi
 
 
-# 经可用的ip更新到域名的解析记录
-# 在yml配置环境引用
-# API_TOKEN=${{ secrets.CLOUDFLARE_APIKEY }}  # 替换为你的 API Token
-# ZONE_ID=${{ secrets.CLOUDFLARE_ZONEID }}               # 替换为你的 Zone ID
-# CLOUDFLARE_EMAIL=${{ secrets.CLOUDFLARE_EMAIL }} # 替换为你的 Cloudflare 账号邮箱
-ZONE_NAME="wangqifei.eu.org"           # 你的主域名
-CITY=${city}                        # 要检查的城市
-TARGET_IP=$(echo $best_ip | grep -oE '[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}')                   # 想要更新为的新 IP 地址
-PROXIED="false"                        # 是否启用 Cloudflare 代理
-TTL="1"                                # TTL 值，1 表示"自动"
-# ===================
+# # 经可用的ip更新到域名的解析记录
+# # 在yml配置环境引用
+# # API_TOKEN=${{ secrets.CLOUDFLARE_APIKEY }}  # 替换为你的 API Token
+# # ZONE_ID=${{ secrets.CLOUDFLARE_ZONEID }}               # 替换为你的 Zone ID
+# # CLOUDFLARE_EMAIL=${{ secrets.CLOUDFLARE_EMAIL }} # 替换为你的 Cloudflare 账号邮箱
+# ZONE_NAME="wangqifei.eu.org"           # 你的主域名
+# CITY=${city}                        # 要检查的城市
+# TARGET_IP=$(echo $best_ip | grep -oE '[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}')                   # 想要更新为的新 IP 地址
+# PROXIED="false"                        # 是否启用 Cloudflare 代理
+# TTL="1"                                # TTL 值，1 表示"自动"
+# # ===================
 
-# 构造要检查的完整记录名
-RECORD_NAME="${CITY}.${ZONE_NAME}"
+# # 构造要检查的完整记录名
+# RECORD_NAME="${CITY}.${ZONE_NAME}"
 
-echo "目标记录: $RECORD_NAME"
-echo "欲更新的 IP: $TARGET_IP"
+# echo "目标记录: $RECORD_NAME"
+# echo "欲更新的 IP: $TARGET_IP"
 
-# 1. 尝试获取该记录的 ID 和当前信息
-echo "正在查询记录..."
-RESPONSE=$(curl -s -X GET "https://api.cloudflare.com/client/v4/zones/$ZONE_ID/dns_records?type=A&name=$RECORD_NAME" \
-  -H "X-Auth-Key: $API_TOKEN" \
-  -H "X-Auth-Email: $CLOUDFLARE_EMAIL" \
-  -H "Content-Type: application/json")
+# # 1. 尝试获取该记录的 ID 和当前信息
+# echo "正在查询记录..."
+# RESPONSE=$(curl -s -X GET "https://api.cloudflare.com/client/v4/zones/$ZONE_ID/dns_records?type=A&name=$RECORD_NAME" \
+#   -H "X-Auth-Key: $API_TOKEN" \
+#   -H "X-Auth-Email: $CLOUDFLARE_EMAIL" \
+#   -H "Content-Type: application/json")
 
-# 检查 API 请求是否成功
-if ! echo "$RESPONSE" | grep -q '"success":true'; then
-  echo "❌ API 查询失败:"
-  echo "$RESPONSE"
-  exit 1
-fi
+# # 检查 API 请求是否成功
+# if ! echo "$RESPONSE" | grep -q '"success":true'; then
+#   echo "❌ API 查询失败:"
+#   echo "$RESPONSE"
+#   exit 1
+# fi
 
-# 从响应中提取记录 ID、当前 IP 和记录数量
-RECORD_ID=$(echo "$RESPONSE" | grep -o '"id":"[^"]*' | head -1 | cut -d'"' -f4)
-CURRENT_IP=$(echo "$RESPONSE" | grep -o '"content":"[^"]*' | cut -d'"' -f4)
-RESULT_COUNT=$(echo "$RESPONSE" | grep -o '"count":[0-9]*' | cut -d':' -f2)
+# # 从响应中提取记录 ID、当前 IP 和记录数量
+# RECORD_ID=$(echo "$RESPONSE" | grep -o '"id":"[^"]*' | head -1 | cut -d'"' -f4)
+# CURRENT_IP=$(echo "$RESPONSE" | grep -o '"content":"[^"]*' | cut -d'"' -f4)
+# RESULT_COUNT=$(echo "$RESPONSE" | grep -o '"count":[0-9]*' | cut -d':' -f2)
 
-# 2. 判断记录是否存在
-if [ "$RESULT_COUNT" -eq 0 ] || [ -z "$RECORD_ID" ]; then
-  echo "记录不存在。"
-  # 这里可以添加创建记录的代码，根据你的需要
-else
-  # 记录已存在，检查当前 IP 是否与目标 IP 一致
-  if [ "$CURRENT_IP" = "$TARGET_IP" ]; then
-    echo "记录当前 IP 已是 $TARGET_IP，无需更新。"
-  else
-    echo "记录当前 IP 为 $CURRENT_IP，正在更新..."
+# # 2. 判断记录是否存在
+# if [ "$RESULT_COUNT" -eq 0 ] || [ -z "$RECORD_ID" ]; then
+#   echo "记录不存在。"
+#   # 这里可以添加创建记录的代码，根据你的需要
+# else
+#   # 记录已存在，检查当前 IP 是否与目标 IP 一致
+#   if [ "$CURRENT_IP" = "$TARGET_IP" ]; then
+#     echo "记录当前 IP 已是 $TARGET_IP，无需更新。"
+#   else
+#     echo "记录当前 IP 为 $CURRENT_IP，正在更新..."
     
-    # 3. 更新现有的 A 记录
-    UPDATE_RESPONSE=$(curl -s -X PUT "https://api.cloudflare.com/client/v4/zones/$ZONE_ID/dns_records/$RECORD_ID" \
-      -H "X-Auth-Key: $API_TOKEN" \
-      -H "X-Auth-Email: $CLOUDFLARE_EMAIL" \
-      -H "Content-Type: application/json" \
-      --data "{
-        \"type\": \"A\",
-        \"name\": \"$RECORD_NAME\",
-        \"content\": \"$TARGET_IP\",
-        \"ttl\": $TTL,
-        \"proxied\": $PROXIED
-      }")
+#     # 3. 更新现有的 A 记录
+#     UPDATE_RESPONSE=$(curl -s -X PUT "https://api.cloudflare.com/client/v4/zones/$ZONE_ID/dns_records/$RECORD_ID" \
+#       -H "X-Auth-Key: $API_TOKEN" \
+#       -H "X-Auth-Email: $CLOUDFLARE_EMAIL" \
+#       -H "Content-Type: application/json" \
+#       --data "{
+#         \"type\": \"A\",
+#         \"name\": \"$RECORD_NAME\",
+#         \"content\": \"$TARGET_IP\",
+#         \"ttl\": $TTL,
+#         \"proxied\": $PROXIED
+#       }")
     
-    # 检查更新是否成功
-    if echo "$UPDATE_RESPONSE" | grep -q '"success":true'; then
-      echo "✅ 记录更新成功: $RECORD_NAME -> $TARGET_IP"
-    else
-      echo "❌ 记录更新失败:"
-      echo "$UPDATE_RESPONSE"
-      exit 1
-    fi
-  fi
-fi
+#     # 检查更新是否成功
+#     if echo "$UPDATE_RESPONSE" | grep -q '"success":true'; then
+#       echo "✅ 记录更新成功: $RECORD_NAME -> $TARGET_IP"
+#     else
+#       echo "❌ 记录更新失败:"
+#       echo "$UPDATE_RESPONSE"
+#       exit 1
+#     fi
+#   fi
+# fi
 
-new_best_ip=$(echo "$best_ip" | sed "s/[^:]*:/${city}.wangqifei.eu.org:/")
+# new_best_ip=$(echo "$best_ip" | sed "s/[^:]*:/${city}.wangqifei.eu.org:/")
 
 
 
