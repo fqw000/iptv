@@ -1,6 +1,6 @@
 #EXTM3U
 #EXTM3U x-tvg-url="https://live.fanmingming.com/e.xml"
-# Sun Feb  1 10:23:11 CST 2026
+# Mon Feb  2 10:07:29 CST 2026
 #EXTINF:-1 tvg-id="CCTV1HD" tvg-name="CCTV1HD" tvg-logo="https://live.fanmingming.com/tv/CCTV1HD.png" group-title="BeiJing_unicom",CCTV-1 HD
 http:///rtp/239.3.1.129:8008
 #EXTINF:-1 tvg-id="CCTV2HD" tvg-name="CCTV2HD" tvg-logo="https://live.fanmingming.com/tv/CCTV2HD.png" group-title="BeiJing_unicom",CCTV-2 HD
