@@ -1,6 +1,6 @@
 #!/bin/bash
 # set -euo # 遇到错误时立即退出
-set -x # 调试模式，打印执行的命令
+# set -x # 调试模式，打印执行的命令
 
 # --- 全局配置 ---
 # city_choice=(0) # 执行全部
@@ -481,6 +481,7 @@ if grep -q "http" "$DOMESTIC_CACHES_FILE" && [ -s "$DOMESTIC_CACHES_FILE" ]; the
     # 对 domestic_caches.txt 进行处理，生成最终的 domestic.txt
     # 先将所有缓存内容复制到 domestic.txt
     cat "$DOMESTIC_CACHES_FILE" > domestic.txt
+
     # 过滤和格式化
     grep -vP '购|購物|单音轨|画中画|购物|测试|精选|#genre#|https?-' domestic.txt | \
     sed 's/CCTV\([^-]\)/CCTV-\1/g' | \
@@ -507,6 +508,7 @@ if grep -q "http" "$DOMESTIC_CACHES_FILE" && [ -s "$DOMESTIC_CACHES_FILE" ]; the
     # grep -v '#genre#' ../output/taiwan_gat_*.txt >> output.list
     # grep -v '#genre#' ../output/macau_gat_*.txt >> output.list
 
+
     echo 'theTvApp,#genre#' >> output.list
     cat '../thetvapp/thetvapplist.txt' >> output.list
 
@@ -522,12 +524,19 @@ if grep -q "http" "$DOMESTIC_CACHES_FILE" && [ -s "$DOMESTIC_CACHES_FILE" ]; the
     echo '动画,#genre#' >> output.list
     grep -iE '动画|动漫|少儿|儿童|卡通|炫动|baby|disney|nick|boomerang|cartoon|discovery-?family' tmp.list | sort -V >> output.list # 添加 sort -V
 
+    echo '洛阳酒店源,#genre#' >> output.list
+    curl -s "https://iptv.cqshushu.com/index.php?s=KCSD96SXQAhNg-UhGACf4g&t=hotel&channels=1" | grep "http" >> output.list
+
     mv output.list domestic.txt
     # 这里将 pixman 的 4gtv 补充到 domestic.m3u，注意 domestic.m3u 之前可能未被清空
     # 建议先清空 domestic.m3u 或者明确追加
     echo '#EXTM3U' > domestic.m3u # 确保 domestic.m3u 从 #EXTM3U 开始
     grep -vE '^#EXTM3U$' ../4gtv.txt >> domestic.m3u
     grep -vE '^#EXTM3U$' domestic.txt >> domestic.m3u # 将处理后的 domestic.txt 内容也加入 m3u
+
+    # 将港台gatv.m3u更新到domestic.m3u
+    curl -s "https://raw.githubusercontent.com/YueChan/Live/refs/heads/main/GATV.m3u" | grep -vE '^#EXTM3U$' >> domestic.m3u 
+
     echo "domestic.txt 和 domestic.m3u 已更新。"
 else
     echo "警告：${DOMESTIC_CACHES_FILE} 无有效内容，不执行 domestic.txt 和 domestic.m3u 更新。"
