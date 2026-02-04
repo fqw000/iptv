@@ -3,8 +3,8 @@
 # set -x # 调试模式，打印执行的命令
 
 # --- 全局配置 ---
-# city_choice=(0) # 执行全部
-city_choice=(2 18 32) # 指定多个选项时使用
+city_choice=(0) # 执行全部
+# city_choice=(2 18 32) # 指定多个选项时使用
 
 # 定义城市选项
 declare -A cities
@@ -493,6 +493,7 @@ else
 fi
 
 msg_urlencode=$(urlencode "$(cat "$MSG_FILE")")
+echo "${msg_urlencode}"
 # 使用 || true 避免 curl 失败导致脚本退出，同时打印错误信息
 curl -s "https://api.day.app/X7a24UtJyBYFHt5Fma7jpP/github_actions/${msg_urlencode}?isArchive=1" || echo "错误: Bark 通知发送失败。"
 
