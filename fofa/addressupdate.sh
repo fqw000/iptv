@@ -420,17 +420,19 @@ if grep -q "http" "$DOMESTIC_CACHES_FILE" && [ -s "$DOMESTIC_CACHES_FILE" ]; the
     echo '卫视频道,#genre#' >> output.list
     grep '卫视' tmp.list | sort -t, -k1,1 >> output.list
 
-    echo '香港,#genre#' >> output.list
-    grep -iE '凤凰|星空|channel-?v' tmp.list >> output.list
-    echo '香港卫视,http://zhibo.hkstv.tv/livestream/mutfysrq/playlist.m3u8' >> output.list
-    echo '星光影视,http://ali.hlspull.yximgs.com/live/zxcvbnm9852.flv' >> output.list
-
     # /gangaotai 目前抓取的数据质量太差，还需要调整
-    # echo '港澳台,#genre#' >> output.list
+    echo '港澳台,#genre#' >> output.list
+    grep -v '#genre#' ../output/manual_ggt.txt >> output.list
     # grep -v '#genre#' ../output/hongkong_gat_*.txt >> output.list
     # grep -v '#genre#' ../output/taiwan_gat_*.txt >> output.list
     # grep -v '#genre#' ../output/macau_gat_*.txt >> output.list
 
+    # 纯手工
+    # echo '香港,#genre#' >> output.list
+    # grep -iE '凤凰|星空|channel-?v' tmp.list >> output.list
+    # echo '香港卫视,http://zhibo.hkstv.tv/livestream/mutfysrq/playlist.m3u8' >> output.list
+    # echo '星光影视,http://ali.hlspull.yximgs.com/live/zxcvbnm9852.flv' >> output.list
+    
 
     echo 'theTvApp,#genre#' >> output.list
     cat '../thetvapp/thetvapplist.txt' >> output.list
@@ -439,7 +441,7 @@ if grep -q "http" "$DOMESTIC_CACHES_FILE" && [ -s "$DOMESTIC_CACHES_FILE" ]; the
     cat '../MoveOnJoy.txt' >> output.list
 
     echo '其他频道,#genre#' >> output.list
-    grep -iEv 'CCTV|卫视|凤凰|星空|channel-?v|动画|动漫|少儿|儿童|卡通|炫动|baby|disney|nick|boomerang|cartoon|discovery-?family|[^党员]教育|课堂|空中|学习|学堂|中教|科教' tmp.list >> output.list
+    grep -iEv 'CCTV|卫视|凤凰|千禧|无线|TVB|面包|Channel|VIUTV|星空|channel-?v|动画|动漫|少儿|儿童|卡通|炫动|baby|disney|nick|boomerang|cartoon|discovery-?family|[^党员]教育|课堂|空中|学习|学堂|中教|科教' tmp.list >> output.list
 
     echo '教育,#genre#' >> output.list
     grep -iE '[^党员]教育|课堂|空中|学习|学堂|中教|科教' tmp.list | sort -V >> output.list
@@ -448,7 +450,7 @@ if grep -q "http" "$DOMESTIC_CACHES_FILE" && [ -s "$DOMESTIC_CACHES_FILE" ]; the
     grep -iE '动画|动漫|少儿|儿童|卡通|炫动|baby|disney|nick|boomerang|cartoon|discovery-?family' tmp.list | sort -V >> output.list # 添加 sort -V
 
     echo '洛阳酒店源,#genre#' >> output.list
-    curl -s "https://iptv.cqshushu.com/index.php?s=KCSD96SXQAhNg-UhGACf4g&t=hotel&channels=1" | grep "http" >> output.list
+    curl -s -H "User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36" "https://iptv.cqshushu.com/index.php?s=KCSD96SXQAhNg-UhGACf4g&t=hotel&channels=1" | grep "http" >> output.list
 
     mv output.list domestic.txt
     # 这里将 pixman 的 4gtv 补充到 domestic.m3u，注意 domestic.m3u 之前可能未被清空
