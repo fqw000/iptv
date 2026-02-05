@@ -1,6 +1,6 @@
 #EXTM3U
 #EXTM3U x-tvg-url="https://live.fanmingming.com/e.xml"
-# Thu Feb  5 10:02:23 CST 2026
+# Thu Feb  5 15:37:09 CST 2026
 #EXTINF:-1 tvg-id="CCTV1" tvg-name="CCTV1" tvg-logo="https://live.fanmingming.com/tv/CCTV1.png" group-title="中央电视台",CCTV-1
 http://114.254.76.186:4022/rtp/239.3.1.129:8008
 #EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV2" tvg-logo="https://live.fanmingming.com/tv/CCTV2.png" group-title="中央电视台",CCTV-2
@@ -107,10 +107,48 @@ http://114.254.76.186:4022/rtp/239.3.1.41:8140
 http://114.254.76.186:4022/rtp/239.3.1.44:8184
 #EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" tvg-logo="https://live.fanmingming.com/tv/黑龙江卫视.png" group-title="卫视频道",黑龙江卫视
 http://114.254.76.186:4022/rtp/239.3.1.133:8016
-#EXTINF:-1 tvg-id="香港卫视" tvg-name="香港卫视" tvg-logo="https://live.fanmingming.com/tv/香港卫视.png" group-title="香港",香港卫视
-http://zhibo.hkstv.tv/livestream/mutfysrq/playlist.m3u8
-#EXTINF:-1 tvg-id="星光影视" tvg-name="星光影视" tvg-logo="https://live.fanmingming.com/tv/星光影视.png" group-title="香港",星光影视
-http://ali.hlspull.yximgs.com/live/zxcvbnm9852.flv
+#EXTINF:-1 tvg-id="凤凰中文台国" tvg-name="凤凰中文台国" tvg-logo="https://live.fanmingming.com/tv/凤凰中文台国.png" group-title="港澳台",凤凰中文台国
+https://smt.1678520.xyz/smt3.2.1.php?id=phoenixtv_hd
+#EXTINF:-1 tvg-id="凤凰资讯台国" tvg-name="凤凰资讯台国" tvg-logo="https://live.fanmingming.com/tv/凤凰资讯台国.png" group-title="港澳台",凤凰资讯台国
+https://smt.1678520.xyz/smt3.2.1.php?id=phoenixinfo_hd
+#EXTINF:-1 tvg-id="凤凰香港台国" tvg-name="凤凰香港台国" tvg-logo="https://live.fanmingming.com/tv/凤凰香港台国.png" group-title="港澳台",凤凰香港台国
+https://smt.1678520.xyz/smt3.2.1.php?id=hkphoenix_twn
+#EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" tvg-logo="https://live.fanmingming.com/tv/翡翠台.png" group-title="港澳台",翡翠台
+http://smt.1678520.xyz/smt3.2.1.php?id=Tvbjade
+#EXTINF:-1 tvg-id="千禧经典台" tvg-name="千禧经典台" tvg-logo="https://live.fanmingming.com/tv/千禧经典台.png" group-title="港澳台",千禧经典台
+http://smt.1678520.xyz/smt3.2.1.php?id=Tvbclassic
+#EXTINF:-1 tvg-id="无线明珠台英" tvg-name="无线明珠台英" tvg-logo="https://live.fanmingming.com/tv/无线明珠台英.png" group-title="港澳台",无线明珠台英
+https://smt.1678520.xyz/smt3.2.1.php?id=pearl_twn
+#EXTINF:-1 tvg-id="无线星河台国" tvg-name="无线星河台国" tvg-logo="https://live.fanmingming.com/tv/无线星河台国.png" group-title="港澳台",无线星河台国
+https://smt.1678520.xyz/smt3.2.1.php?id=Xinhe
+#EXTINF:-1 tvg-id="无线新闻台粤" tvg-name="无线新闻台粤" tvg-logo="https://live.fanmingming.com/tv/无线新闻台粤.png" group-title="港澳台",无线新闻台粤
+https://smt.1678520.xyz/smt3.2.1.php?id=inews_twn
+#EXTINF:-1 tvg-id="无线翡翠台粤" tvg-name="无线翡翠台粤" tvg-logo="https://live.fanmingming.com/tv/无线翡翠台粤.png" group-title="港澳台",无线翡翠台粤
+https://smt.1678520.xyz/smt3.2.1.php?id=jade_twn
+#EXTINF:-1 tvg-id="无线华丽翡翠" tvg-name="无线华丽翡翠" tvg-logo="https://live.fanmingming.com/tv/无线华丽翡翠.png" group-title="港澳台",无线华丽翡翠
+https://smt.1678520.xyz/smt3.2.1.php?id=Wlt
+#EXTINF:-1 tvg-id="无线娱乐台粤" tvg-name="无线娱乐台粤" tvg-logo="https://live.fanmingming.com/tv/无线娱乐台粤.png" group-title="港澳台",无线娱乐台粤
+https://smt.1678520.xyz/smt3.2.1.php?id=Tvbentertainment
+#EXTINF:-1 tvg-id="无线千禧[540p]" tvg-name="无线千禧[540p]" tvg-logo="https://live.fanmingming.com/tv/无线千禧[540p].png" group-title="港澳台",无线千禧[540p]
+https://smt.1678520.xyz/smt3.2.1.php?id=Tvbclassic
+#EXTINF:-1 tvg-id="AEC1" tvg-name="AEC1" tvg-logo="https://live.fanmingming.com/tv/AEC1.png" group-title="港澳台",AEC-1
+https://smt.1678520.xyz/smt3.2.1.php?id=AEC
+#EXTINF:-1 tvg-id="AOD" tvg-name="AOD" tvg-logo="https://live.fanmingming.com/tv/AOD.png" group-title="港澳台",AOD
+http://smt.1678520.xyz/smt3.2.1.php?id=Aodhd
+#EXTINF:-1 tvg-id="VIUTV" tvg-name="VIUTV" tvg-logo="https://live.fanmingming.com/tv/VIUTV.png" group-title="港澳台",VIUTV
+https://smt.1678520.xyz/smt3.2.1.php?id=viu1_twn
+#EXTINF:-1 tvg-id="星空卫视" tvg-name="星空卫视" tvg-logo="https://live.fanmingming.com/tv/星空卫视.png" group-title="港澳台",星空卫视
+http://iot-mqqt.111yao.cn:8080/live/diyp_xingkong.m3u8
+#EXTINF:-1 tvg-id="星空电影" tvg-name="星空电影" tvg-logo="https://live.fanmingming.com/tv/星空电影.png" group-title="港澳台",星空电影
+http://iot-mqqt.111yao.cn:8080/live/diyp_starmovies.m3u8
+#EXTINF:-1 tvg-id="Channel[V]" tvg-name="Channel[V]" tvg-logo="https://live.fanmingming.com/tv/Channel[V].png" group-title="港澳台",Channel[V]
+http://iot-mqqt.111yao.cn:8080/live/diyp_channelv.m3u8
+#EXTINF:-1 tvg-id="爱奇艺" tvg-name="爱奇艺" tvg-logo="https://live.fanmingming.com/tv/爱奇艺.png" group-title="港澳台",爱奇艺
+https://smt.1678520.xyz/smt3.2.1.php?id=Qiyi
+#EXTINF:-1 tvg-id="TVBplus" tvg-name="TVBplus" tvg-logo="https://live.fanmingming.com/tv/TVBplus.png" group-title="港澳台",TVB plus
+https://smt.1678520.xyz/smt3.2.1.php?id=j2_twn
+#EXTINF:-1 tvg-id="ViuTV6" tvg-name="ViuTV6" tvg-logo="https://live.fanmingming.com/tv/ViuTV6.png" group-title="港澳台",ViuTV6
+https://smt.1678520.xyz/smt3.2.1.php?id=viusix_twn
 #EXTINF:-1 tvg-id="ae" tvg-name="ae" tvg-logo="https://live.fanmingming.com/tv/ae.png" group-title="thetvapp",ae
 https://v16.thetvapp.to/hls/AEEast/tracks v2a1/mono.m3u8?token=FSFRDf4uPXQPC9XZ_WWthw
 #EXTINF:-1 tvg-id="accnetwork" tvg-name="accnetwork" tvg-logo="https://live.fanmingming.com/tv/accnetwork.png" group-title="thetvapp",acc network
@@ -769,3 +807,67 @@ http://114.254.76.186:4022/rtp/239.3.1.199:9000
 http://114.254.76.186:4022/rtp/239.3.1.238:8001
 #EXTINF:-1 tvg-id="金鹰卡通" tvg-name="金鹰卡通" tvg-logo="https://live.fanmingming.com/tv/金鹰卡通.png" group-title="动画",金鹰卡通
 http://114.254.76.186:4022/rtp/239.3.1.51:9252
+#EXTINF:-1 tvg-id="CCTV01" tvg-name="CCTV01" tvg-logo="https://live.fanmingming.com/tv/CCTV01.png" group-title="洛阳酒店源",CCTV01
+http://182.122.229.114:8888/hls/1/index.m3u8
+#EXTINF:-1 tvg-id="CCTV02" tvg-name="CCTV02" tvg-logo="https://live.fanmingming.com/tv/CCTV02.png" group-title="洛阳酒店源",CCTV02
+http://182.122.229.114:8888/hls/2/index.m3u8
+#EXTINF:-1 tvg-id="CCTV03" tvg-name="CCTV03" tvg-logo="https://live.fanmingming.com/tv/CCTV03.png" group-title="洛阳酒店源",CCTV03
+http://182.122.229.114:8888/hls/3/index.m3u8
+#EXTINF:-1 tvg-id="CCTV04" tvg-name="CCTV04" tvg-logo="https://live.fanmingming.com/tv/CCTV04.png" group-title="洛阳酒店源",CCTV04
+http://182.122.229.114:8888/hls/4/index.m3u8
+#EXTINF:-1 tvg-id="CCTV05" tvg-name="CCTV05" tvg-logo="https://live.fanmingming.com/tv/CCTV05.png" group-title="洛阳酒店源",CCTV05
+http://182.122.229.114:8888/hls/5/index.m3u8
+#EXTINF:-1 tvg-id="CCTV06" tvg-name="CCTV06" tvg-logo="https://live.fanmingming.com/tv/CCTV06.png" group-title="洛阳酒店源",CCTV06
+http://182.122.229.114:8888/hls/6/index.m3u8
+#EXTINF:-1 tvg-id="CCTV07" tvg-name="CCTV07" tvg-logo="https://live.fanmingming.com/tv/CCTV07.png" group-title="洛阳酒店源",CCTV07
+http://182.122.229.114:8888/hls/7/index.m3u8
+#EXTINF:-1 tvg-id="CCTV08" tvg-name="CCTV08" tvg-logo="https://live.fanmingming.com/tv/CCTV08.png" group-title="洛阳酒店源",CCTV08
+http://182.122.229.114:8888/hls/8/index.m3u8
+#EXTINF:-1 tvg-id="CCTV09" tvg-name="CCTV09" tvg-logo="https://live.fanmingming.com/tv/CCTV09.png" group-title="洛阳酒店源",CCTV09
+http://182.122.229.114:8888/hls/9/index.m3u8
+#EXTINF:-1 tvg-id="CCTV10" tvg-name="CCTV10" tvg-logo="https://live.fanmingming.com/tv/CCTV10.png" group-title="洛阳酒店源",CCTV10
+http://182.122.229.114:8888/hls/10/index.m3u8
+#EXTINF:-1 tvg-id="CCTV11" tvg-name="CCTV11" tvg-logo="https://live.fanmingming.com/tv/CCTV11.png" group-title="洛阳酒店源",CCTV11
+http://182.122.229.114:8888/hls/11/index.m3u8
+#EXTINF:-1 tvg-id="CCTV12" tvg-name="CCTV12" tvg-logo="https://live.fanmingming.com/tv/CCTV12.png" group-title="洛阳酒店源",CCTV12
+http://182.122.229.114:8888/hls/12/index.m3u8
+#EXTINF:-1 tvg-id="CCTV13" tvg-name="CCTV13" tvg-logo="https://live.fanmingming.com/tv/CCTV13.png" group-title="洛阳酒店源",CCTV13
+http://182.122.229.114:8888/hls/13/index.m3u8
+#EXTINF:-1 tvg-id="CCTV14" tvg-name="CCTV14" tvg-logo="https://live.fanmingming.com/tv/CCTV14.png" group-title="洛阳酒店源",CCTV14
+http://182.122.229.114:8888/hls/14/index.m3u8
+#EXTINF:-1 tvg-id="CCTV15" tvg-name="CCTV15" tvg-logo="https://live.fanmingming.com/tv/CCTV15.png" group-title="洛阳酒店源",CCTV15
+http://182.122.229.114:8888/hls/15/index.m3u8
+#EXTINF:-1 tvg-id="河南卫视" tvg-name="河南卫视" tvg-logo="https://live.fanmingming.com/tv/河南卫视.png" group-title="洛阳酒店源",河南卫视
+http://182.122.229.114:8888/hls/16/index.m3u8
+#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="https://live.fanmingming.com/tv/湖南卫视.png" group-title="洛阳酒店源",湖南卫视
+http://182.122.229.114:8888/hls/17/index.m3u8
+#EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" tvg-logo="https://live.fanmingming.com/tv/江苏卫视.png" group-title="洛阳酒店源",江苏卫视
+http://182.122.229.114:8888/hls/18/index.m3u8
+#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://live.fanmingming.com/tv/浙江卫视.png" group-title="洛阳酒店源",浙江卫视
+http://182.122.229.114:8888/hls/19/index.m3u8
+#EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" tvg-logo="https://live.fanmingming.com/tv/北京卫视.png" group-title="洛阳酒店源",北京卫视
+http://182.122.229.114:8888/hls/20/index.m3u8
+#EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" tvg-logo="https://live.fanmingming.com/tv/东方卫视.png" group-title="洛阳酒店源",东方卫视
+http://182.122.229.114:8888/hls/21/index.m3u8
+#EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="https://live.fanmingming.com/tv/天津卫视.png" group-title="洛阳酒店源",天津卫视
+http://182.122.229.114:8888/hls/22/index.m3u8
+#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="https://live.fanmingming.com/tv/山东卫视.png" group-title="洛阳酒店源",山东卫视
+http://182.122.229.114:8888/hls/23/index.m3u8
+#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="https://live.fanmingming.com/tv/安徽卫视.png" group-title="洛阳酒店源",安徽卫视
+http://182.122.229.114:8888/hls/24/index.m3u8
+#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-logo="https://live.fanmingming.com/tv/深圳卫视.png" group-title="洛阳酒店源",深圳卫视
+http://182.122.229.114:8888/hls/25/index.m3u8
+#EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="https://live.fanmingming.com/tv/江西卫视.png" group-title="洛阳酒店源",江西卫视
+http://182.122.229.114:8888/hls/26/index.m3u8
+#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="https://live.fanmingming.com/tv/湖北卫视.png" group-title="洛阳酒店源",湖北卫视
+http://182.122.229.114:8888/hls/27/index.m3u8
+#EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://live.fanmingming.com/tv/四川卫视.png" group-title="洛阳酒店源",四川卫视
+http://182.122.229.114:8888/hls/28/index.m3u8
+#EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" tvg-logo="https://live.fanmingming.com/tv/黑龙江卫视.png" group-title="洛阳酒店源",黑龙江卫视
+http://182.122.229.114:8888/hls/29/index.m3u8
+#EXTINF:-1 tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="https://live.fanmingming.com/tv/云南卫视.png" group-title="洛阳酒店源",云南卫视
+http://182.122.229.114:8888/hls/30/index.m3u8
+#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://live.fanmingming.com/tv/贵州卫视.png" group-title="洛阳酒店源",贵州卫视
+http://182.122.229.114:8888/hls/31/index.m3u8
+#EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" tvg-logo="https://live.fanmingming.com/tv/辽宁卫视.png" group-title="洛阳酒店源",辽宁卫视
+http://182.122.229.114:8888/hls/32/index.m3u8
