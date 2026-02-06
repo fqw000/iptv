@@ -1,25 +1,28 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 
+import os
 import re
 import sys
 import time
 import logging
-from urllib.parse import urlparse
+from urllib.parse import urlparse, quote
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
 import requests
 
-# ------------------ 配置 ------------------
-OUTPUT_FILE = "live_clean.m3u"
+# ------------------ 路径与配置 ------------------
+SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
+BASE_URL_FILE = os.path.join(SCRIPT_DIR, "baseURL.txt")
+OUTPUT_FILE = os.path.join(SCRIPT_DIR, "live_clean.m3u")
+REPORT_FILE = os.path.join(SCRIPT_DIR, "report.md")
+
 TIMEOUT = 5
 MAX_WORKERS = 15
 FINAL_PER_CHANNEL = 1
-BARK_DEVICE_KEY = "X7a24UtJyBYFHt5Fma7jpP" 
-BARK_TITLE = "📺 Update Clean IPTV List "
 
-# 分组规则（顺序敏感，先匹配优先）
+# 分组规则（顺序敏感）
 GROUP_RULES = [
     (r'(CCTV[-]?14|哈哈炫动|金鹰卡通|卡酷|宝宝|幼教|贝瓦|巧虎|新科动漫)', "🧸 儿童动画"),
     (r'(央视|CCTV[0-9]*[高清]?|CGTN)', "🇨🇳 央视频道"),
@@ -43,7 +46,7 @@ def setup_logger():
         datefmt='%Y-%m-%d %H:%M:%S'
     )
 
-def load_input_urls(file_path: str = "baseURL.txt") -> list[str]:
+def load_input_urls(file_path: str) -> list[str]:
     urls = []
     try:
         with open(file_path, "r", encoding="utf-8") as f:
@@ -77,7 +80,6 @@ def fetch_and_merge_m3u_sources(url_list: list[str]) -> str:
             resp = session.get(url, timeout=10)
             if resp.status_code == 200:
                 lines = resp.text.splitlines()
-                # 过滤掉 #EXTM3U 行（保留合并后首行即可）
                 filtered = [line for line in lines if not line.strip().upper().startswith("#EXTM3U")]
                 return filtered
         except Exception as e:
@@ -170,11 +172,10 @@ def parse_m3u(content: str):
     return channels
 
 def send_bark_notification(title: str, body: str, device_key: str, is_archive: bool = True):
-    """发送 Bark 通知，自动处理 URL 编码"""
-    import urllib.parse
+    """安全发送 Bark 通知，自动处理中文和特殊字符"""
     try:
-        encoded_title = urllib.parse.quote(title, safe='')
-        encoded_body = urllib.parse.quote(body, safe='')
+        encoded_title = quote(title, safe='')
+        encoded_body = quote(body, safe='')
         archive_param = "&isArchive=1" if is_archive else ""
         url = f"https://api.day.app/{device_key}/{encoded_title}/{encoded_body}?group=iptv{archive_param}"
         
@@ -185,7 +186,6 @@ def send_bark_notification(title: str, body: str, device_key: str, is_archive: b
             logging.warning(f"⚠️ Bark 通知失败 (HTTP {resp.status_code})")
     except Exception as e:
         logging.error(f"❌ Bark 发送异常: {e}")
-        
 
 # ------------------ 主逻辑 ------------------
 
@@ -193,21 +193,21 @@ def main():
     setup_logger()
     logger = logging.getLogger()
 
-    # 1. 加载源地址
-    input_urls = load_input_urls("baseURL.txt")
+    # 1. 加载源
+    input_urls = load_input_urls(BASE_URL_FILE)
     logger.info(f"📥 将从 {len(input_urls)} 个源合并 M3U")
 
-    # 2. 合并所有源
+    # 2. 合并内容
     raw_content = fetch_and_merge_m3u_sources(input_urls)
     if not raw_content.strip():
         logger.error("❌ 所有源均为空或加载失败")
         sys.exit(1)
 
-    # 3. 解析频道
+    # 3. 解析
     raw_channels = parse_m3u(raw_content)
     logger.info(f"🧹 解析到 {len(raw_channels)} 条原始频道记录")
 
-    # 4. 按频道名分组 + URL 去重
+    # 4. 分组去重
     grouped = defaultdict(list)
     seen_urls = set()
     for ch in raw_channels:
@@ -223,7 +223,7 @@ def main():
 
     logger.info(f"📦 分组后共 {len(grouped)} 个独立频道")
 
-    # 5. 构建 Host 映射
+    # 5. Host 映射
     host_to_urls = defaultdict(list)
     url_to_host = {}
     for items in grouped.values():
@@ -236,22 +236,22 @@ def main():
 
     logger.info(f"🌐 发现 {len(host_to_urls)} 个唯一主机（Host）")
 
-    # 6. 为每个 Host 选代表 URL（优先 .m3u8）
+    # 6. 代表 URL
     representative_urls = []
     for host, urls in host_to_urls.items():
         m3u8_urls = [u for u in urls if u.endswith(('.m3u8', '.m3u'))]
         rep_url = m3u8_urls[0] if m3u8_urls else urls[0]
         representative_urls.append(rep_url)
 
-    # 7. 并发测速 Host
+    # 7. 测速
     logger.info("⚡ 对每个 Host 进行轻量测速...")
     host_quality = {}
+    alive_hosts = 0
     with ThreadPoolExecutor(max_workers=MAX_WORKERS) as executor:
         future_to_host = {
             executor.submit(lightweight_hls_test, url): url_to_host[url]
             for url in representative_urls
         }
-        alive_hosts = 0
         for future in as_completed(future_to_host):
             host = future_to_host[future]
             res = future.result()
@@ -261,7 +261,7 @@ def main():
 
     logger.info(f"✅ {alive_hosts}/{len(representative_urls)} 个 Host 可用")
 
-    # 8. 生成最终频道列表
+    # 8. 生成最终列表
     final_channels = []
     for channel, items in grouped.items():
         valid_items = []
@@ -282,7 +282,7 @@ def main():
 
     logger.info(f"🎯 最终保留 {len(final_channels)} 个高质量频道")
 
-    # 9. 输出标准 M3U
+    # 9. 输出 M3U
     with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
         f.write('#EXTM3U\n')
         for ch in final_channels:
@@ -299,8 +299,7 @@ def main():
 
     logger.info(f"🎉 输出完成: {OUTPUT_FILE}")
 
-    # 10. 检测报告及消息推送
-    # ====== 生成检测报告 ======
+    # 10. 生成报告
     report_lines = [
         "✅ IPTV 源清洗完成",
         f"原始频道数: {len(grouped)}",
@@ -311,7 +310,6 @@ def main():
         "📊 分组统计:"
     ]
 
-    # 统计各 group 频道数
     group_count = defaultdict(int)
     for ch in final_channels:
         group = guess_group(ch["original_name"])
@@ -322,22 +320,21 @@ def main():
 
     report_text = "\n".join(report_lines)
 
-    # 保存 report.md（供调试或 artifact 使用）
-    report_path = os.path.join(SCRIPT_DIR, "report.md")
-    with open(report_path, "w", encoding="utf-8") as f:
+    with open(REPORT_FILE, "w", encoding="utf-8") as f:
         f.write("```\n" + report_text + "\n```\n")
+    logger.info(f"📝 报告已保存: {REPORT_FILE}")
 
-    # === 新增：发送 Bark 通知 ===
-    bark_key = os.getenv("BARK_DEVICE_KEY") or BARK_DEVICE_KEY
-    if bark_key and bark_key != "X7a24UtJyBYFHt5Fma7jpP":  # 避免默认值误发
+    # 11. 发送 Bark 通知（如果配置了密钥）
+    bark_key = os.getenv("BARK_DEVICE_KEY")
+    if bark_key and bark_key.strip():
         send_bark_notification(
             title="IPTV 源更新完成",
             body=report_text,
-            device_key=bark_key,
+            device_key=bark_key.strip(),
             is_archive=True
         )
     else:
-        logging.info("ℹ️ 未配置 BARK_DEVICE_KEY，跳过通知")
+        logger.info("ℹ️ 未设置 BARK_DEVICE_KEY，跳过 Bark 通知")
 
 if __name__ == "__main__":
     main()
