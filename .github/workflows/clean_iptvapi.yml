@@ -24,10 +24,10 @@ jobs:
         run: |
           pip install requests
 
-      - name: 🧹 Run IPTV cleaner script
-        run: 
-          cd clean_iptv
-          python ./clean_iptv/clean_iptv.py
+      - name: 🧹 Run cleaner in subdirectory
+        run: cd clean_iptv && python clean_iptv.py
+        env:
+          BARK_DEVICE_KEY: ${{ secrets.BARK_DEVICE_KEY }}
 
       - name: 📤 Commit and push if changed
         run: |
