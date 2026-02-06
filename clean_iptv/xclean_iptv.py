@@ -3,33 +3,29 @@ import requests
 import re
 import pandas as pd
 from urllib.parse import urlparse, quote
-import subprocess
 import time
 import random
 import concurrent.futures
 import numpy as np
-import socket
+from requests.adapters import HTTPAdapter
+from requests.packages.urllib3.util.retry import Retry
 
 # ------------------ 配置区 ------------------
-MAX_WORKERS = 12          # 并行线程数，根据 Actions runner 调整（ubuntu-latest 建议 8-16）
-SAMPLE_SIZE_PER_HOST = 2  # 每个主机随机采样几个 URL 测平均延迟
-CONNECT_TIMEOUT = 3       # 连接超时秒（借鉴 bash 的 --connect-timeout 3）
-MAX_TIME = 10             # 总超时秒（借鉴 bash 的 --max-time 10）
-MAX_RETRIES = 1           # 每个测速尝试重试次数
-
+MAX_WORKERS = 8           # 降低并发
+SAMPLE_SIZE_PER_HOST = 1  # 降低采样，加速
+CONNECT_TIMEOUT = 3
+TOTAL_TIMEOUT = 10
+MAX_RETRIES = 2           # 增加重试
 BARK_TITLE = "IPTV 更新报告"
 DEFAULT_HEADERS = {
     'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36'
 }
 
-
 # ------------------ 工具函数 ------------------
 def cleanup_intermediates(files):
-    """删除中间文件，调试时注释掉调用"""
     for file in files:
         if os.path.exists(file):
             os.remove(file)
-
 
 def read_base_urls(file_path='baseURL.txt'):
     if not os.path.exists(file_path):
@@ -50,7 +46,6 @@ def read_base_urls(file_path='baseURL.txt'):
     print(f"读取到 {len(valid_urls)} 个有效源地址")
     return valid_urls
 
-
 def download_and_merge(urls, output_file='merged.m3u'):
     with open(output_file, 'w', encoding='utf-8') as outfile:
         outfile.write('#EXTM3U\n')
@@ -67,7 +62,6 @@ def download_and_merge(urls, output_file='merged.m3u'):
             except Exception as e:
                 print(f"下载失败 {url} → {e}")
     return output_file
-
 
 def parse_m3u(m3u_file):
     channels = []
@@ -105,7 +99,6 @@ def parse_m3u(m3u_file):
     df.to_csv('parsed_channels.csv', index=False, encoding='utf-8')
     return df
 
-
 def clean_channel_names(df):
     def normalize_name(name):
         name = re.sub(r'\s+', ' ', name.strip())
@@ -116,12 +109,10 @@ def clean_channel_names(df):
     df.to_csv('cleaned_channels.csv', index=False, encoding='utf-8')
     return df
 
-
 def deduplicate(df):
     df = df.drop_duplicates(subset=['clean_name', 'group_title', 'url'])
     df.to_csv('deduped_channels.csv', index=False, encoding='utf-8')
     return df
-
 
 def assign_groups(df):
     group_keywords = {
@@ -154,7 +145,6 @@ def assign_groups(df):
     df.to_csv('grouped_channels.csv', index=False, encoding='utf-8')
     return df
 
-
 def extract_hosts(df):
     def get_host(url):
         parsed = urlparse(url)
@@ -168,73 +158,46 @@ def extract_hosts(df):
     pd.Series(unique_hosts).to_csv('unique_hosts.csv', index=False, header=['host'])
     return df, unique_hosts
 
-
 def is_valid_hls_content(content):
-    """检查是否包含 HLS 关键标识，放宽条件"""
-    has_extm3u = bool(re.search(r'#EXTM3U', content, re.I))
-    return has_extm3u  # 临时放宽，只检查 #EXTM3U
-
-
-def check_port_connectivity(host, port=80, timeout=1):
-    """借鉴 bash nc -w 1 检查端口连通性"""
-    try:
-        with socket.create_connection((host, port), timeout=timeout):
-            return True
-    except:
-        return False
-
+    return bool(re.search(r'#EXTM3U', content, re.I))  # 放宽
 
 def test_single_host(host, host_urls):
     latencies = []
-    host_name, port_str = host.rsplit(':', 1) if ':' in host else (host, '80')
-    port = int(port_str)
-    
-    # 步骤1: 连通性检测 (借鉴 nc)
-    if not check_port_connectivity(host_name, port, timeout=1):
-        return {'valid': False, 'latency': float('inf')}
+    session = requests.Session()
+    retries = Retry(total=MAX_RETRIES, backoff_factor=0.5, status_forcelist=[500, 502, 503, 504])
+    session.mount('http://', HTTPAdapter(max_retries=retries))
+    session.mount('https://', HTTPAdapter(max_retries=retries))
     
     for _ in range(SAMPLE_SIZE_PER_HOST):
-        for attempt in range(MAX_RETRIES + 1):
-            try:
-                url = random.choice(host_urls)
-                # 步骤2: 用 curl 测速和有效性 (借鉴 bash curl --connect-timeout 3 --max-time 10 -w %{speed_download})
-                # 但这里用 %{time_total} 作为 latency, 并获取内容检查
-                curl_cmd = [
-                    'curl', '-s', '--connect-timeout', str(CONNECT_TIMEOUT), '--max-time', str(MAX_TIME),
-                    '-w', '%{time_total}\n%{http_code}\n%{speed_download}', url
-                ]
-                proc = subprocess.run(curl_cmd, capture_output=True, text=True)
-                
-                output = proc.stdout.splitlines()
-                if len(output) < 3:
-                    continue
-                
-                time_total = float(output[0])
-                http_code = int(output[1])
-                speed_download = float(output[2])
-                
-                if http_code != 200 or speed_download == 0:
-                    continue
-                
-                # 获取内容检查 HLS (需单独 curl -s URL)
-                content_proc = subprocess.run(['curl', '-s', '--connect-timeout', str(CONNECT_TIMEOUT), '--max-time', str(MAX_TIME), url], capture_output=True, text=True)
-                content = content_proc.stdout
-                if not is_valid_hls_content(content):
-                    continue
-                
-                latencies.append(time_total)  # 用 time_total 作为 latency
-                break
+        url = random.choice(host_urls)
+        start = time.time()
+        try:
+            resp = session.get(url, headers=DEFAULT_HEADERS, timeout=(CONNECT_TIMEOUT, TOTAL_TIMEOUT), stream=True)
+            if resp.status_code != 200:
+                raise ValueError(f"Status {resp.status_code}")
             
-            except Exception as e:
-                print(f"测试 {url} 异常 (尝试 {attempt}): {e}")
-                if attempt == MAX_RETRIES:
-                    pass
-                time.sleep(0.5)
+            content = ''
+            downloaded = 0
+            for chunk in resp.iter_content(chunk_size=1024):
+                if chunk:
+                    downloaded += len(chunk)
+                    content += chunk.decode('utf-8', errors='ignore')
+                    if len(content) > 4096:
+                        break
+            
+            time_total = time.time() - start
+            speed = downloaded / time_total if time_total > 0 else 0
+            
+            if speed == 0 or not is_valid_hls_content(content):
+                raise ValueError("Speed 0 or invalid HLS")
+            
+            latencies.append(time_total)
+        except Exception as e:
+            print(f"测试 {host} URL {url} 失败: {e}")
     
     if latencies:
         return {'valid': True, 'latency': sum(latencies) / len(latencies)}
     return {'valid': False, 'latency': float('inf')}
-
 
 def test_hosts(df, unique_hosts):
     host_to_urls = df.groupby('host')['url'].apply(list).to_dict()
@@ -256,7 +219,6 @@ def test_hosts(df, unique_hosts):
                 host_quality[host] = {'valid': False, 'latency': float('inf')}
                 print(f"{host} 异常: {e}")
     
-    # 动态分类
     valid_lats = [q['latency'] for q in host_quality.values() if q['valid'] and q['latency'] < 30]
     if valid_lats:
         p25, p75 = np.percentile(valid_lats, [25, 75])
@@ -273,7 +235,6 @@ def test_hosts(df, unique_hosts):
     
     pd.DataFrame.from_dict(host_quality, orient='index').to_csv('host_quality.csv', encoding='utf-8')
     return host_quality
-
 
 def filter_and_select_best(df, host_quality):
     df = df[df['host'].isin([h for h, q in host_quality.items() if q['valid']])]
@@ -293,7 +254,6 @@ def filter_and_select_best(df, host_quality):
     df.to_csv('filtered_channels.csv', index=False, encoding='utf-8')
     return df
 
-
 def generate_m3u(df, output_file='final_live.m3u'):
     with open(output_file, 'w', encoding='utf-8') as f:
         f.write('#EXTM3U\n')
@@ -304,7 +264,6 @@ def generate_m3u(df, output_file='final_live.m3u'):
     print(f"生成最终 M3U: {output_file}，共 {len(df)} 条")
     return output_file
 
-
 def send_bark_notification(df):
     bark_key = os.environ.get('BARK_DEVICE_KEY')
     if not bark_key:
@@ -312,8 +271,8 @@ def send_bark_notification(df):
         return
     
     total = len(df)
-    live = total  # 已过滤
-    groups = df['new_group'].value_counts().to_dict()
+    live = total
+    groups = df['new_group'].value_count().to_dict()
     clean_name_count = df['clean_name'].nunique() if 'clean_name' in df.columns and not df.empty else 0
     msg = f"存活源: {live}\n总频道数: {clean_name_count}\n分组统计: {groups}"
     msg_enc = quote(msg)
@@ -321,7 +280,6 @@ def send_bark_notification(df):
     
     cmd = f'curl -s "https://api.day.app/{bark_key}/{title_enc}/{msg_enc}?isArchive=1" || echo "Bark 发送失败"'
     os.system(cmd)
-
 
 # ------------------ 主流程 ------------------
 def main():
@@ -344,11 +302,10 @@ def main():
         final_file = generate_m3u(df)
         send_bark_notification(df)
         
-        # cleanup_intermediates(intermediates)  # 调试时注释此行
+        # cleanup_intermediates(intermediates)  # 调试时注释
     except Exception as e:
         print(f"主流程异常: {e}")
         raise
-
 
 if __name__ == '__main__':
     main()
