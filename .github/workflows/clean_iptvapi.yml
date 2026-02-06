@@ -36,6 +36,7 @@ jobs:
           
           # 添加输出文件
           git add live_clean.m3u
+          git add report.md
           
           # 检查是否有变更
           if ! git diff --staged --quiet; then
