@@ -17,7 +17,7 @@ TIMEOUT = 5
 MAX_WORKERS = 15
 FINAL_PER_CHANNEL = 1
 BARK_DEVICE_KEY = "X7a24UtJyBYFHt5Fma7jpP" 
-BARK_TITLE = "github_actions"
+BARK_TITLE = "📺 Update Clean IPTV List "
 
 # 分组规则（顺序敏感，先匹配优先）
 GROUP_RULES = [
