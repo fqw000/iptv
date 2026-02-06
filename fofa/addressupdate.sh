@@ -497,7 +497,7 @@ fi
 echo "${MSG_FILE}"    
 msg_urlencode=$(urlencode "$(cat "$MSG_FILE")")
 # 使用 || true 避免 curl 失败导致脚本退出，同时打印错误信息
-curl -s "https://api.day.app/X7a24UtJyBYFHt5Fma7jpP/github_actions/${msg_urlencode}?isArchive=1" || echo "错误: Bark 通知发送失败。"
+curl -s "https://api.day.app/X7a24UtJyBYFHt5Fma7jpP/domestic_update/${msg_urlencode}?isArchive=1" || echo "错误: Bark 通知发送失败。"
 
 rm -f "$MSG_FILE" # 清理最终消息文件
 
