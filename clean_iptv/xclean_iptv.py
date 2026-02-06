@@ -8,12 +8,13 @@ import time
 import random
 import concurrent.futures
 import numpy as np
+import socket
 
 # ------------------ 配置区 ------------------
 MAX_WORKERS = 12          # 并行线程数，根据 Actions runner 调整（ubuntu-latest 建议 8-16）
 SAMPLE_SIZE_PER_HOST = 2  # 每个主机随机采样几个 URL 测平均延迟
-REQUEST_TIMEOUT = 5       # HEAD / GET 超时秒
-FFPROBE_TIMEOUT = 6       # ffprobe 总超时秒
+CONNECT_TIMEOUT = 3       # 连接超时秒（借鉴 bash 的 --connect-timeout 3）
+MAX_TIME = 10             # 总超时秒（借鉴 bash 的 --max-time 10）
 MAX_RETRIES = 1           # 每个测速尝试重试次数
 
 BARK_TITLE = "IPTV 更新报告"
@@ -174,42 +175,56 @@ def is_valid_hls_content(content):
     return has_extm3u  # 临时放宽，只检查 #EXTM3U
 
 
+def check_port_connectivity(host, port=80, timeout=1):
+    """借鉴 bash nc -w 1 检查端口连通性"""
+    try:
+        with socket.create_connection((host, port), timeout=timeout):
+            return True
+    except:
+        return False
+
+
 def test_single_host(host, host_urls):
     latencies = []
+    host_name, port_str = host.rsplit(':', 1) if ':' in host else (host, '80')
+    port = int(port_str)
+    
+    # 步骤1: 连通性检测 (借鉴 nc)
+    if not check_port_connectivity(host_name, port, timeout=1):
+        return {'valid': False, 'latency': float('inf')}
+    
     for _ in range(SAMPLE_SIZE_PER_HOST):
         for attempt in range(MAX_RETRIES + 1):
             try:
                 url = random.choice(host_urls)
-                start = time.time()
+                # 步骤2: 用 curl 测速和有效性 (借鉴 bash curl --connect-timeout 3 --max-time 10 -w %{speed_download})
+                # 但这里用 %{time_total} 作为 latency, 并获取内容检查
+                curl_cmd = [
+                    'curl', '-s', '--connect-timeout', str(CONNECT_TIMEOUT), '--max-time', str(MAX_TIME),
+                    '-w', '%{time_total}\n%{http_code}\n%{speed_download}', url
+                ]
+                proc = subprocess.run(curl_cmd, capture_output=True, text=True)
                 
-                # 1. HEAD 预检
-                head = requests.head(url, timeout=REQUEST_TIMEOUT, allow_redirects=True, headers=DEFAULT_HEADERS)
-                if head.status_code not in (200, 206):
-                    break
+                output = proc.stdout.splitlines()
+                if len(output) < 3:
+                    continue
                 
-                # 2. 取少量内容检查 HLS 标识
-                resp = requests.get(url, timeout=REQUEST_TIMEOUT, stream=True, headers=DEFAULT_HEADERS)
-                chunk = ''
-                for line in resp.iter_lines(decode_unicode=True):
-                    chunk += line + '\n'
-                    if len(chunk) > 4096:  # 加大缓冲，避免小文件读不全
-                        break
-                if not is_valid_hls_content(chunk):
-                    break
+                time_total = float(output[0])
+                http_code = int(output[1])
+                speed_download = float(output[2])
                 
-                # 3. ffprobe 验证
-                proc = subprocess.run(
-                    ['ffprobe', '-v', 'error', '-select_streams', 'v:0',
-                     '-show_entries', 'stream=width,height', '-of', 'default=noprint_wrappers=1:nokey=1',
-                     '-t', '1', url],
-                    timeout=FFPROBE_TIMEOUT, capture_output=True, text=True
-                )
+                if http_code != 200 or speed_download == 0:
+                    continue
                 
-                if proc.returncode == 0:
-                    latency = time.time() - start
-                    latencies.append(latency)
-                    break
+                # 获取内容检查 HLS (需单独 curl -s URL)
+                content_proc = subprocess.run(['curl', '-s', '--connect-timeout', str(CONNECT_TIMEOUT), '--max-time', str(MAX_TIME), url], capture_output=True, text=True)
+                content = content_proc.stdout
+                if not is_valid_hls_content(content):
+                    continue
                 
+                latencies.append(time_total)  # 用 time_total 作为 latency
+                break
+            
             except Exception as e:
                 print(f"测试 {url} 异常 (尝试 {attempt}): {e}")
                 if attempt == MAX_RETRIES:
