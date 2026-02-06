@@ -18,25 +18,38 @@ def cleanup_intermediates(files):
 def read_base_urls(file_path='baseURL.txt'):
     if not os.path.exists(file_path):
         raise FileNotFoundError(f"{file_path} not found.")
-    with open(file_path, 'r') as f:
-        urls = [line.strip() for line in f if line.strip()]
-    return urls
+    
+    valid_urls = []
+    with open(file_path, 'r', encoding='utf-8') as f:
+        for line in f:
+            line = line.strip()
+            if not line:
+                continue
+            # 跳过注释（# 开头）、非URL行
+            if line.startswith('#') or not re.match(r'^https?://', line):
+                # print(f"忽略: {line}")  # 调试时打开
+                continue
+            valid_urls.append(line)
+    
+    print(f"读取到 {len(valid_urls)} 个有效源地址")
+    return valid_urls
 
 # Download and merge M3U content
 def download_and_merge(urls, output_file='merged.m3u'):
     with open(output_file, 'w', encoding='utf-8') as outfile:
-        outfile.write('#EXTM3U\n')  # Header
+        outfile.write('#EXTM3U\n')
         for url in urls:
-            response = requests.get(url)
-            if response.status_code == 200:
+            try:
+                response = requests.get(url, timeout=15)
+                response.raise_for_status()  # 非200抛异常
                 content = response.text
-                # Skip the first line if it's #EXTM3U
                 lines = content.splitlines()
                 if lines and lines[0].startswith('#EXTM3U'):
                     lines = lines[1:]
-                outfile.write('\n'.join(lines) + '\n')
-            else:
-                print(f"Failed to download {url}")
+                outfile.write('\n'.join(lines) + '\n\n')  # 加空行分隔不同源
+                print(f"成功下载: {url}")
+            except Exception as e:
+                print(f"下载失败 {url} → {e}")
     return output_file
 
 # Parse M3U to DataFrame
