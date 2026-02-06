@@ -1,37 +1,46 @@
-name: Update Clean IPTV
+name: 📺 Auto Update Clean IPTV List
 
 on:
   schedule:
-    - cron: '0 1 * * *'  # 每天 UTC 1 点运行（即北京时间 9 点）
-  workflow_dispatch:      # 支持手动触发
+    # 每天 UTC 01:15 运行（北京时间 10:00）
+    - cron: '15 1 * * *'
+  workflow_dispatch:  # 允许手动触发
 
 jobs:
-  update:
+  update-iptv:
     runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
+    timeout-minutes: 10  # 防止长时间卡住
 
-      - name: Set up Python
+    steps:
+      - name: 🛎️ Checkout repository
+        uses: actions/checkout@v4
+
+      - name: 🐍 Set up Python 3.10
         uses: actions/setup-python@v5
         with:
           python-version: '3.10'
 
-      - name: Install dependencies
+      - name: 📦 Install dependencies
         run: |
           pip install requests
-          sudo apt-get update && sudo apt-get install -y ffmpeg
 
-      - name: Run cleaner
+      - name: 🧹 Run IPTV cleaner script
         run: python ./clean_iptv/clean_iptv.py
 
-      - name: Commit and push if changed
+      - name: 📤 Commit and push if changed
         run: |
           git config --global user.name 'github-actions[bot]'
           git config --global user.email 'github-actions[bot]@users.noreply.github.com'
+          
+          # 添加输出文件
           git add live_clean.m3u
+          
+          # 检查是否有变更
           if ! git diff --staged --quiet; then
-            git commit -m "chore: auto-update clean IPTV list [$(date)]"
+            echo "✅ Changes detected. Committing..."
+            git commit -m "chore(iptv): auto-update clean playlist [$(date -u +'%Y-%m-%d %H:%M UTC')]"
             git push
+            echo "📤 Pushed updated live_clean.m3u"
           else
-            echo "No changes."
+            echo "ℹ️ No changes — skipping commit."
           fi
