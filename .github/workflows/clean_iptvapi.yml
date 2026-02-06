@@ -35,8 +35,7 @@ jobs:
           git config --global user.email 'github-actions[bot]@users.noreply.github.com'
           
           # 添加输出文件
-          git add live_clean.m3u
-          git add report.md
+            git add clean_iptv/live_clean.m3u clean_iptv/report.md  # ✅ 关键：指定子目录路径
           
           # 检查是否有变更
           if ! git diff --staged --quiet; then
