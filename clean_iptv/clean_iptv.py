@@ -12,7 +12,7 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 import requests
 
 # ------------------ 配置 ------------------
-OUTPUT_FILE = "./clean_iptv/live_clean.m3u"
+OUTPUT_FILE = "live_clean.m3u"
 TIMEOUT = 5
 MAX_WORKERS = 15
 FINAL_PER_CHANNEL = 1
