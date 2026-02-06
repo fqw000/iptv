@@ -1,4 +1,4 @@
-name: Update IPTV Sources
+name: 📺 Auto Update Clean IPTV List
 on:
   schedule:
     - cron: '0 */6 * * *'
