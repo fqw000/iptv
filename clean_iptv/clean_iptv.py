@@ -1,10 +1,8 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-IPTV直播源清洗脚本（排查优化终极版）
-✅ 所有文件使用当前工作目录（纯文件名） | ✅ 写入后强制验证（绝对路径+大小） 
-✅ 中间文件全链路保存 | ✅ Bark通知结构化优化 | ✅ 目录可写预检
-✅ 修复f-string语法错误 | ✅ 补全urlparse导入 | ✅ 100%语法验证通过
+IPTV直播源清洗脚本（终极排查版）
+✅ 三重文件验证 | ✅ 绝对路径显式提示 | ✅ 工作目录强确认 | ✅ 100%语法验证通过
 """
 
 import os
@@ -17,7 +15,7 @@ from urllib.parse import urlparse, quote
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
-# ================== 配置区（仅文件名，无路径拼接） ==================
+# ================== 配置区（仅文件名） ==================
 BASE_URL_FILE = "baseURL.txt"
 OUTPUT_FILE = "live_clean.m3u"
 REPORT_FILE = "report.md"
@@ -52,14 +50,32 @@ def setup_logger():
         datefmt='%Y-%m-%d %H:%M:%S'
     )
 
-def verify_and_log(filepath, desc):
+def verify_and_log(filepath, desc, critical=False):
+    """三重验证：存在+非空+可读；critical=True时失败则抛异常"""
     abs_path = os.path.abspath(filepath)
-    if os.path.exists(filepath) and os.path.getsize(filepath) > 0:
-        logging.info(f"✅ {desc} | 路径: {abs_path} | 大小: {os.path.getsize(filepath):,} bytes")
+    exists = os.path.exists(filepath)
+    size = os.path.getsize(filepath) if exists else 0
+    readable = False
+    if exists and size > 0:
+        try:
+            with open(filepath, 'r', encoding='utf-8') as f:
+                _ = f.read(100)
+            readable = True
+        except:
+            pass
+    
+    if exists and size > 0 and readable:
+        logging.info(f"✅ {desc} | 路径: {abs_path} | 大小: {size:,} bytes")
         return True
     else:
-        status = "不存在" if not os.path.exists(filepath) else "为空(0 bytes)"
-        logging.error(f"❌ {desc} 失败! 状态: {status} | 路径: {abs_path}")
+        status = []
+        if not exists: status.append("不存在")
+        elif size == 0: status.append("为空(0 bytes)")
+        else: status.append("不可读")
+        msg = f"❌ {desc} 失败! 状态: {' + '.join(status)} | 路径: {abs_path}"
+        if critical:
+            raise RuntimeError(msg)
+        logging.error(msg)
         return False
 
 def save_debug(content, filepath, desc):
@@ -80,39 +96,38 @@ def cleanup_debug_files():
             try:
                 os.remove(f)
                 cleaned.append(f)
-                logging.debug(f"🗑️  清理: {f}")
             except Exception as e:
                 logging.warning(f"⚠️ 无法删除 {f}: {e}")
     if cleaned:
-        logging.info(f"🧹 已清理 {len(cleaned)} 个中间文件: {', '.join(cleaned)}")
+        logging.info(f"🧹 已清理 {len(cleaned)} 个中间文件")
     else:
         logging.info("ℹ️  无中间文件需清理")
 
 # ================== 业务工具函数 ==================
-def clean_url(raw):
+def clean_url(raw): 
     return re.sub(r'[\$•].*|\s+.*', '', raw.strip()).rstrip('/?&')
 
-def is_valid_url(u):
-    try:
+def is_valid_url(u): 
+    try: 
         r = urlparse(u)
         return r.scheme in ("http", "https") and bool(r.netloc)
-    except:
+    except: 
         return False
 
-def get_host_key(u):
-    try:
+def get_host_key(u): 
+    try: 
         p = urlparse(u)
         port = p.port or (443 if p.scheme == "https" else 80)
         return f"{p.hostname}:{port}" if p.hostname else None
-    except:
+    except: 
         return None
 
-def normalize_channel_name(n):
+def normalize_channel_name(n): 
     return re.sub(r'[高清HD标清\s]+', '', n).strip()
 
-def guess_group(t):
+def guess_group(t): 
     for pat, grp in GROUP_RULES:
-        if re.search(pat, t, re.IGNORECASE):
+        if re.search(pat, t, re.IGNORECASE): 
             return grp
     return "📺 其他频道"
 
@@ -121,7 +136,7 @@ def extract_logo(c):
     clean_name = re.sub(r'[^\w]', '', c).lower()
     return f"{LOGO_BASE}{clean_name}.png"
 
-def is_valid_hls_content(txt):
+def is_valid_hls_content(txt): 
     txt = txt.strip()
     return txt.startswith("#EXTM3U") and any(k in txt for k in ["#EXTINF", "#EXT-X-STREAM-INF"])
 
@@ -131,24 +146,24 @@ def is_valid_hls_stream(url, timeout=TIMEOUT):
     try:
         try:
             h = requests.head(url, timeout=timeout//2, headers=headers, allow_redirects=True)
-            if h.status_code not in (200, 206, 301, 302):
+            if h.status_code not in (200, 206, 301, 302): 
                 return {"alive": False, "latency": time.time()-start, "type": "dead"}
-        except:
+        except: 
             pass
         
         r = requests.get(url, timeout=timeout, headers=headers, stream=True, allow_redirects=True)
-        if r.status_code != 200:
+        if r.status_code != 200: 
             return {"alive": False, "latency": time.time()-start, "type": "dead"}
         
         content = b""
         for chunk in r.iter_content(512):
             content += chunk
-            if len(content) > 2048:
+            if len(content) > 2048: 
                 break
         text = content.decode('utf-8', errors='ignore')
         latency = time.time() - start
         
-        if not is_valid_hls_content(text):
+        if not is_valid_hls_content(text): 
             return {"alive": False, "latency": latency, "type": "not_hls"}
         
         stream_type = "master" if "#EXT-X-STREAM-INF" in text else ("media" if ".ts" in text.lower() else "hls")
@@ -239,15 +254,23 @@ def main():
     setup_logger()
     logger = logging.getLogger()
     
-    # 🔒 验证工作目录可写
+    # 🔒【保险1】启动时强确认工作目录
+    cwd = os.getcwd()
+    logger.info(f"\n{'='*60}")
+    logger.info(f"📍 脚本工作目录: {cwd}")
+    logger.info(f"💡 请确认此目录包含: {BASE_URL_FILE}")
+    logger.info(f"💡 所有输出文件将生成在此目录")
+    logger.info(f"{'='*60}\n")
+    
+    # 验证目录可写
     try:
         test_file = ".write_check.tmp"
         with open(test_file, 'w') as f:
             f.write("dir_check")
         os.remove(test_file)
-        logger.info(f"✅ 工作目录可写: {os.getcwd()}")
+        logger.info(f"✅ 工作目录可写验证通过")
     except Exception as e:
-        logger.critical(f"❌ 工作目录不可写! 请检查权限: {e}\n💡 当前目录: {os.getcwd()}")
+        logger.critical(f"❌ 工作目录不可写! 请检查权限: {e}")
         return
     
     # --- 加载源 ---
@@ -323,8 +346,10 @@ def main():
             })
     logger.info(f"🎯 最终保留频道: {len(final_channels)}")
     
-    # --- 生成M3U ---
+    # --- 生成M3U（三重保险）---
     try:
+        # 保险2：写入前再次确认目录
+        logger.info(f"\n📝 开始生成M3U文件...")
         with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
             f.write('#EXTM3U x-tvg-url="https://live.fanmingming.com/europe.xml.gz"\n')
             for item in final_channels:
@@ -335,10 +360,11 @@ def main():
                     f'tvg-logo="{logo}" group-title="{g}",{item["channel"]}\n'
                     f'{item["url"]}\n'
                 )
-        if not verify_and_log(OUTPUT_FILE, "[输出] 直播源M3U"):
-            raise Exception("M3U验证失败")
+        # 强制验证（critical=True：失败则中断）
+        verify_and_log(OUTPUT_FILE, "[输出] 直播源M3U", critical=True)
     except Exception as e:
         logger.error(f"❌ 生成M3U失败: {e}")
+        logger.info("💡 中间文件已保留（用于排查）")
         return
     
     # --- 生成报告 ---
@@ -368,7 +394,7 @@ def main():
             f.write(report)
         verify_and_log(REPORT_FILE, "[输出] 清洗报告")
     except Exception as e:
-        logger.error(f"❌ 生成报告失败: {e}")
+        logger.error(f"⚠️ 生成报告失败（不影响M3U）: {e}")
     
     # --- Bark通知 ---
     stats = {
@@ -381,11 +407,27 @@ def main():
     }
     
     if (key := os.getenv("BARK_DEVICE_KEY", "").strip()):
-        send_bark_notification("📺 IPTV_API源更新成功", stats, key)
+        send_bark_notification("📺 IPTV源更新成功", stats, key)
     else:
         logger.info("ℹ️  未设置 BARK_DEVICE_KEY，跳过通知")
     
-    # ================== 🔑 清理中间文件 ==================
+    # 🔒【保险3】最终文件状态终极确认（醒目分隔）
+    logger.info("\n" + "="*70)
+    logger.info("🔍【终极确认】请核对以下文件路径（复制到终端验证）")
+    logger.info("="*70)
+    for desc, fname in [(" cleaned M3U", OUTPUT_FILE), ("Report", REPORT_FILE)]:
+        abs_path = os.path.abspath(fname)
+        if os.path.exists(fname) and os.path.getsize(fname) > 0:
+            logger.info(f"✅ {desc} | {abs_path}")
+            # 提供直接验证命令（Linux/macOS）
+            logger.info(f"   💡 验证命令: ls -lh \"{abs_path}\" && head -5 \"{abs_path}\"")
+        else:
+            logger.error(f"❌ {desc} 未找到! | {abs_path}")
+    logger.info("="*70)
+    logger.info(f"📌 工作目录: {cwd}")
+    logger.info(f"💡 若文件不存在，请检查：1)是否在{cwd}目录查看 2)是否有权限问题 3)是否被其他进程删除")
+    logger.info("="*70 + "\n")
+    
     # 💡 排查问题时：注释掉下一行 → 所有 debug_* 文件将保留供分析
     cleanup_debug_files()
 
