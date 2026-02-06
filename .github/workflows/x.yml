@@ -32,23 +32,23 @@ jobs:
       - name: Run cleaner script
         env:
           BARK_DEVICE_KEY: ${{ secrets.BARK_DEVICE_KEY }}
-        run: python iptv_cleaner.py
+        run: cd clean_iptv && python xclean_iptv.py
         continue-on-error: false   # 如果失败不要继续后续步骤
 
       - name: Show final file stats (for debug)
         if: always()
         run: |
           echo "final_live.m3u 行数:"
-          wc -l final_live.m3u || echo "文件不存在"
+          wc -l clean_iptv/final_live.m3u || echo "文件不存在"
           echo "host_quality.csv 前几行:"
-          head -n 10 host_quality.csv || echo "无质量报告"
+          head -n 10 clean_iptv/host_quality.csv || echo "无质量报告"
 
       - name: Commit updated files
         if: success() || failure()  # 即使失败也尝试 commit 质量报告
         run: |
           git config --global user.name "GitHub Actions"
           git config --global user.email "actions@github.com"
-          git add final_live.m3u host_quality.csv parsed_channels.csv || true
+          git add clean_iptv/final_live.m3u clean_iptv/host_quality.csv clean_iptv/parsed_channels.csv || true
           git commit -m "Update: cleaned IPTV list & quality report ($(date +'%Y-%m-%d %H:%M'))" || echo "No changes to commit"
           git push || echo "Push skipped (可能无变更或权限问题)"
 
@@ -58,9 +58,9 @@ jobs:
         with:
           name: iptv-cleaned-results-${{ github.run_number }}
           path: |
-            final_live.m3u
-            host_quality.csv
-            parsed_channels.csv
-            grouped_channels.csv
-            filtered_channels.csv
+            clean_iptv/final_live.m3u
+            clean_iptv/host_quality.csv
+            clean_iptv/parsed_channels.csv
+            clean_iptv/grouped_channels.csv
+            clean_iptv/filtered_channels.csv
           retention-days: 7
