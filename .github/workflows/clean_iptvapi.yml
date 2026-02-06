@@ -1,20 +1,24 @@
 name: 📺 Auto Update Clean IPTV List
+
 on:
   schedule:
-    - cron: '0 */6 * * *'
-  workflow_dispatch:
+    # 每天 UTC 01:15 运行（北京时间 10:00）
+    - cron: '15 1 * * *'
+  workflow_dispatch:  # 允许手动触发
 
 jobs:
-  update:
+  update-iptv:
     runs-on: ubuntu-latest
+    timeout-minutes: 10  # 防止长时间卡住
+
     steps:
       # 1️⃣ 检出代码（此时工作区干净）
-      - name: Checkout repository
+      - name: 🛎️ Checkout repository
         uses: actions/checkout@v4
         with:
           ref: main
           fetch-depth: 0  # 必须拉取完整历史以支持 rebase
-
+      
       # 2️⃣ ⚠️ 关键：在生成文件前拉取最新代码（工作区仍干净，无冲突风险）
       - name: Sync with remote (critical: clean working directory)
         run: |
@@ -22,16 +26,33 @@ jobs:
           git config user.email 'github-actions[bot]@users.noreply.github.com'
           git pull origin main --rebase  # 安全：此时无未提交更改
 
-      # 3️⃣ 运行脚本生成文件（此时工作区产生新更改）
-      - name: Run IPTV cleaner
-        run: python clean_iptv.py
-        working-directory: ./clean_iptv  # 根据实际路径调整
+      - name: 🐍 Set up Python 3.10
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+
+      - name: 📦 Install dependencies
+        run: |
+          pip install requests
+      - name: 🧹 Run cleaner in subdirectory
+        run: cd clean_iptv && python clean_iptv.py
         env:
           BARK_DEVICE_KEY: ${{ secrets.BARK_DEVICE_KEY }}
 
-      # 4️⃣ 提交并推送（基于最新代码生成的文件）
-      - name: Commit and push
+      - name: 📤 Commit and push if changed
         run: |
-          git add clean_iptv/live_clean.m3u clean_iptv/report.md
-          git commit -m "chore(iptv): auto-update clean playlist [$(date -u '+%Y-%m-%d %H:%M UTC')]" || echo "ℹ️ No changes to commit"
-          git push origin main
+          git config --global user.name 'github-actions[bot]'
+          git config --global user.email 'github-actions[bot]@users.noreply.github.com'
+          
+          # 添加输出文件
+            git add clean_iptv/live_clean.m3u clean_iptv/report.md  # ✅ 关键：指定子目录路径
+          
+          # 检查是否有变更
+          if ! git diff --staged --quiet; then
+            echo "✅ Changes detected. Committing..."
+            git commit -m "chore(iptv): auto-update clean playlist [$(date -u +'%Y-%m-%d %H:%M UTC')]"
+            git push origin main
+            echo "📤 Pushed updated live_clean.m3u"
+          else
+            echo "ℹ️ No changes — skipping commit."
+          fi
