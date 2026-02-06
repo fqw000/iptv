@@ -16,6 +16,8 @@ OUTPUT_FILE = "live_clean.m3u"
 TIMEOUT = 5
 MAX_WORKERS = 15
 FINAL_PER_CHANNEL = 1
+BARK_DEVICE_KEY = "X7a24UtJyBYFHt5Fma7jpP" 
+BARK_TITLE = "github_actions"
 
 # 分组规则（顺序敏感，先匹配优先）
 GROUP_RULES = [
@@ -167,6 +169,24 @@ def parse_m3u(content: str):
         i += 1
     return channels
 
+def send_bark_notification(title: str, body: str, device_key: str, is_archive: bool = True):
+    """发送 Bark 通知，自动处理 URL 编码"""
+    import urllib.parse
+    try:
+        encoded_title = urllib.parse.quote(title, safe='')
+        encoded_body = urllib.parse.quote(body, safe='')
+        archive_param = "&isArchive=1" if is_archive else ""
+        url = f"https://api.day.app/{device_key}/{encoded_title}/{encoded_body}?group=iptv{archive_param}"
+        
+        resp = requests.get(url, timeout=10)
+        if resp.status_code == 200:
+            logging.info("✅ Bark 通知发送成功")
+        else:
+            logging.warning(f"⚠️ Bark 通知失败 (HTTP {resp.status_code})")
+    except Exception as e:
+        logging.error(f"❌ Bark 发送异常: {e}")
+        
+
 # ------------------ 主逻辑 ------------------
 
 def main():
@@ -278,6 +298,46 @@ def main():
             f.write(ch["url"] + '\n')
 
     logger.info(f"🎉 输出完成: {OUTPUT_FILE}")
+
+    # 10. 检测报告及消息推送
+    # ====== 生成检测报告 ======
+    report_lines = [
+        "✅ IPTV 源清洗完成",
+        f"原始频道数: {len(grouped)}",
+        f"唯一主机数: {len(host_to_urls)}",
+        f"存活主机数: {alive_hosts}",
+        f"最终频道数: {len(final_channels)}",
+        "",
+        "📊 分组统计:"
+    ]
+
+    # 统计各 group 频道数
+    group_count = defaultdict(int)
+    for ch in final_channels:
+        group = guess_group(ch["original_name"])
+        group_count[group] += 1
+
+    for group, count in sorted(group_count.items()):
+        report_lines.append(f"  • {group}: {count} 个")
+
+    report_text = "\n".join(report_lines)
+
+    # 保存 report.md（供调试或 artifact 使用）
+    report_path = os.path.join(SCRIPT_DIR, "report.md")
+    with open(report_path, "w", encoding="utf-8") as f:
+        f.write("```\n" + report_text + "\n```\n")
+
+    # === 新增：发送 Bark 通知 ===
+    bark_key = os.getenv("BARK_DEVICE_KEY") or BARK_DEVICE_KEY
+    if bark_key and bark_key != "X7a24UtJyBYFHt5Fma7jpP":  # 避免默认值误发
+        send_bark_notification(
+            title="IPTV 源更新完成",
+            body=report_text,
+            device_key=bark_key,
+            is_archive=True
+        )
+    else:
+        logging.info("ℹ️ 未配置 BARK_DEVICE_KEY，跳过通知")
 
 if __name__ == "__main__":
     main()
