@@ -114,7 +114,12 @@ def guess_group(t):
     for pat, grp in GROUP_RULES:
         if re.search(pat, t, re.IGNORECASE): return grp
     return "📺 其他频道"
-def extract_logo(c): return f"{LOGO_BASE}{re.sub(r'[^\w]', '', c).lower()}.png"
+def extract_logo(c):
+"""生成频道Logo URL（安全处理特殊字符）"""
+# 先清理频道名：移除非字母数字字符 → 转小写
+clean_name = re.sub(r'[^\w]', '', c).lower()
+return f"{LOGO_BASE}{clean_name}.png"
+        
 def is_valid_hls_content(txt): 
     txt = txt.strip()
     return txt.startswith("#EXTM3U") and any(k in txt for k in ["#EXTINF", "#EXT-X-STREAM-INF"])
