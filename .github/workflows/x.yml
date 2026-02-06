@@ -8,7 +8,7 @@ on:
 jobs:
   clean-and-test:
     runs-on: ubuntu-latest
-    timeout-minutes: 45           # 防超时
+    timeout-minutes: 60           # 增加到 60 分钟，测速并发多时更安全
 
     steps:
       - name: Checkout repository
@@ -17,36 +17,50 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
-          python-version: '3.11'      # 稳定版，兼容性好
+          python-version: '3.11'      # 保持 3.11，兼容性好
 
-      - name: Install dependencies
+      - name: Install system dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg curl netcat-openbsd  # 确保 curl 和 nc 可用（端口检查用）
+
+      - name: Install Python dependencies
         run: |
           python -m pip install --upgrade pip
           pip install requests pandas numpy
 
-      - name: Install ffmpeg
-        run: sudo apt-get update && sudo apt-get install -y ffmpeg
-
       - name: Run cleaner script
         env:
           BARK_DEVICE_KEY: ${{ secrets.BARK_DEVICE_KEY }}
+        run: python iptv_cleaner.py
+        continue-on-error: false   # 如果失败不要继续后续步骤
+
+      - name: Show final file stats (for debug)
+        if: always()
         run: |
-          cd clean_iptv
-          python xclean_iptv.py
+          echo "final_live.m3u 行数:"
+          wc -l final_live.m3u || echo "文件不存在"
+          echo "host_quality.csv 前几行:"
+          head -n 10 host_quality.csv || echo "无质量报告"
 
       - name: Commit updated files
+        if: success() || failure()  # 即使失败也尝试 commit 质量报告
         run: |
           git config --global user.name "GitHub Actions"
           git config --global user.email "actions@github.com"
-          git add clean_iptv/final_live.m3u clean_iptv/host_quality.csv || true
-          git commit -m "Update: cleaned IPTV list & quality report" || echo "No changes"
-          git push || echo "Push skipped"
+          git add final_live.m3u host_quality.csv parsed_channels.csv || true
+          git commit -m "Update: cleaned IPTV list & quality report ($(date +'%Y-%m-%d %H:%M'))" || echo "No changes to commit"
+          git push || echo "Push skipped (可能无变更或权限问题)"
 
-      - name: Upload artifact (for manual download)
+      - name: Upload artifacts (方便手动下载调试)
+        if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: iptv-cleaned-files
+          name: iptv-cleaned-results-${{ github.run_number }}
           path: |
             final_live.m3u
             host_quality.csv
+            parsed_channels.csv
+            grouped_channels.csv
+            filtered_channels.csv
           retention-days: 7
