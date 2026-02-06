@@ -38,7 +38,7 @@ jobs:
         run: |
           git config --global user.name "GitHub Actions"
           git config --global user.email "actions@github.com"
-          git add final_live.m3u host_quality.csv || true
+          git add clean_iptv/final_live.m3u clean_iptv/host_quality.csv || true
           git commit -m "Update: cleaned IPTV list & quality report" || echo "No changes"
           git push || echo "Push skipped"
 
