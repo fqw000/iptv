@@ -25,7 +25,9 @@ jobs:
           pip install requests
 
       - name: 🧹 Run IPTV cleaner script
-        run: python ./clean_iptv/clean_iptv.py
+        run: 
+          cd clean_iptv
+          python ./clean_iptv/clean_iptv.py
 
       - name: 📤 Commit and push if changed
         run: |
