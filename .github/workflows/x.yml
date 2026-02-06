@@ -1,42 +1,52 @@
-name: X IPTV Cleaner Workflow
+name: IPTV Source Cleaner & Tester
 
 on:
   schedule:
-    - cron: '0 0 * * *'  # Every day at midnight UTC
-  workflow_dispatch:  # Manual trigger
+    - cron: '30 2 * * *'          # 每天 UTC 2:30 运行（北京时间 10:30）
+  workflow_dispatch:
 
 jobs:
-  clean-iptv:
+  clean-and-test:
     runs-on: ubuntu-latest
+    timeout-minutes: 45           # 防超时
 
     steps:
-    - name: Checkout repository
-      uses: actions/checkout@v4
+      - name: Checkout repository
+        uses: actions/checkout@v4
 
-    - name: Set up Python
-      uses: actions/setup-python@v5
-      with:
-        python-version: '3.12'
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'      # 稳定版，兼容性好
 
-    - name: Install dependencies
-      run: |
-        python -m pip install --upgrade pip
-        pip install requests pandas
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install requests pandas numpy
 
-    - name: Install ffmpeg for testing
-      run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - name: Install ffmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
 
-    - name: Run IPTV cleaner script
-      env:
-        BARK_DEVICE_KEY: ${{ secrets.BARK_DEVICE_KEY }}
-      run: |
-        cd clean_iptv
-        python xclean_iptv.py 
+      - name: Run cleaner script
+        env:
+          BARK_DEVICE_KEY: ${{ secrets.BARK_DEVICE_KEY }}
+        run: |
+          cd clean_iptv
+          python iptv_cleaner.py
 
-    - name: Commit and push changes if any
-      run: |
-        git config --global user.name 'GitHub Actions'
-        git config --global user.email 'actions@github.com'
-        git add final.m3u
-        git commit -m "Update cleaned IPTV list" || echo "No changes to commit"
-        git push
+      - name: Commit updated files
+        run: |
+          git config --global user.name "GitHub Actions"
+          git config --global user.email "actions@github.com"
+          git add final_live.m3u host_quality.csv || true
+          git commit -m "Update: cleaned IPTV list & quality report" || echo "No changes"
+          git push || echo "Push skipped"
+
+      - name: Upload artifact (for manual download)
+        uses: actions/upload-artifact@v4
+        with:
+          name: iptv-cleaned-files
+          path: |
+            final_live.m3u
+            host_quality.csv
+          retention-days: 7
