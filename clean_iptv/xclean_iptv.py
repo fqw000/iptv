@@ -7,6 +7,7 @@ import subprocess
 import time
 import random
 import concurrent.futures
+import numpy as np
 
 # ------------------ 配置区 ------------------
 MAX_WORKERS = 12          # 并行线程数，根据 Actions runner 调整（ubuntu-latest 建议 8-16）
@@ -16,6 +17,9 @@ FFPROBE_TIMEOUT = 6       # ffprobe 总超时秒
 MAX_RETRIES = 1           # 每个测速尝试重试次数
 
 BARK_TITLE = "IPTV 更新报告"
+DEFAULT_HEADERS = {
+    'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36'
+}
 
 
 # ------------------ 工具函数 ------------------
@@ -51,7 +55,7 @@ def download_and_merge(urls, output_file='merged.m3u'):
         outfile.write('#EXTM3U\n')
         for url in urls:
             try:
-                resp = requests.get(url, timeout=15)
+                resp = requests.get(url, timeout=15, headers=DEFAULT_HEADERS)
                 resp.raise_for_status()
                 content = resp.text
                 lines = content.splitlines()
@@ -165,10 +169,9 @@ def extract_hosts(df):
 
 
 def is_valid_hls_content(content):
-    """检查是否包含 HLS 关键标识"""
-    has_extm3u = bool(re.search(r'^#EXTM3U', content, re.MULTILINE | re.IGNORECASE))
-    has_stream_or_inf = bool(re.search(r'#EXT-X-STREAM-INF|#EXTINF', content, re.IGNORECASE))
-    return has_extm3u and has_stream_or_inf
+    """检查是否包含 HLS 关键标识，放宽条件"""
+    has_extm3u = bool(re.search(r'#EXTM3U', content, re.I))
+    return has_extm3u  # 临时放宽，只检查 #EXTM3U
 
 
 def test_single_host(host, host_urls):
@@ -180,13 +183,17 @@ def test_single_host(host, host_urls):
                 start = time.time()
                 
                 # 1. HEAD 预检
-                head = requests.head(url, timeout=REQUEST_TIMEOUT, allow_redirects=True)
+                head = requests.head(url, timeout=REQUEST_TIMEOUT, allow_redirects=True, headers=DEFAULT_HEADERS)
                 if head.status_code not in (200, 206):
                     break
                 
                 # 2. 取少量内容检查 HLS 标识
-                resp = requests.get(url, timeout=REQUEST_TIMEOUT, stream=True)
-                chunk = ''.join([line.decode('utf-8', errors='ignore') for line in resp.iter_lines(max_length=2048)])
+                resp = requests.get(url, timeout=REQUEST_TIMEOUT, stream=True, headers=DEFAULT_HEADERS)
+                chunk = ''
+                for line in resp.iter_lines(decode_unicode=True):
+                    chunk += line + '\n'
+                    if len(chunk) > 4096:  # 加大缓冲，避免小文件读不全
+                        break
                 if not is_valid_hls_content(chunk):
                     break
                 
@@ -203,7 +210,8 @@ def test_single_host(host, host_urls):
                     latencies.append(latency)
                     break
                 
-            except Exception:
+            except Exception as e:
+                print(f"测试 {url} 异常 (尝试 {attempt}): {e}")
                 if attempt == MAX_RETRIES:
                     pass
                 time.sleep(0.5)
@@ -236,7 +244,6 @@ def test_hosts(df, unique_hosts):
     # 动态分类
     valid_lats = [q['latency'] for q in host_quality.values() if q['valid'] and q['latency'] < 30]
     if valid_lats:
-        import numpy as np
         p25, p75 = np.percentile(valid_lats, [25, 75])
         def classify(lat):
             if lat <= p25: return 'good'
@@ -292,7 +299,8 @@ def send_bark_notification(df):
     total = len(df)
     live = total  # 已过滤
     groups = df['new_group'].value_counts().to_dict()
-    msg = f"存活源: {live}\n总频道数: {df['clean_name'].nunique()}\n分组统计: {groups}"
+    clean_name_count = df['clean_name'].nunique() if 'clean_name' in df.columns and not df.empty else 0
+    msg = f"存活源: {live}\n总频道数: {clean_name_count}\n分组统计: {groups}"
     msg_enc = quote(msg)
     title_enc = quote(BARK_TITLE)
     
