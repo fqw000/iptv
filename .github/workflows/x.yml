@@ -32,7 +32,7 @@ jobs:
           BARK_DEVICE_KEY: ${{ secrets.BARK_DEVICE_KEY }}
         run: |
           cd clean_iptv
-          python iptv_cleaner.py
+          python xclean_iptv.py
 
       - name: Commit updated files
         run: |
