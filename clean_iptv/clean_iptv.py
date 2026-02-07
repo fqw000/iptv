@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-IPTV直播源清洗脚本（终极排查版 v3）
-✅ 两阶段回退测速 | ✅ 完整测速链接输出 | ✅ 高效可靠
+IPTV直播源清洗脚本（终极排查版 v4）
+✅ 两阶段主机测速 | ✅ 频道级回退验证 | ✅ 完整URL输出 | ✅ 最小化测速请求
 """
 
 import os
@@ -397,20 +397,22 @@ def fetch_and_merge_m3u_sources(urls):
             merged.extend(future.result())
     return "\n".join(merged)
 
-def save_host_ranking(host_quality, host_to_urls, filepath="debug_5_host_ranking.md"):
+def save_host_ranking(host_quality, filepath="debug_5_host_ranking.md"):
     """按延迟升序保存主机测速排名（输出完整URL）"""
     ranking = []
     for host, result in host_quality.items():
         if not result.get("alive"):
             continue
-        rep_url = host_to_urls.get(host, [""])[0]
+        rep_url = result.get("representative_url", "")
         latency_ms = int(result["latency"] * 1000)
         stream_type = result.get("type", "unknown")
+        trials = result.get("trials", 1)
         ranking.append({
             "host": host,
             "url": rep_url,
             "latency_ms": latency_ms,
-            "type": stream_type
+            "type": stream_type,
+            "trials": trials
         })
     
     ranking.sort(key=lambda x: x["latency_ms"])
@@ -418,14 +420,14 @@ def save_host_ranking(host_quality, host_to_urls, filepath="debug_5_host_ranking
     lines = [
         "# 🚀 主机测速排名（按延迟升序）",
         "",
-        "| 主机 | 延迟(ms) | 类型 | 测速链接（完整）|",
-        "|------|----------|------|------------------|"
+        "| 主机 | 延迟(ms) | 类型 | 尝试次数 | 测速链接（完整）|",
+        "|------|----------|------|----------|------------------|"
     ]
     for item in ranking:
         # 完整 URL，用代码块包裹避免换行混乱
         url_display = f"`{item['url']}`"
         lines.append(
-            f"| `{item['host']}` | **{item['latency_ms']}** | `{item['type']}` | {url_display} |"
+            f"| `{item['host']}` | **{item['latency_ms']}** | `{item['type']}` | {item['trials']} | {url_display} |"
         )
     
     try:
@@ -462,6 +464,23 @@ def send_bark_notification(title, stats, key):
         logging.info("✅ Bark通知发送成功" if resp.status_code == 200 else f"⚠️ Bark失败 (HTTP {resp.status_code})")
     except Exception as e:
         logging.error(f"❌ Bark异常: {e}")
+
+# ================== 辅助函数：主机重试逻辑 ==================
+def test_host_fallback_sequential(candidates):
+    """
+    对一个主机的候选URL列表串行测速，返回：
+    (是否成功, 最后一次结果, 尝试次数)
+    """
+    for i, url in enumerate(candidates):
+        res = is_valid_hls_stream(url)
+        if res["alive"]:
+            return True, {"latency": res["latency"], "type": res["type"], "url": url}, i + 1
+    # 全部失败，返回最后一次结果
+    last_res = is_valid_hls_stream(candidates[-1]) if candidates else None
+    if last_res:
+        return False, {"latency": last_res["latency"], "type": last_res["type"], "url": candidates[-1]}, len(candidates)
+    else:
+        return False, None, len(candidates)
 
 # ================== 主流程 ==================
 def main():
@@ -532,26 +551,113 @@ def main():
     logger.info(f"🌐 唯一主机数: {len(host_to_urls)}")
     save_debug(dict(host_to_urls), DEBUG_FILES[2], "Host映射数据")
     
-    # --- Host测速（第一阶段：预筛）---
-    rep_urls = [([u for u in urls if u.endswith(('.m3u8', '.m3u'))] or urls)[0] for urls in host_to_urls.values()]
-    logger.info(f"⚡ 主机级预筛测速中... (共 {len(rep_urls)} 个主机)")
-    
-    host_quality, alive = {}, 0
+    # --- Host测速（两阶段：初筛 + 失败回查）---
+    logger.info(f"⚡ 主机级两阶段测速中... (共 {len(host_to_urls)} 个主机)")
+
+    def get_representative_url(url_list):
+        """优先返回 .m3u8，否则返回第一个"""
+        for u in url_list:
+            if u.endswith(('.m3u8', '.m3u')):
+                return u
+        return url_list[0] if url_list else None
+
+    # 准备主机数据（去重）
+    host_data = {}
+    for host, urls in host_to_urls.items():
+        unique_urls = list(dict.fromkeys(urls))  # 保留顺序去重
+        rep_url = get_representative_url(unique_urls)
+        host_data[host] = {
+            "all_urls": unique_urls,
+            "rep_url": rep_url
+        }
+
+    host_quality = {}
+
+    # === 第一阶段：初筛（每个主机测1个URL）===
+    initial_results = {}
     with ThreadPoolExecutor(max_workers=MAX_WORKERS) as executor:
-        futures = {executor.submit(is_valid_hls_stream, url): url_to_host[url] for url in rep_urls}
-        for future in as_completed(futures):
-            host = futures[future]
-            res = future.result()
-            host_quality[host] = res
-            if res["alive"]:
-                alive += 1
-    
-    save_debug(host_quality, DEBUG_FILES[3], "Host测速结果")
-    survival_rate = alive / len(rep_urls) * 100 if rep_urls else 0
-    logger.info(f"✅ 存活主机: {alive}/{len(rep_urls)} ({survival_rate:.1f}%)")
-    
+        future_to_host = {
+            executor.submit(is_valid_hls_stream, data["rep_url"]): host
+            for host, data in host_data.items() if data["rep_url"]
+        }
+        
+        for future in as_completed(future_to_host):
+            host = future_to_host[future]
+            result = future.result()
+            initial_results[host] = result
+            if result["alive"]:
+                # 初筛成功，直接记录
+                host_quality[host] = {
+                    "alive": True,
+                    "latency": result["latency"],
+                    "type": result["type"],
+                    "representative_url": host_data[host]["rep_url"],
+                    "trials": 1
+                }
+
+    # === 第二阶段：对初筛失败的主机进行重试 ===
+    hosts_to_retry = []
+    for host, data in host_data.items():
+        if host not in host_quality:  # 初筛失败或无 rep_url
+            # 收集未测过的候选 URL（最多3个，排除 rep_url）
+            candidates = []
+            for u in data["all_urls"]:
+                if u != data["rep_url"] and u not in candidates:
+                    candidates.append(u)
+                    if len(candidates) >= 3:
+                        break
+            if candidates:
+                hosts_to_retry.append((host, candidates))
+            else:
+                # 无其他 URL 可测，直接标记死亡
+                host_quality[host] = {
+                    "alive": False,
+                    "latency": 999,
+                    "type": "no_fallback",
+                    "representative_url": data["rep_url"],
+                    "trials": 1
+                }
+
+    logger.info(f"🔄 初筛失败主机数: {len(hosts_to_retry)}，开始二次测速...")
+
+    # 二次测速
+    if hosts_to_retry:
+        with ThreadPoolExecutor(max_workers=MAX_WORKERS) as executor:
+            future_to_retry = {}
+            for host, candidates in hosts_to_retry:
+                future = executor.submit(test_host_fallback_sequential, candidates)
+                future_to_retry[future] = host
+            
+            for future in as_completed(future_to_retry):
+                host = future_to_retry[future]
+                success, final_result, trials = future.result()
+                rep_url = host_data[host]["rep_url"]
+                if success:
+                    host_quality[host] = {
+                        "alive": True,
+                        "latency": final_result["latency"],
+                        "type": final_result["type"],
+                        "representative_url": final_result["url"],  # 使用成功的那个 URL
+                        "trials": 1 + trials  # 初筛1次 + 重试trials次
+                    }
+                else:
+                    # 全部失败
+                    host_quality[host] = {
+                        "alive": False,
+                        "latency": final_result["latency"] if final_result else 999,
+                        "type": final_result["type"] if final_result else "all_failed",
+                        "representative_url": rep_url,
+                        "trials": 1 + len(candidates)
+                    }
+
+    # 统计
+    alive = sum(1 for r in host_quality.values() if r["alive"])
+    survival_rate = alive / len(host_to_urls) * 100 if host_to_urls else 0
+    logger.info(f"✅ 存活主机: {alive}/{len(host_to_urls)} ({survival_rate:.1f}%)")
+    save_debug(host_quality, DEBUG_FILES[3], "Host测速结果（两阶段）")
+
     # --- 保存测速排名（完整URL）---
-    save_host_ranking(host_quality, host_to_urls, DEBUG_FILES[4])
+    save_host_ranking(host_quality, DEBUG_FILES[4])
     
     # --- 构建频道候选池（按延迟排序）---
     channel_to_candidates = {}
@@ -572,7 +678,7 @@ def main():
             candidates.sort(key=lambda x: x["latency"])
             channel_to_candidates[clean_name] = candidates
     
-    # --- 第二阶段：频道级回退测速 ---
+    # --- 第三阶段：频道级回退测速 ---
     logger.info(f"🔍 开始频道级精细测速（最多测试 {sum(len(c) for c in channel_to_candidates.values())} 个URL）...")
     final_channels = []
     
