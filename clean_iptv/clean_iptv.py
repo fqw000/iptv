@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-IPTV直播源清洗脚本（终极排查版 v2）
-✅ 频道名智能清洗（别名字典+正则） | ✅ 测速排名输出 | ✅ 远程/本地源兼容
+IPTV直播源清洗脚本（终极排查版 v3）
+✅ 两阶段回退测速 | ✅ 完整测速链接输出 | ✅ 高效可靠
 """
 
 import os
@@ -25,7 +25,7 @@ DEBUG_FILES = [
     "debug_2_grouped_channels.json",
     "debug_3_host_mapping.json",
     "debug_4_host_quality.json",
-    "debug_5_host_ranking.md"  # 新增测速排名
+    "debug_5_host_ranking.md"  # 新增测速排名（含完整URL）
 ]
 
 TIMEOUT = 8
@@ -43,7 +43,7 @@ GROUP_RULES = [
     (r'(教育|课堂|空中|大学|学习|国学|书画|考试)', "🎓 教育频道"),
 ]
 
-# ================== 频道别名字典（来自社区实践）==================
+# ================== 频道别名字典 ===================
 CHANNEL_ALIAS_MAP = {
     # 央视
     "CCTV1综合": "CCTV1",
@@ -224,6 +224,7 @@ def is_valid_hls_content(txt):
     return txt.startswith("#EXTM3U") and any(k in txt for k in ["#EXTINF", "#EXT-X-STREAM-INF"])
 
 def is_valid_hls_stream(url, timeout=TIMEOUT):
+    """用于主机级测速：返回详细信息"""
     headers = {"User-Agent": "Mozilla/5.0", "Accept": "*/*"}
     start = time.time()
     try:
@@ -253,6 +254,23 @@ def is_valid_hls_stream(url, timeout=TIMEOUT):
         return {"alive": True, "latency": latency, "type": stream_type}
     except Exception as e:
         return {"alive": False, "latency": time.time()-start, "type": "error", "error": str(e)}
+
+def test_single_stream(url, timeout=TIMEOUT):
+    """轻量级测速：仅验证 HLS 可用性（用于频道级回退）"""
+    headers = {"User-Agent": "Mozilla/5.0", "Accept": "*/*"}
+    try:
+        r = requests.get(url, timeout=timeout, headers=headers, stream=True)
+        if r.status_code != 200:
+            return False
+        content = b""
+        for chunk in r.iter_content(512):
+            content += chunk
+            if len(content) > 2048:
+                break
+        text = content.decode('utf-8', errors='ignore')
+        return is_valid_hls_content(text)
+    except:
+        return False
 
 def parse_m3u(content):
     chs, lines = [], [l.strip() for l in content.splitlines() if l.strip()]
@@ -380,7 +398,7 @@ def fetch_and_merge_m3u_sources(urls):
     return "\n".join(merged)
 
 def save_host_ranking(host_quality, host_to_urls, filepath="debug_5_host_ranking.md"):
-    """按延迟升序保存主机测速排名"""
+    """按延迟升序保存主机测速排名（输出完整URL）"""
     ranking = []
     for host, result in host_quality.items():
         if not result.get("alive"):
@@ -400,19 +418,20 @@ def save_host_ranking(host_quality, host_to_urls, filepath="debug_5_host_ranking
     lines = [
         "# 🚀 主机测速排名（按延迟升序）",
         "",
-        "| 主机 | 测速链接 | 延迟(ms) | 类型 |",
-        "|------|----------|----------|------|"
+        "| 主机 | 延迟(ms) | 类型 | 测速链接（完整）|",
+        "|------|----------|------|------------------|"
     ]
     for item in ranking:
-        url_display = item["url"][:60] + "..." if len(item["url"]) > 60 else item["url"]
+        # 完整 URL，用代码块包裹避免换行混乱
+        url_display = f"`{item['url']}`"
         lines.append(
-            f"| `{item['host']}` | {url_display} | **{item['latency_ms']}** | `{item['type']}` |"
+            f"| `{item['host']}` | **{item['latency_ms']}** | `{item['type']}` | {url_display} |"
         )
     
     try:
         with open(filepath, "w", encoding="utf-8") as f:
             f.write("\n".join(lines))
-        verify_and_log(filepath, "[中间] 主机测速排名")
+        verify_and_log(filepath, "[中间] 主机测速排名（含完整URL）")
     except Exception as e:
         logging.error(f"⚠️ 保存测速排名失败: {e}")
 
@@ -423,14 +442,14 @@ def send_bark_notification(title, stats, key):
         group_lines.append(f"• ...（共{len(stats['groups'])}组）")
     
     body = (
-        f"⌚️ {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}\n"
-        f"━━━━━━━━━━━━━━━━\n"
-        f"📊 核心数据\n"
+        "✅ IPTV源清洗完成\n"
+        "━━━━━━━━━━━━━━━━\n"
+        "📊 核心数据\n"
         f"原始频道: {stats['raw_channels']}\n"
         f"唯一主机: {stats['unique_hosts']}\n"
         f"✅ 存活主机: {stats['alive_hosts']} ({stats['survival_rate']:.1f}%)\n"
         f"📺 最终频道: {stats['final_channels']}\n"
-        f"\n📺 保留频道分组\n" +
+        "\n📺 保留频道分组\n" +
         "\n".join(group_lines) +
         "\n\n💡 完整报告: report.md"
     )
@@ -513,9 +532,9 @@ def main():
     logger.info(f"🌐 唯一主机数: {len(host_to_urls)}")
     save_debug(dict(host_to_urls), DEBUG_FILES[2], "Host映射数据")
     
-    # --- Host测速 ---
+    # --- Host测速（第一阶段：预筛）---
     rep_urls = [([u for u in urls if u.endswith(('.m3u8', '.m3u'))] or urls)[0] for urls in host_to_urls.values()]
-    logger.info(f"⚡ HLS测速中... (共 {len(rep_urls)} 个主机)")
+    logger.info(f"⚡ 主机级预筛测速中... (共 {len(rep_urls)} 个主机)")
     
     host_quality, alive = {}, 0
     with ThreadPoolExecutor(max_workers=MAX_WORKERS) as executor:
@@ -531,24 +550,51 @@ def main():
     survival_rate = alive / len(rep_urls) * 100 if rep_urls else 0
     logger.info(f"✅ 存活主机: {alive}/{len(rep_urls)} ({survival_rate:.1f}%)")
     
-    # --- 新增：保存测速排名 ---
+    # --- 保存测速排名（完整URL）---
     save_host_ranking(host_quality, host_to_urls, DEBUG_FILES[4])
     
-    # --- 频道优选 ---
+    # --- 构建频道候选池（按延迟排序）---
+    channel_to_candidates = {}
+    for clean_name, items in grouped.items():
+        candidates = []
+        for item in items:
+            url = item["url"]
+            host = url_to_host.get(url)
+            if host and host_quality.get(host, {}).get("alive"):
+                latency = host_quality[host]["latency"]
+                candidates.append({
+                    "url": url,
+                    "latency": latency,
+                    "original_name": item["original_name"]
+                })
+        if candidates:
+            # 按延迟升序（快的优先）
+            candidates.sort(key=lambda x: x["latency"])
+            channel_to_candidates[clean_name] = candidates
+    
+    # --- 第二阶段：频道级回退测速 ---
+    logger.info(f"🔍 开始频道级精细测速（最多测试 {sum(len(c) for c in channel_to_candidates.values())} 个URL）...")
     final_channels = []
-    for ch, items in grouped.items():
-        valid = [
-            (host_quality[h]["latency"], i)
-            for i in items
-            if (h := url_to_host.get(i["url"])) and host_quality.get(h, {}).get("alive")
-        ]
-        if valid:
-            valid.sort(key=lambda x: x[0])
-            final_channels.append({
-                "channel": ch,
-                "original_name": valid[0][1]["original_name"],
-                "url": valid[0][1]["url"]
-            })
+    
+    for clean_name, candidates in channel_to_candidates.items():
+        selected = None
+        for cand in candidates:
+            logger.debug(f"  → 测试 {clean_name}: {cand['url'][:60]}...")
+            if test_single_stream(cand["url"]):
+                selected = {
+                    "channel": clean_name,
+                    "original_name": cand["original_name"],
+                    "url": cand["url"]
+                }
+                break
+            else:
+                logger.debug(f"    ✖ 失败: {cand['url'][:60]}...")
+        
+        if selected:
+            final_channels.append(selected)
+        else:
+            logger.warning(f"⚠️  频道 '{clean_name}' 所有候选源均不可用，已跳过")
+    
     logger.info(f"🎯 最终保留频道: {len(final_channels)}")
     
     # --- 生成M3U ---
