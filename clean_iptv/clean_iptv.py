@@ -423,14 +423,14 @@ def send_bark_notification(title, stats, key):
         group_lines.append(f"• ...（共{len(stats['groups'])}组）")
     
     body = (
-        f"⌚️ {time.strftime('%Y-%m-%d %H:%M:%S')}\n"
-        "━━━━━━━━━━━━━━━━\n"
-        "📊 核心数据\n"
+        f"⌚️ {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}\n"
+        f"━━━━━━━━━━━━━━━━\n"
+        f"📊 核心数据\n"
         f"原始频道: {stats['raw_channels']}\n"
         f"唯一主机: {stats['unique_hosts']}\n"
         f"✅ 存活主机: {stats['alive_hosts']} ({stats['survival_rate']:.1f}%)\n"
         f"📺 最终频道: {stats['final_channels']}\n"
-        "\n📺 保留频道分组\n" +
+        f"\n📺 保留频道分组\n" +
         "\n".join(group_lines) +
         "\n\n💡 完整报告: report.md"
     )
