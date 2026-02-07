@@ -54,3 +54,11 @@ jobs:
           git commit -m "chore(iptv): auto-update clean playlist [$(date -u '+%Y-%m-%d %H:%M UTC')]"
           git push origin main
           echo "📤 Successfully pushed updated files"
+          
+      - name: 📦 上传Debug文件（调试专用）
+        uses: actions/upload-artifact@v4
+        if: always()  # 即使失败也上传
+        with:
+            name: iptv-debug-files
+            path: clean_iptv/debug_*
+            retention-days: 3  # 保留3天
