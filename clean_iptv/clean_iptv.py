@@ -429,7 +429,7 @@ def main():
     logger.info("="*70 + "\n")
     
     # 💡 排查问题时：注释掉下一行 → 所有 debug_* 文件将保留供分析
-    cleanup_debug_files()
+    # cleanup_debug_files()
 
 if __name__ == "__main__":
     try:
