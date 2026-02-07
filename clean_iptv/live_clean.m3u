@@ -4,7 +4,7 @@ http://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=c8dbe86d6f86eb1a21999ab47
 #EXTINF:-1 tvg-id="广州新闻" tvg-name="广州新闻" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/广州新闻.png" group-title="📺 其他频道",广州新闻
 http://tencentplay.gztv.com/live/xinwen.m3u8?txSecret=d2c2db0b598c02ec1b5623728434d367&txTime=18d57929bd3
 #EXTINF:-1 tvg-id="广东珠江" tvg-name="广东珠江" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/广东珠江.png" group-title="📺 卫视频道",广东珠江
-http://php.jdshipin.com/TVOD/iptv.php?id=gdzj
+http://cdn2.veryfast.filegear-sg.me/live/gdzj/stream.m3u8
 #EXTINF:-1 tvg-id="广州影视频道" tvg-name="广州影视频道" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/广州影视频道.png" group-title="📺 其他频道",广州影视频道
 http://tencentplay.gztv.com/live/yingshi.m3u8?txSecret=1bd3a1082ab5b89f48c1bff9a3760da4&txTime=18d57929bd4
 #EXTINF:-1 tvg-id="广州电视台法治频道" tvg-name="广州电视台法治频道" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/广州电视台法治频道.png" group-title="📺 其他频道",广州电视台法治频道
@@ -14,11 +14,11 @@ http://tencentplaygzrb01.gztv.com/live/nanguodushi.m3u8
 #EXTINF:-1 tvg-id="广州竞赛频道" tvg-name="广州竞赛频道" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/广州竞赛频道.png" group-title="📺 其他频道",广州竞赛频道
 http://tencentplaygzrb01.gztv.com/live/jingsai.m3u8
 #EXTINF:-1 tvg-id="广东体育" tvg-name="广东体育" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/广东体育.png" group-title="📺 卫视频道",广东体育
-http://74.91.26.218:82/live/gdty.m3u8
+http://php.jdshipin.com/TVOD/iptv.php?id=gdty
 #EXTINF:-1 tvg-id="广东民生" tvg-name="广东民生" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/广东民生.png" group-title="📺 卫视频道",广东民生
 http://tvtj1.jxwltx.com:8003/dfws.m3u8
 #EXTINF:-1 tvg-id="广东影视" tvg-name="广东影视" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/广东影视.png" group-title="📺 卫视频道",广东影视
-http://tvtj1.jxwltx.com:8003/live1762.m3u8
+http://120.238.85.131:9901/tsfile/live/1017_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-id="经济科教" tvg-name="经济科教" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/经济科教.png" group-title="📺 其他频道",经济科教
 http://tvtj1.jxwltx.com:8003/live3001.m3u8
 #EXTINF:-1 tvg-id="大湾区卫视" tvg-name="大湾区卫视" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/大湾区卫视.png" group-title="📺 卫视频道",大湾区卫视
@@ -35,10 +35,8 @@ http://bxtv.3a.ink/api.php?id=popc
 http://php.jdshipin.com/TVOD/iptv.php?id=j2
 #EXTINF:-1 tvg-id="明珠台" tvg-name="明珠台" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/明珠台.png" group-title="🇭🇰 港澳台频道",明珠台
 https://mytv.cdn.loc.cc/o12.php?id=mzt
-#EXTINF:-1 tvg-id="无线明珠" tvg-name="无线明珠" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/无线明珠.png" group-title="🇭🇰 港澳台频道",无线明珠
-http://free.cnlive.club/channel/n75ab7db0.m3u8
 #EXTINF:-1 tvg-id="娱乐新闻台" tvg-name="娱乐新闻台" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/娱乐新闻台.png" group-title="📺 其他频道",娱乐新闻台
-http://php.jdshipin.com/smt.php?id=Tvbentertainment
+http://php.jdshipin.com/TVOD/iptv.php?id=tvbylxw
 #EXTINF:-1 tvg-id="無線新聞台" tvg-name="無線新聞台" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/無線新聞台.png" group-title="📺 其他频道",無線新聞台
 https://stream1.freetv.fun/afb8519f6f276c74e63a0b8ee0454563e51a306ab426f5cff8d31283c9202743.ctv
 #EXTINF:-1 tvg-id="无线新闻台" tvg-name="无线新闻台" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/无线新闻台.png" group-title="📺 其他频道",无线新闻台
@@ -48,57 +46,51 @@ http://hls.168.us.kg/u/332/master.m3u8
 #EXTINF:-1 tvg-id="翡翠综合台(北美)" tvg-name="翡翠综合台(北美)" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/翡翠综合台北美.png" group-title="🇭🇰 港澳台频道",翡翠综合台(北美)
 http://php.jdshipin.com:8880/TVOD/iptv.php?id=j1
 #EXTINF:-1 tvg-id="TVB星河" tvg-name="TVB星河" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/tvb星河.png" group-title="🇭🇰 港澳台频道",TVB星河
-http://v2h.veryfast.filegear-sg.me/live/tvbxh/stream.m3u8
+http://php.jdshipin.com/TVOD/iptv.php?id=xinghe
 #EXTINF:-1 tvg-id="千禧经典台" tvg-name="千禧经典台" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/千禧经典台.png" group-title="📺 其他频道",千禧经典台
-http://php.jdshipin.com/smt.php?id=Tvbclassic
+http://php.jdshipin.com/TVOD/iptv.php?id=tvbc
 #EXTINF:-1 tvg-id="Animax" tvg-name="Animax" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/animax.png" group-title="📺 其他频道",Animax
 https://nl.utako.moe/Animax/index.m3u8
 #EXTINF:-1 tvg-id="美亚电影台" tvg-name="美亚电影台" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/美亚电影台.png" group-title="🎬 影视频道",美亚电影台
 http://php.jdshipin.com:8880/smt.php?id=meiyamovie_twn
-#EXTINF:-1 tvg-id="美亚电影粤" tvg-name="美亚电影粤" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/美亚电影粤.png" group-title="🎬 影视频道",美亚电影粤
-http://rihou.cc:555/tv/[Hv]美亚电影
-#EXTINF:-1 tvg-id="美亚电影国" tvg-name="美亚电影国" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/美亚电影国.png" group-title="🎬 影视频道",美亚电影国
-http://rihou.cc:555/tv/[Hv]美亚电影|
 #EXTINF:-1 tvg-id="OYTV" tvg-name="OYTV" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/oytv.png" group-title="📺 其他频道",OYTV
 http://php.jdshipin.com/TVOD/iptv.php?id=hoytv
 #EXTINF:-1 tvg-id="TVBPlus" tvg-name="TVBPlus" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/tvbplus.png" group-title="🇭🇰 港澳台频道",TVBPlus
-http://php.jdshipin.com/TVOD/iptv.php?id=tvbp
+http://74.91.26.218:82/live/j2.m3u8
 #EXTINF:-1 tvg-id="myTVSUPERFREE" tvg-name="myTVSUPERFREE" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/mytvsuperfree.png" group-title="📺 其他频道",myTVSUPERFREE
 http://bxtv.3a.ink/api.php?id=18
 #EXTINF:-1 tvg-id="MBC대전" tvg-name="MBC대전" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/mbc대전.png" group-title="📺 其他频道",MBC대전
 http://211.33.246.4:32954/cj_live/myStream.sdp/chunklist_w517347500.m3u8
 #EXTINF:-1 tvg-id="oy78" tvg-name="oy78" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/oy78.png" group-title="📺 其他频道",oy78
 http://hls.168.us.kg/u/78/master.m3u8
-#EXTINF:-1 tvg-id="Now剧集" tvg-name="Now剧集" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/now剧集.png" group-title="📺 其他频道",Now剧集
-http://rihou.cc:555/tv/[Hv]Now剧集
 #EXTINF:-1 tvg-id="RTK31" tvg-name="RTK31" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/rtk31.png" group-title="📺 其他频道",RTK31
-http://php.jdshipin.com/TVOD/iptv.php?id=rthk31
+http://cdn.163189.xyz/163189/rthk31
 #EXTINF:-1 tvg-id="RTK32" tvg-name="RTK32" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/rtk32.png" group-title="📺 其他频道",RTK32
-http://php.jdshipin.com/TVOD/iptv.php?id=rthk32
+http://cdn.163189.xyz/163189/rthk32
 #EXTINF:-1 tvg-id="RTK33" tvg-name="RTK33" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/rtk33.png" group-title="📺 其他频道",RTK33
-http://php.jdshipin.com/TVOD/iptv.php?id=rthk33
+http://cdn.163189.xyz/163189/rthk33
 #EXTINF:-1 tvg-id="中天新聞台" tvg-name="中天新聞台" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/中天新聞台.png" group-title="🇭🇰 港澳台频道",中天新聞台
 http://bxtv.3a.ink/api.php?id=ztxw
 #EXTINF:-1 tvg-id="千禧經典台" tvg-name="千禧經典台" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/千禧經典台.png" group-title="📺 其他频道",千禧經典台
 http://bxtv.3a.ink/api.php?id=qxjd
 #EXTINF:-1 tvg-id="8-度空间国" tvg-name="8-度空间国" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/8度空间国.png" group-title="📺 其他频道",8-度空间国
-https://cdn6.163189.xyz/163189/8tv
+http://cdn6.veryfast.filegear-sg.me/live/8tv/stream.m3u8
 #EXTINF:-1 tvg-id="新加坡中文" tvg-name="新加坡中文" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/新加坡中文.png" group-title="📺 其他频道",新加坡中文
 https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_4.m3u8
 #EXTINF:-1 tvg-id="凤凰香港" tvg-name="凤凰香港" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/凤凰香港.png" group-title="🇭🇰 港澳台频道",凤凰香港
-http://php.jdshipin.com/TVOD/iptv.php?id=fhhk
+http://cdn6.veryfast.filegear-sg.me/live/fhhk/stream.m3u8
 #EXTINF:-1 tvg-id="香港卫视" tvg-name="香港卫视" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/香港卫视.png" group-title="📺 卫视频道",香港卫视
 http://webcast.hkstv.tv/livestream/mutfysrq/playlist.m3u8
 #EXTINF:-1 tvg-id="TVBS亚洲" tvg-name="TVBS亚洲" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/tvbs亚洲.png" group-title="🇭🇰 港澳台频道",TVBS亚洲
-http://38.64.72.148:80/hls/modn/list/4005/chunklist1.m3u8
+http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8?zshijd
 #EXTINF:-1 tvg-id="无线新闻" tvg-name="无线新闻" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/无线新闻.png" group-title="📺 其他频道",无线新闻
 http://php.jdshipin.com/TVOD/iptv.php?id=wxxwt
 #EXTINF:-1 tvg-id="纬来体育" tvg-name="纬来体育" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/纬来体育.png" group-title="⚽ 体育频道",纬来体育
 https://stream1.freetv.fun/wei-lai-ti-yu-9.ctv
 #EXTINF:-1 tvg-id="CCTV1" tvg-name="CCTV1" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/cctv1.png" group-title="🇨🇳 央视频道",CCTV1
-http://38.75.136.137:98/gslb/dsdqpub/cctv1hd.m3u8?auth=testpub
+http://23.237.228.134/live5/CCTV1.m3u8
 #EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV2" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/cctv2.png" group-title="🇨🇳 央视频道",CCTV2
-http://23.237.228.134/live5/CCTV2.m3u8
+http://38.75.136.137:98/gslb/dsdqpub/cctv2hd.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="CCTV3" tvg-name="CCTV3" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/cctv3.png" group-title="🇨🇳 央视频道",CCTV3
 https://stream1.freetv.fun/cctv3-39.m3u8
 #EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV4" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/cctv4.png" group-title="🇨🇳 央视频道",CCTV4
@@ -130,11 +122,9 @@ http://69.30.246.194/live/cctv15.m3u8
 #EXTINF:-1 tvg-id="CCTV16" tvg-name="CCTV16" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/cctv16.png" group-title="🇨🇳 央视频道",CCTV16
 http://69.30.246.194/live/cctv16.m3u8
 #EXTINF:-1 tvg-id="CCTV17" tvg-name="CCTV17" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/cctv17.png" group-title="🇨🇳 央视频道",CCTV17
-http://38.75.136.137:98/gslb/jsbtv/cctv17hd.m3u8?tm=1760967397&key=d367ea1eef8815852b3fe27a6ccefb4c
+http://23.237.228.134/live3/CCTV17.m3u8
 #EXTINF:-1 tvg-id="CCTV4K" tvg-name="CCTV4K" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/cctv4k.png" group-title="🇨🇳 央视频道",CCTV4K
 http://198.204.240.250:82/live/cctv4k.m3u8?jsbt=1760148172&jsbk=8ce47519e62b009dfa80f8fbfb2dd932
-#EXTINF:-1 tvg-id="CCTV8K" tvg-name="CCTV8K" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/cctv8k.png" group-title="🇨🇳 央视频道",CCTV8K
-https://iptv.catvod.com/live.php?id=CCTV8K
 #EXTINF:-1 tvg-id="CETV1" tvg-name="CETV1" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/cetv1.png" group-title="📺 其他频道",CETV1
 https://iptv.catvod.com/live.php?id=CETV1
 #EXTINF:-1 tvg-id="CETV2" tvg-name="CETV2" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/cetv2.png" group-title="📺 其他频道",CETV2
@@ -150,23 +140,23 @@ http://69.30.246.194/live/dfws.m3u8
 #EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/江苏卫视.png" group-title="📺 卫视频道",江苏卫视
 http://69.30.246.194/live/jsws.m3u8
 #EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/山东卫视.png" group-title="📺 卫视频道",山东卫视
-http://61.136.172.236:9901/tsfile/live/0131_1.m3u8
+http://182.122.229.114:8888/hls/23/index.m3u8
 #EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/北京卫视.png" group-title="📺 卫视频道",北京卫视
-http://23.237.228.134/live3/beijing.m3u8
+https://iptv.catvod.com/live.php?id=%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%86
 #EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/安徽卫视.png" group-title="📺 卫视频道",安徽卫视
-http://58.57.40.22:9901/tsfile/live/1033_1.m3u8
+http://182.122.229.114:8888/hls/24/index.m3u8
 #EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/重庆卫视.png" group-title="📺 卫视频道",重庆卫视
 http://23.237.228.134/live6/chongqing.m3u8
 #EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/四川卫视.png" group-title="📺 卫视频道",四川卫视
-http://60.16.0.216:5757/hls/30/index.m3u8
+http://182.122.229.114:8888/hls/28/index.m3u8
 #EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/东南卫视.png" group-title="📺 卫视频道",东南卫视
-http://23.237.228.134/live8/gansu.m3u8
+https://iptv.catvod.com/live.php?id=%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86
 #EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/深圳卫视.png" group-title="📺 卫视频道",深圳卫视
-http://23.237.228.134/live6/shenzhen.m3u8
+http://38.64.72.148:80/hls/modn/list/4007/playlist.m3u8
 #EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/广东卫视.png" group-title="📺 卫视频道",广东卫视
 http://23.237.228.134/live6/guangdong.m3u8
 #EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/广西卫视.png" group-title="📺 卫视频道",广西卫视
-http://23.237.228.134/live6/guizhou.m3u8
+http://23.237.228.134/live6/guangxi.m3u8
 #EXTINF:-1 tvg-id="厦门卫视" tvg-name="厦门卫视" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/厦门卫视.png" group-title="📺 卫视频道",厦门卫视
 http://38.75.136.137:98/gslb/dsdqpub/xmws.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="甘肃卫视" tvg-name="甘肃卫视" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/甘肃卫视.png" group-title="📺 卫视频道",甘肃卫视
@@ -174,17 +164,17 @@ http://58.57.40.22:9901/tsfile/live/1056_1.m3u8
 #EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/贵州卫视.png" group-title="📺 卫视频道",贵州卫视
 http://23.237.228.134/live6/hainan.m3u8
 #EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/河北卫视.png" group-title="📺 卫视频道",河北卫视
-http://23.237.228.134/live8/hebei.m3u8
+https://iptv.catvod.com/live.php?id=%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86
 #EXTINF:-1 tvg-id="河南卫视" tvg-name="河南卫视" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/河南卫视.png" group-title="📺 卫视频道",河南卫视
 https://iptv.catvod.com/live.php?id=%E6%B2%B3%E5%8D%97%E5%8D%AB%E8%A7%86
 #EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/黑龙江卫视.png" group-title="📺 卫视频道",黑龙江卫视
-http://58.57.40.22:9901/tsfile/live/1040_1.m3u8
+http://182.122.229.114:8888/hls/29/index.m3u8
 #EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/湖北卫视.png" group-title="📺 卫视频道",湖北卫视
 http://23.237.228.134/live6/hubei.m3u8
 #EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/江西卫视.png" group-title="📺 卫视频道",江西卫视
-http://23.237.228.134/live8/jiangxi.m3u8
+https://iptv.catvod.com/live.php?id=%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86
 #EXTINF:-1 tvg-id="吉林卫视" tvg-name="吉林卫视" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/吉林卫视.png" group-title="📺 卫视频道",吉林卫视
-http://23.237.228.134/live8/jilin.m3u8
+https://iptv.catvod.com/live.php?id=%E5%90%89%E6%9E%97%E5%8D%AB%E8%A7%86
 #EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/内蒙古卫视.png" group-title="📺 卫视频道",内蒙古卫视
 http://60.16.0.216:5757/hls/41/index.m3u8
 #EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/辽宁卫视.png" group-title="📺 卫视频道",辽宁卫视
@@ -194,13 +184,13 @@ https://iptv.catvod.com/live.php?id=%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86
 #EXTINF:-1 tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/青海卫视.png" group-title="📺 卫视频道",青海卫视
 http://23.237.228.134/live8/qinghai.m3u8
 #EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/天津卫视.png" group-title="📺 卫视频道",天津卫视
-http://23.237.228.134/live8/tianjing.m3u8
+http://182.122.229.114:8888/hls/22/index.m3u8
 #EXTINF:-1 tvg-id="海南卫视" tvg-name="海南卫视" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/海南卫视.png" group-title="📺 卫视频道",海南卫视
 https://iptv.catvod.com/live.php?id=%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86
 #EXTINF:-1 tvg-id="新疆卫视" tvg-name="新疆卫视" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/新疆卫视.png" group-title="📺 卫视频道",新疆卫视
 http://219.146.95.58:59902/tsfile/live/0110_1.m3u8
 #EXTINF:-1 tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/云南卫视.png" group-title="📺 卫视频道",云南卫视
-http://23.237.228.134/live8/yunnan.m3u8
+http://182.122.229.114:8888/hls/30/index.m3u8
 #EXTINF:-1 tvg-id="西藏卫视" tvg-name="西藏卫视" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/西藏卫视.png" group-title="📺 卫视频道",西藏卫视
 http://120.76.248.139/live/bfgd/4200000121.m3u8
 #EXTINF:-1 tvg-id="海峡卫视" tvg-name="海峡卫视" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/海峡卫视.png" group-title="📺 卫视频道",海峡卫视
@@ -209,6 +199,8 @@ http://38.64.72.148:80/hls/modn/list/4009/chunklist0.m3u8
 https://iptv.catvod.com/live.php?id=%E5%85%B5%E5%9B%A2%E5%8D%AB%E8%A7%86
 #EXTINF:-1 tvg-id="安多卫视" tvg-name="安多卫视" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/安多卫视.png" group-title="📺 卫视频道",安多卫视
 https://liveout.xntv.tv/a65jur/96iln2.m3u8
+#EXTINF:-1 tvg-id="康巴卫视" tvg-name="康巴卫视" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/康巴卫视.png" group-title="📺 卫视频道",康巴卫视
+http://nn.7x9d.cn/mk.php?ip=183.224.122.114:8014&id=live4468
 #EXTINF:-1 tvg-id="农林卫视" tvg-name="农林卫视" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/农林卫视.png" group-title="📺 卫视频道",农林卫视
 http://8.138.7.223/【公众号：榴芒电视】/农林卫视.m3u8
 #EXTINF:-1 tvg-id="三沙卫视" tvg-name="三沙卫视" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/三沙卫视.png" group-title="📺 卫视频道",三沙卫视
@@ -217,79 +209,55 @@ http://38.75.136.137:98/gslb/dsdqpub/ssws.m3u8?auth=testpub
 http://120.76.248.139/live/bfgd/4200000117.m3u8
 #EXTINF:-1 tvg-id="山东齐鲁卫视" tvg-name="山东齐鲁卫视" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/山东齐鲁卫视.png" group-title="📺 卫视频道",山东齐鲁卫视
 http://1.94.31.214/php/sdtv.php?id=sdql
-#EXTINF:-1 tvg-id="CCTV-01咪咕" tvg-name="CCTV-01咪咕" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/cctv01咪咕.png" group-title="🇨🇳 央视频道",CCTV-01咪咕
-http://rihou.cc:555/tv/[mg]CCTV-01
-#EXTINF:-1 tvg-id="CCTV-02咪咕" tvg-name="CCTV-02咪咕" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/cctv02咪咕.png" group-title="🇨🇳 央视频道",CCTV-02咪咕
-http://rihou.cc:555/tv/[mg]CCTV-02
-#EXTINF:-1 tvg-id="CCTV-03咪咕" tvg-name="CCTV-03咪咕" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/cctv03咪咕.png" group-title="🇨🇳 央视频道",CCTV-03咪咕
-http://rihou.cc:555/tv/[mg]CCTV-03
-#EXTINF:-1 tvg-id="CCTV-04咪咕" tvg-name="CCTV-04咪咕" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/cctv04咪咕.png" group-title="🇨🇳 央视频道",CCTV-04咪咕
-http://rihou.cc:555/tv/[mg]CCTV-04
-#EXTINF:-1 tvg-id="CCTV-05咪咕" tvg-name="CCTV-05咪咕" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/cctv05咪咕.png" group-title="🇨🇳 央视频道",CCTV-05咪咕
-http://rihou.cc:555/tv/[mg]CCTV-05
-#EXTINF:-1 tvg-id="CCTV-06咪咕" tvg-name="CCTV-06咪咕" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/cctv06咪咕.png" group-title="🇨🇳 央视频道",CCTV-06咪咕
-http://rihou.cc:555/tv/[mg]CCTV-06
-#EXTINF:-1 tvg-id="CCTV-07咪咕" tvg-name="CCTV-07咪咕" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/cctv07咪咕.png" group-title="🇨🇳 央视频道",CCTV-07咪咕
-http://rihou.cc:555/tv/[mg]CCTV-07
-#EXTINF:-1 tvg-id="CCTV-08咪咕" tvg-name="CCTV-08咪咕" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/cctv08咪咕.png" group-title="🇨🇳 央视频道",CCTV-08咪咕
-http://rihou.cc:555/tv/[mg]CCTV-08
-#EXTINF:-1 tvg-id="CCTV-09咪咕" tvg-name="CCTV-09咪咕" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/cctv09咪咕.png" group-title="🇨🇳 央视频道",CCTV-09咪咕
-http://rihou.cc:555/tv/[mg]CCTV-09
-#EXTINF:-1 tvg-id="CCTV-10咪咕" tvg-name="CCTV-10咪咕" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/cctv10咪咕.png" group-title="🇨🇳 央视频道",CCTV-10咪咕
-http://rihou.cc:555/tv/[mg]CCTV-10
-#EXTINF:-1 tvg-id="CCTV-11咪咕" tvg-name="CCTV-11咪咕" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/cctv11咪咕.png" group-title="🇨🇳 央视频道",CCTV-11咪咕
-http://rihou.cc:555/tv/[mg]CCTV-11
-#EXTINF:-1 tvg-id="CCTV-12咪咕" tvg-name="CCTV-12咪咕" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/cctv12咪咕.png" group-title="🇨🇳 央视频道",CCTV-12咪咕
-http://rihou.cc:555/tv/[mg]CCTV-12
-#EXTINF:-1 tvg-id="CCTV-13咪咕" tvg-name="CCTV-13咪咕" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/cctv13咪咕.png" group-title="🇨🇳 央视频道",CCTV-13咪咕
-http://rihou.cc:555/tv/[mg]CCTV-13
-#EXTINF:-1 tvg-id="CCTV-14咪咕" tvg-name="CCTV-14咪咕" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/cctv14咪咕.png" group-title="🧸 儿童动画",CCTV-14咪咕
-http://rihou.cc:555/tv/[mg]CCTV-14
-#EXTINF:-1 tvg-id="CCTV-15咪咕" tvg-name="CCTV-15咪咕" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/cctv15咪咕.png" group-title="🇨🇳 央视频道",CCTV-15咪咕
-http://rihou.cc:555/tv/[mg]CCTV-15
-#EXTINF:-1 tvg-id="CCTV-17咪咕" tvg-name="CCTV-17咪咕" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/cctv17咪咕.png" group-title="🇨🇳 央视频道",CCTV-17咪咕
-http://rihou.cc:555/tv/[mg]CCTV-17
 #EXTINF:-1 tvg-id="CCTV4欧洲咪咕" tvg-name="CCTV4欧洲咪咕" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/cctv4欧洲咪咕.png" group-title="🇨🇳 央视频道",CCTV4欧洲咪咕
 https://iptv.catvod.com/live.php?id=CCTV4%E6%AC%A7%E6%B4%B2
 #EXTINF:-1 tvg-id="CCTV4美洲咪咕" tvg-name="CCTV4美洲咪咕" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/cctv4美洲咪咕.png" group-title="🇨🇳 央视频道",CCTV4美洲咪咕
 https://iptv.catvod.com/live.php?id=CCTV4%E7%BE%8E%E6%B4%B2
-#EXTINF:-1 tvg-id="CCTV-5+咪咕" tvg-name="CCTV-5+咪咕" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/cctv5咪咕.png" group-title="🇨🇳 央视频道",CCTV-5+咪咕
-http://rihou.cc:555/tv/[mg]CCTV-5p
-#EXTINF:-1 tvg-id="CGT西语咪咕" tvg-name="CGT西语咪咕" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/cgt西语咪咕.png" group-title="📺 其他频道",CGT西语咪咕
-http://rihou.cc:555/tv/[mg]CGTN-西
-#EXTINF:-1 tvg-id="CGT阿语咪咕" tvg-name="CGT阿语咪咕" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/cgt阿语咪咕.png" group-title="📺 其他频道",CGT阿语咪咕
-http://rihou.cc:555/tv/[mg]CGTN-阿
-#EXTINF:-1 tvg-id="CGT法语咪咕" tvg-name="CGT法语咪咕" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/cgt法语咪咕.png" group-title="📺 其他频道",CGT法语咪咕
-http://rihou.cc:555/tv/[mg]CGTN-法
-#EXTINF:-1 tvg-id="东方卫视咪咕" tvg-name="东方卫视咪咕" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/东方卫视咪咕.png" group-title="📺 卫视频道",东方卫视咪咕
-http://rihou.cc:555/tv/[mg]东方卫视
-#EXTINF:-1 tvg-id="江苏卫视咪咕" tvg-name="江苏卫视咪咕" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/江苏卫视咪咕.png" group-title="📺 卫视频道",江苏卫视咪咕
-http://rihou.cc:555/tv/[mg]江苏卫视
-#EXTINF:-1 tvg-id="陕西卫视咪咕" tvg-name="陕西卫视咪咕" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/陕西卫视咪咕.png" group-title="📺 卫视频道",陕西卫视咪咕
-http://rihou.cc:555/tv/[mg]陕西卫视
-#EXTINF:-1 tvg-id="湖北卫视咪咕" tvg-name="湖北卫视咪咕" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/湖北卫视咪咕.png" group-title="📺 卫视频道",湖北卫视咪咕
-http://rihou.cc:555/tv/[mg]湖北卫视
-#EXTINF:-1 tvg-id="江西卫视咪咕" tvg-name="江西卫视咪咕" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/江西卫视咪咕.png" group-title="📺 卫视频道",江西卫视咪咕
-http://rihou.cc:555/tv/[mg]江西卫视
-#EXTINF:-1 tvg-id="海南卫视咪咕" tvg-name="海南卫视咪咕" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/海南卫视咪咕.png" group-title="📺 卫视频道",海南卫视咪咕
-http://rihou.cc:555/tv/[mg]海南卫视
 #EXTINF:-1 tvg-id="新片映厅咪咕" tvg-name="新片映厅咪咕" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/新片映厅咪咕.png" group-title="📺 其他频道",新片映厅咪咕
 https://iptv.catvod.com/live.php?id=%E6%96%B0%E7%89%87%E6%94%BE%E6%98%A0%E5%8E%85
 #EXTINF:-1 tvg-id="嘉佳少儿" tvg-name="嘉佳少儿" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/嘉佳少儿.png" group-title="📺 其他频道",嘉佳少儿
 https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8
 #EXTINF:-1 tvg-id="金鹰卡通" tvg-name="金鹰卡通" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/金鹰卡通.png" group-title="🧸 儿童动画",金鹰卡通
-http://8.138.7.223/tv/mgtv.php?id=287
+http://101.66.198.203:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-id="广东少儿" tvg-name="广东少儿" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/广东少儿.png" group-title="📺 卫视频道",广东少儿
 http://120.238.85.131:9901/tsfile/live/1018_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-id="CC动作电影" tvg-name="CC动作电影" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/cc动作电影.png" group-title="🎬 影视频道",CC动作电影
 http://38.75.136.137:98/gslb/dsdqpub/chcdz.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="CC家庭影院" tvg-name="CC家庭影院" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/cc家庭影院.png" group-title="🎬 影视频道",CC家庭影院
 http://38.75.136.137:98/gslb/dsdqpub/chcjt.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="纬来电影" tvg-name="纬来电影" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/纬来电影.png" group-title="🎬 影视频道",纬来电影
-http://free.cnlive.club/channel/581b458b.m3u8
 #EXTINF:-1 tvg-id="靖天映画" tvg-name="靖天映画" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/靖天映画.png" group-title="📺 其他频道",靖天映画
 http://breezy-audrie-zspace-7524863c.koyeb.app/vipsir?token=leifeng&id=4gtv-4gtv055
 #EXTINF:-1 tvg-id="靖天戏剧" tvg-name="靖天戏剧" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/靖天戏剧.png" group-title="📺 其他频道",靖天戏剧
 http://breezy-audrie-zspace-7524863c.koyeb.app/vipsir?token=leifeng&id=4gtv-4gtv058
 #EXTINF:-1 tvg-id="艾尔达娱乐" tvg-name="艾尔达娱乐" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/艾尔达娱乐.png" group-title="📺 其他频道",艾尔达娱乐
 http://stream.hrbtv.net/ylpd/sd/live.m3u8
+#EXTINF:-1 tvg-id="CCTV-01" tvg-name="CCTV-01" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/cctv01.png" group-title="🇨🇳 央视频道",CCTV-01
+http://182.122.229.114:8888/hls/1/index.m3u8
+#EXTINF:-1 tvg-id="CCTV-02" tvg-name="CCTV-02" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/cctv02.png" group-title="🇨🇳 央视频道",CCTV-02
+http://182.122.229.114:8888/hls/2/index.m3u8
+#EXTINF:-1 tvg-id="CCTV-03" tvg-name="CCTV-03" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/cctv03.png" group-title="🇨🇳 央视频道",CCTV-03
+http://182.122.229.114:8888/hls/3/index.m3u8
+#EXTINF:-1 tvg-id="CCTV-04" tvg-name="CCTV-04" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/cctv04.png" group-title="🇨🇳 央视频道",CCTV-04
+http://182.122.229.114:8888/hls/4/index.m3u8
+#EXTINF:-1 tvg-id="CCTV-05" tvg-name="CCTV-05" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/cctv05.png" group-title="🇨🇳 央视频道",CCTV-05
+http://182.122.229.114:8888/hls/5/index.m3u8
+#EXTINF:-1 tvg-id="CCTV-06" tvg-name="CCTV-06" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/cctv06.png" group-title="🇨🇳 央视频道",CCTV-06
+http://182.122.229.114:8888/hls/6/index.m3u8
+#EXTINF:-1 tvg-id="CCTV-07" tvg-name="CCTV-07" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/cctv07.png" group-title="🇨🇳 央视频道",CCTV-07
+http://182.122.229.114:8888/hls/7/index.m3u8
+#EXTINF:-1 tvg-id="CCTV-08" tvg-name="CCTV-08" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/cctv08.png" group-title="🇨🇳 央视频道",CCTV-08
+http://182.122.229.114:8888/hls/8/index.m3u8
+#EXTINF:-1 tvg-id="CCTV-09" tvg-name="CCTV-09" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/cctv09.png" group-title="🇨🇳 央视频道",CCTV-09
+http://182.122.229.114:8888/hls/9/index.m3u8
+#EXTINF:-1 tvg-id="CCTV-10" tvg-name="CCTV-10" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/cctv10.png" group-title="🇨🇳 央视频道",CCTV-10
+http://182.122.229.114:8888/hls/10/index.m3u8
+#EXTINF:-1 tvg-id="CCTV-11" tvg-name="CCTV-11" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/cctv11.png" group-title="🇨🇳 央视频道",CCTV-11
+http://182.122.229.114:8888/hls/11/index.m3u8
+#EXTINF:-1 tvg-id="CCTV-12" tvg-name="CCTV-12" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/cctv12.png" group-title="🇨🇳 央视频道",CCTV-12
+http://182.122.229.114:8888/hls/12/index.m3u8
+#EXTINF:-1 tvg-id="CCTV-13" tvg-name="CCTV-13" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/cctv13.png" group-title="🇨🇳 央视频道",CCTV-13
+http://182.122.229.114:8888/hls/13/index.m3u8
+#EXTINF:-1 tvg-id="CCTV-14" tvg-name="CCTV-14" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/cctv14.png" group-title="🧸 儿童动画",CCTV-14
+http://182.122.229.114:8888/hls/14/index.m3u8
+#EXTINF:-1 tvg-id="CCTV-15" tvg-name="CCTV-15" tvg-logo="https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/cctv15.png" group-title="🇨🇳 央视频道",CCTV-15
+http://182.122.229.114:8888/hls/15/index.m3u8
