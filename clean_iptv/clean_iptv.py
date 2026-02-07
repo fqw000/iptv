@@ -588,8 +588,8 @@ def generate_outputs_and_notify(final_channels: List[Dict[str, str]], stats: Dic
         if len(stats['groups']) > 8:
             group_lines.append(f"• ...（共{len(stats['groups'])}组）")
 
-        body = (
-            f"⌚️ {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}\n"
+        body = ( 
+            f"⌚️  {time.strftime('%Y-%m-%d %H:%M:%S')}\n"
             "━━━━━━━━━━━━━━━━\n"
             "📊 核心数据\n"
             f"原始频道: {stats['raw_channels']}\n"
