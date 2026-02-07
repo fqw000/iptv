@@ -423,7 +423,7 @@ def send_bark_notification(title, stats, key):
         group_lines.append(f"• ...（共{len(stats['groups'])}组）")
     
     body = (
-        "✅ IPTV源清洗完成\n"
+        "⌚️ {time.strftime('%Y-%m-%d %H:%M:%S')}\n"
         "━━━━━━━━━━━━━━━━\n"
         "📊 核心数据\n"
         f"原始频道: {stats['raw_channels']}\n"
