@@ -1,9 +1,8 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-IPTV直播源清洗脚本（终极排查版 + 本地源支持）
-✅ 三重文件验证 | ✅ 绝对路径显式提示 | ✅ 工作目录强确认 | ✅ 100%语法验证通过
-✅ 新增：支持 ./baseM3U/ 本地 .txt/.m3u 源 + 远程 .txt 自动转 M3U
+IPTV直播源清洗脚本（终极排查版 v2）
+✅ 频道名智能清洗（别名字典+正则） | ✅ 测速排名输出 | ✅ 远程/本地源兼容
 """
 
 import os
@@ -16,7 +15,7 @@ from urllib.parse import urlparse, quote
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
-# ================== 配置区（仅文件名） ==================
+# ================== 配置区 ==================
 BASE_URL_FILE = "baseURL.txt"
 OUTPUT_FILE = "live_clean.m3u"
 REPORT_FILE = "report.md"
@@ -25,7 +24,8 @@ DEBUG_FILES = [
     "debug_1_merged_raw.m3u",
     "debug_2_grouped_channels.json",
     "debug_3_host_mapping.json",
-    "debug_4_host_quality.json"
+    "debug_4_host_quality.json",
+    "debug_5_host_ranking.md"  # 新增测速排名
 ]
 
 TIMEOUT = 8
@@ -43,6 +43,53 @@ GROUP_RULES = [
     (r'(教育|课堂|空中|大学|学习|国学|书画|考试)', "🎓 教育频道"),
 ]
 
+# ================== 频道别名字典（来自社区实践）==================
+CHANNEL_ALIAS_MAP = {
+    # 央视
+    "CCTV1综合": "CCTV1",
+    "CCTV-1": "CCTV1",
+    "CCTV1高清": "CCTV1",
+    "CCTV1HD": "CCTV1",
+    "CCTV-2财经": "CCTV2",
+    "CCTV2财经": "CCTV2",
+    "CCTV2高清": "CCTV2",
+    "CCTV-3综艺": "CCTV3",
+    "CCTV3综艺": "CCTV3",
+    "CCTV-5体育": "CCTV5",
+    "CCTV5体育": "CCTV5",
+    "CCTV5+体育赛事": "CCTV5+",
+    "CCTV5加": "CCTV5+",
+    "CCTV-13新闻": "CCTV13",
+    "CCTV13新闻": "CCTV13",
+    "CGTN纪录": "CGTN Documentary",
+    "CGTN英语": "CGTN",
+    
+    # 卫视
+    "湖南卫视高清": "湖南卫视",
+    "浙江卫视高清": "浙江卫视",
+    "江苏卫视超清": "江苏卫视",
+    "东方卫视高清": "东方卫视",
+    "北京卫视高清": "北京卫视",
+    "广东卫视高清": "广东卫视",
+    "深圳卫视高清": "深圳卫视",
+    
+    # 港澳台
+    "翡翠台": "TVB Jade",
+    "明珠台": "TVB Pearl",
+    "凤凰中文台": "Phoenix Chinese Channel",
+    "凤凰资讯台": "Phoenix InfoNews Channel",
+    "中天综合台": "CTi Variety",
+    "中天新闻台": "CTi News",
+    "东森新闻台": "ETTV News",
+    "东森洋片台": "ETTV Foreign Movies",
+    
+    # 动画/少儿
+    "金鹰卡通高清": "金鹰卡通",
+    "卡酷少儿": "卡酷动画",
+    "哈哈炫动卫视": "哈哈炫动",
+    "新科动漫": "New Tang Dynasty TV",
+}
+
 # ================== 核心工具函数 ==================
 def setup_logger():
     logging.basicConfig(
@@ -52,7 +99,6 @@ def setup_logger():
     )
 
 def verify_and_log(filepath, desc, critical=False):
-    """三重验证：存在+非空+可读；critical=True时失败则抛异常"""
     abs_path = os.path.abspath(filepath)
     exists = os.path.exists(filepath)
     size = os.path.getsize(filepath) if exists else 0
@@ -123,8 +169,45 @@ def get_host_key(u):
     except: 
         return None
 
-def normalize_channel_name(n): 
-    return re.sub(r'[高清HD标清\s]+', '', n).strip()
+def normalize_channel_name(n):
+    """三层清洗：别名字典 → 正则归一化 → 央视特规"""
+    if not n or not isinstance(n, str):
+        return "Unknown"
+    
+    original = n.strip()
+    if not original:
+        return "Unknown"
+    
+    # 第一层：查别名字典（子串匹配）
+    for alias, standard in CHANNEL_ALIAS_MAP.items():
+        if alias in original:
+            return standard
+    
+    # 第二层：正则清洗
+    name = original
+    
+    # 移除括号内容：(高清)、【官方】等
+    name = re.sub(r'\s*[\(（【[].*?[\)）】\]]\s*', '', name)
+    
+    # 移除连接符和多余空格
+    name = re.sub(r'[\s\-·•_\|]+', '', name)
+    
+    # 移除结尾冗余词（保留关键词如“卫视”）
+    name = re.sub(
+        r'(HD|FHD|UHD|4K|高清|超清|蓝光|标清|'
+        r'综合|频道|直播|电视|TV|台|官方|正版|流畅|'
+        r'Ch|CH|Channel|频道)*$',
+        '',
+        name,
+        flags=re.IGNORECASE
+    )
+    
+    # 第三层：央视/CGTN 特殊处理
+    name = re.sub(r'^CCTV[-]?([0-9]+(?:\+|\s*[Kk])?)', r'CCTV\1', name, flags=re.IGNORECASE)
+    name = re.sub(r'^CGTN[-\s]*', 'CGTN', name, flags=re.IGNORECASE)
+    
+    cleaned = name.strip()
+    return cleaned if cleaned else original
 
 def guess_group(t): 
     for pat, grp in GROUP_RULES:
@@ -133,7 +216,6 @@ def guess_group(t):
     return "📺 其他频道"
 
 def extract_logo(c):
-    """✅ 修复f-string语法错误：正则处理移出f-string表达式"""
     clean_name = re.sub(r'[^\w]', '', c).lower()
     return f"{LOGO_BASE}{clean_name}.png"
 
@@ -188,12 +270,6 @@ def parse_m3u(content):
     return chs
 
 def txt2m3u_content(txt_content: str) -> str:
-    """
-    将类似 iptv.txt 的文本格式转换为标准 M3U 格式（内存中）
-    格式示例：
-        组名,#genre#
-        频道名,http://example.com/stream.m3u8
-    """
     lines = txt_content.splitlines()
     group_title = ""
     m3u_lines = [
@@ -207,7 +283,6 @@ def txt2m3u_content(txt_content: str) -> str:
         if not line or line.startswith("#"):
             continue
         if line.endswith(",#genre#"):
-            # 提取组名
             group_title = line[:-8].strip()
         elif "," in line and (line.count(",") == 1):
             parts = line.split(",", 1)
@@ -215,7 +290,6 @@ def txt2m3u_content(txt_content: str) -> str:
             stream_url = parts[1].strip()
             if not stream_url.startswith(("http://", "https://")):
                 continue
-            # 构造 tvg-id：去空格和横杠
             tvg_id = re.sub(r'[\s\-]', '', channel_name)
             logo_url = f"{logo_url_base}{tvg_id}.png"
             m3u_lines.append(
@@ -226,22 +300,15 @@ def txt2m3u_content(txt_content: str) -> str:
     return "\n".join(m3u_lines)
 
 def detect_and_convert_to_m3u(content: str) -> str:
-    """
-    自动检测内容格式：
-      - 若已是标准 M3U（含 #EXTM3U 和 #EXTINF）→ 直接返回；
-      - 否则尝试按 txt 格式转换为 M3U。
-    """
     stripped = content.strip()
     if not stripped:
         return ""
     
     upper_head = stripped[:200].upper()
     if "#EXTM3U" in upper_head and "#EXTINF" in upper_head:
-        # 已是标准 M3U，直接返回（去掉可能重复的 #EXTM3U 行）
         lines = [line for line in stripped.splitlines() if not line.strip().upper().startswith("#EXTM3U")]
         return "\n".join(["#EXTM3U"] + lines)
     else:
-        # 按 txt 格式转换
         return txt2m3u_content(stripped)
 
 def load_input_urls():
@@ -260,7 +327,6 @@ def load_input_urls():
     return urls
 
 def load_local_m3u_sources():
-    """从 ./baseM3U/ 目录加载所有 .txt 和 .m3u 文件内容（自动转换txt）"""
     local_dir = "baseM3U"
     if not os.path.exists(local_dir):
         logging.info("ℹ️  本地源目录 baseM3U 不存在，跳过本地文件加载")
@@ -313,6 +379,43 @@ def fetch_and_merge_m3u_sources(urls):
             merged.extend(future.result())
     return "\n".join(merged)
 
+def save_host_ranking(host_quality, host_to_urls, filepath="debug_5_host_ranking.md"):
+    """按延迟升序保存主机测速排名"""
+    ranking = []
+    for host, result in host_quality.items():
+        if not result.get("alive"):
+            continue
+        rep_url = host_to_urls.get(host, [""])[0]
+        latency_ms = int(result["latency"] * 1000)
+        stream_type = result.get("type", "unknown")
+        ranking.append({
+            "host": host,
+            "url": rep_url,
+            "latency_ms": latency_ms,
+            "type": stream_type
+        })
+    
+    ranking.sort(key=lambda x: x["latency_ms"])
+    
+    lines = [
+        "# 🚀 主机测速排名（按延迟升序）",
+        "",
+        "| 主机 | 测速链接 | 延迟(ms) | 类型 |",
+        "|------|----------|----------|------|"
+    ]
+    for item in ranking:
+        url_display = item["url"][:60] + "..." if len(item["url"]) > 60 else item["url"]
+        lines.append(
+            f"| `{item['host']}` | {url_display} | **{item['latency_ms']}** | `{item['type']}` |"
+        )
+    
+    try:
+        with open(filepath, "w", encoding="utf-8") as f:
+            f.write("\n".join(lines))
+        verify_and_log(filepath, "[中间] 主机测速排名")
+    except Exception as e:
+        logging.error(f"⚠️ 保存测速排名失败: {e}")
+
 def send_bark_notification(title, stats, key):
     top_groups = sorted(stats['groups'].items(), key=lambda x: x[1], reverse=True)[:8]
     group_lines = [f"• {g}: {c}个" for g, c in top_groups]
@@ -346,7 +449,6 @@ def main():
     setup_logger()
     logger = logging.getLogger()
     
-    # 🔒【保险1】启动时强确认工作目录
     cwd = os.getcwd()
     logger.info(f"\n{'='*60}")
     logger.info(f"📍 脚本工作目录: {cwd}")
@@ -354,7 +456,6 @@ def main():
     logger.info(f"💡 所有输出文件将生成在此目录")
     logger.info(f"{'='*60}\n")
     
-    # 验证目录可写
     try:
         test_file = ".write_check.tmp"
         with open(test_file, 'w') as f:
@@ -373,13 +474,13 @@ def main():
         logger.error(f"❌ 远程源加载失败: {e}")
         return
     
-    # --- 合并远程源（自动格式转换）---
+    # --- 合并远程源 ---
     remote_content = fetch_and_merge_m3u_sources(input_urls)
 
     # --- 加载本地源 ---
     local_contents = load_local_m3u_sources()
 
-    # --- 合并所有内容（远程 + 本地）---
+    # --- 合并所有内容 ---
     all_contents = [remote_content] + local_contents
     raw_content = "\n".join(all_contents).strip()
     if not raw_content:
@@ -387,7 +488,6 @@ def main():
         return
     logger.info(f"🔗 总共合并了 {len(local_contents) + 1} 份源内容（1远程 + {len(local_contents)}本地）")
 
-    # --- 保存合并后原始内容 ---
     save_debug(raw_content, DEBUG_FILES[0], "合并原始M3U")
     
     # --- 解析分组 ---
@@ -431,6 +531,9 @@ def main():
     survival_rate = alive / len(rep_urls) * 100 if rep_urls else 0
     logger.info(f"✅ 存活主机: {alive}/{len(rep_urls)} ({survival_rate:.1f}%)")
     
+    # --- 新增：保存测速排名 ---
+    save_host_ranking(host_quality, host_to_urls, DEBUG_FILES[4])
+    
     # --- 频道优选 ---
     final_channels = []
     for ch, items in grouped.items():
@@ -448,7 +551,7 @@ def main():
             })
     logger.info(f"🎯 最终保留频道: {len(final_channels)}")
     
-    # --- 生成M3U（三重保险）---
+    # --- 生成M3U ---
     try:
         logger.info(f"\n📝 开始生成M3U文件...")
         with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
@@ -464,7 +567,6 @@ def main():
         verify_and_log(OUTPUT_FILE, "[输出] 直播源M3U", critical=True)
     except Exception as e:
         logger.error(f"❌ 生成M3U失败: {e}")
-        logger.info("💡 中间文件已保留（用于排查）")
         return
     
     # --- 生成报告 ---
@@ -511,24 +613,21 @@ def main():
     else:
         logger.info("ℹ️  未设置 BARK_DEVICE_KEY，跳过通知")
     
-    # 🔒【保险3】最终文件状态终极确认（醒目分隔）
+    # --- 终极确认 ---
     logger.info("\n" + "="*70)
-    logger.info("🔍【终极确认】请核对以下文件路径（复制到终端验证）")
+    logger.info("🔍【终极确认】请核对以下文件路径")
     logger.info("="*70)
     for desc, fname in [(" cleaned M3U", OUTPUT_FILE), ("Report", REPORT_FILE)]:
         abs_path = os.path.abspath(fname)
         if os.path.exists(fname) and os.path.getsize(fname) > 0:
             logger.info(f"✅ {desc} | {abs_path}")
-            logger.info(f"   💡 验证命令: ls -lh \"{abs_path}\" && head -5 \"{abs_path}\"")
         else:
             logger.error(f"❌ {desc} 未找到! | {abs_path}")
     logger.info("="*70)
     logger.info(f"📌 工作目录: {cwd}")
-    logger.info(f"💡 若文件不存在，请检查：1)是否在{cwd}目录查看 2)是否有权限问题 3)是否被其他进程删除")
     logger.info("="*70 + "\n")
     
-    # 💡 排查问题时：注释掉下一行 → 所有 debug_* 文件将保留供分析
-    # cleanup_debug_files()
+    # cleanup_debug_files()  # 排查时注释掉以保留中间文件
 
 if __name__ == "__main__":
     try:
@@ -538,5 +637,5 @@ if __name__ == "__main__":
         exit(1)
     except Exception as e:
         logging.exception(f"❌ 脚本执行异常: {e}")
-        logging.info("💡 异常发生！中间文件已保留（清理函数未执行）")
+        logging.info("💡 异常发生！中间文件已保留")
         exit(1)
