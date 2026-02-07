@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-IPTV直播源清洗脚本（终极排查版 v5 - 优化重构）
-✅ 两阶段主机测速 | ✅ 频道级回退验证 | ✅ 完整URL输出 | ✅ PEP8 + 类型安全
+IPTV直播源清洗脚本（终极排查版 v6 - 带注释 + 分组排序 + 源加载报告）
+✅ 两阶段主机测速 | ✅ 频道级回退验证 | ✅ 完整URL输出 | ✅ PEP8 + 类型安全 + 可维护性增强
 """
 
 import os
@@ -18,10 +18,12 @@ from typing import List, Dict, Any, Optional, Tuple, Set, DefaultDict
 
 # ================== 配置与常量 ==================
 class Config:
+    """全局配置类，集中管理所有可调参数"""
     BASE_URL_FILE: str = "baseURL.txt"
     OUTPUT_FILE: str = "live_clean.m3u"
     REPORT_FILE: str = "report.md"
 
+    # 调试中间文件（用于排查问题）
     DEBUG_FILES: List[str] = [
         "debug_1_merged_raw.m3u",
         "debug_2_grouped_channels.json",
@@ -37,6 +39,7 @@ class Config:
     HLS_EXTENSIONS: Tuple[str, ...] = ('.m3u8', '.m3u')
     LOGO_BASE_URL: str = "https://raw.githubusercontent.com/alantang1977/iptv_api/main/pic/logos/"
 
+    # 频道分组规则（正则匹配 -> 分组名）
     GROUP_RULES: List[Tuple[str, str]] = [
         (r'(CCTV[-]?14|哈哈炫动|金鹰卡通|卡酷|宝宝|幼教|贝瓦|巧虎|新科动漫|小猪佩奇|汪汪队|海底小纵队|米老鼠|迪士尼|熊出没|喜羊羊)', "🧸 儿童动画"),
         (r'(央视|CCTV[0-9]*[高清]?|CGTN)', "🇨🇳 央视频道"),
@@ -48,7 +51,20 @@ class Config:
         (r'(教育|课堂|空中|大学|学习|国学|书画|考试)', "🎓 教育频道"),
     ]
 
-# 频道别名字典（保持不变）
+    # 最终播放列表的分组输出顺序（重要！）
+    GROUP_OUTPUT_ORDER: List[str] = [
+        "🇨🇳 央视频道",
+        "📺 卫视频道",
+        "📺 其他频道",      # 注意：guess_group 默认返回此值
+        "🎬 影视频道",
+        "⚽ 体育频道",
+        "🧸 儿童动画",
+        "🌍 国际频道",
+        "🎓 教育频道",
+        "🇭🇰 港澳台频道"     # 若未特别要求，放在后面
+    ]
+
+# 频道别名字典（标准化名称）
 CHANNEL_ALIAS_MAP: Dict[str, str] = {
     "CCTV1综合": "CCTV1", "CCTV-1": "CCTV1", "CCTV1高清": "CCTV1", "CCTV1HD": "CCTV1",
     "CCTV-2财经": "CCTV2", "CCTV2财经": "CCTV2", "CCTV2高清": "CCTV2",
@@ -67,7 +83,9 @@ CHANNEL_ALIAS_MAP: Dict[str, str] = {
 }
 
 # ================== 工具函数 ==================
+
 def setup_logger() -> None:
+    """初始化日志系统，支持 DEBUG 环境变量控制日志级别"""
     log_level = logging.DEBUG if os.getenv("DEBUG") else logging.INFO
     logging.basicConfig(
         level=log_level,
@@ -76,6 +94,7 @@ def setup_logger() -> None:
     )
 
 def verify_and_log(filepath: str, desc: str, critical: bool = False) -> bool:
+    """验证文件是否存在、非空、可读，并记录日志"""
     abs_path = os.path.abspath(filepath)
     exists = os.path.exists(filepath)
     size = os.path.getsize(filepath) if exists else 0
@@ -106,6 +125,7 @@ def verify_and_log(filepath: str, desc: str, critical: bool = False) -> bool:
         return False
 
 def save_debug(content: Any, filepath: str, desc: str) -> None:
+    """保存调试中间文件（JSON 或文本），并验证"""
     try:
         with open(filepath, 'w', encoding='utf-8') as f:
             if isinstance(content, str):
@@ -117,9 +137,11 @@ def save_debug(content: Any, filepath: str, desc: str) -> None:
         logging.error(f"⚠️ 保存 {desc} 失败: {e}")
 
 def clean_url(raw: str) -> str:
+    """清理 URL，移除 $ 后参数及多余空格"""
     return re.sub(r'[\$•].*|\s+.*', '', raw.strip()).rstrip('/?&')
 
 def is_valid_url(u: str) -> bool:
+    """判断是否为有效 HTTP/HTTPS URL"""
     try:
         r = urlparse(u)
         return r.scheme in ("http", "https") and bool(r.netloc)
@@ -127,6 +149,7 @@ def is_valid_url(u: str) -> bool:
         return False
 
 def get_host_key(u: str) -> Optional[str]:
+    """从 URL 提取 host:port 作为主机唯一标识"""
     try:
         p = urlparse(u)
         port = p.port or (443 if p.scheme == "https" else 80)
@@ -135,22 +158,28 @@ def get_host_key(u: str) -> Optional[str]:
         return None
 
 def normalize_channel_name(name: str) -> str:
+    """标准化频道名称：去别名、去括号、去后缀"""
     if not name or not isinstance(name, str):
         return "Unknown"
     original = name.strip()
     if not original:
         return "Unknown"
 
+    # 应用别名映射
     for alias, standard in CHANNEL_ALIAS_MAP.items():
         if alias in original:
             return standard
 
+    # 移除括号内容
     name = re.sub(r'\s*[\(（【[].*?[\)）】\]]\s*', '', original)
+    # 移除连接符
     name = re.sub(r'[\s\-·•_\|]+', '', name)
+    # 移除常见后缀
     name = re.sub(
         r'(HD|FHD|UHD|4K|高清|超清|蓝光|标清|综合|频道|直播|电视|TV|台|官方|正版|流畅|Ch|CH|Channel|频道)*$',
         '', name, flags=re.IGNORECASE
     )
+    # 标准化 CCTV 编号
     name = re.sub(r'^CCTV[-]?([0-9]+(?:\+|\s*[Kk])?)', r'CCTV\1', name, flags=re.IGNORECASE)
     name = re.sub(r'^CGTN[-\s]*', 'CGTN', name, flags=re.IGNORECASE)
 
@@ -158,23 +187,28 @@ def normalize_channel_name(name: str) -> str:
     return cleaned if cleaned else original
 
 def guess_group(title: str) -> str:
+    """根据频道标题猜测所属分组"""
     for pat, grp in Config.GROUP_RULES:
         if re.search(pat, title, re.IGNORECASE):
             return grp
-    return "📺 其他频道"
+    return "📺 其他频道"  # 默认分组
 
 def extract_logo(channel: str) -> str:
+    """生成 logo URL（基于频道名）"""
     clean_name = re.sub(r'[^\w]', '', channel).lower()
     return f"{Config.LOGO_BASE_URL}{clean_name}.png"
 
 def is_valid_hls_content(text: str) -> bool:
+    """判断文本是否为有效的 M3U/M3U8 内容"""
     txt = text.strip()
     return txt.startswith(Config.M3U_HEADER) and any(k in txt for k in ["#EXTINF", "#EXT-X-STREAM-INF"])
 
 def is_valid_hls_stream(url: str, timeout: int = Config.TIMEOUT) -> Dict[str, Any]:
+    """测试单个 URL 是否为有效 HLS 流（含 HEAD 预检）"""
     headers = {"User-Agent": "Mozilla/5.0", "Accept": "*/*"}
     start = time.time()
     try:
+        # 快速 HEAD 预检（节省带宽）
         try:
             h = requests.head(url, timeout=timeout // 2, headers=headers, allow_redirects=True)
             if h.status_code not in (Config.HTTP_OK, 206, 301, 302):
@@ -182,6 +216,7 @@ def is_valid_hls_stream(url: str, timeout: int = Config.TIMEOUT) -> Dict[str, An
         except Exception:
             pass
 
+        # GET 获取内容片段
         r = requests.get(url, timeout=timeout, headers=headers, stream=True, allow_redirects=True)
         if r.status_code != Config.HTTP_OK:
             return {"alive": False, "latency": time.time() - start, "type": "dead"}
@@ -203,6 +238,7 @@ def is_valid_hls_stream(url: str, timeout: int = Config.TIMEOUT) -> Dict[str, An
         return {"alive": False, "latency": time.time() - start, "type": "error", "error": str(e)}
 
 def test_single_stream(url: str, timeout: int = Config.TIMEOUT) -> bool:
+    """轻量级流验证（仅用于最终频道回退）"""
     headers = {"User-Agent": "Mozilla/5.0", "Accept": "*/*"}
     try:
         r = requests.get(url, timeout=timeout, headers=headers, stream=True)
@@ -219,6 +255,7 @@ def test_single_stream(url: str, timeout: int = Config.TIMEOUT) -> bool:
         return False
 
 def parse_m3u(content: str) -> List[Dict[str, str]]:
+    """解析 M3U 内容为频道列表"""
     chs: List[Dict[str, str]] = []
     lines = [l.strip() for l in content.splitlines() if l.strip()]
     i = 0
@@ -235,6 +272,7 @@ def parse_m3u(content: str) -> List[Dict[str, str]]:
     return chs
 
 def txt2m3u_content(txt_content: str) -> str:
+    """将 TXT 格式转换为标准 M3U"""
     lines = txt_content.splitlines()
     group_title = ""
     m3u_lines = [
@@ -265,6 +303,7 @@ def txt2m3u_content(txt_content: str) -> str:
     return "\n".join(m3u_lines)
 
 def detect_and_convert_to_m3u(content: str) -> str:
+    """自动识别内容格式并转换为 M3U"""
     stripped = content.strip()
     if not stripped:
         return ""
@@ -276,48 +315,61 @@ def detect_and_convert_to_m3u(content: str) -> str:
         return txt2m3u_content(stripped)
 
 # ================== 核心流程函数 ==================
-def load_sources() -> str:
-    """加载远程 + 本地源，返回合并后的 M3U 内容"""
+
+def load_sources() -> Tuple[str, List[Dict[str, Any]]]:
+    """
+    加载远程 + 本地源，返回合并后的 M3U 内容 和 源加载详情列表
+    Returns:
+        (merged_m3u_content: str, source_load_details: List[dict])
+    """
+    source_details: List[Dict[str, Any]] = []
+
     # --- 远程源 ---
     if not os.path.exists(Config.BASE_URL_FILE):
         raise FileNotFoundError(f"❌ 配置文件未找到: {os.path.abspath(Config.BASE_URL_FILE)}")
 
-    urls: List[str] = []
+    remote_urls: List[str] = []
     with open(Config.BASE_URL_FILE, "r", encoding="utf-8") as f:
         for i, line in enumerate(f, 1):
             raw = line.strip()
             if raw and not raw.startswith("#") and raw.startswith(("http://", "https://")):
-                urls.append(raw)
+                remote_urls.append(raw)
             elif raw and not raw.startswith("#"):
                 logging.warning(f"⚠️  忽略无效URL (第{i}行): {raw}")
-    if not urls:
+    if not remote_urls:
         raise ValueError("baseURL.txt中无有效源URL")
 
     s = requests.Session()
     s.headers.update({"User-Agent": "Mozilla/5.0"})
 
-    def fetch(u: str) -> List[str]:
+    def fetch(u: str) -> Tuple[List[str], Dict[str, Any]]:
+        """返回 (lines, detail)"""
+        detail = {"type": "remote", "url": u, "success": False, "error": "", "line_count": 0}
         try:
             r = s.get(u, timeout=10)
             if r.status_code == Config.HTTP_OK:
                 raw_text = r.text
                 converted = detect_and_convert_to_m3u(raw_text)
                 if not converted.strip():
-                    logging.warning(f"⚠️  远程源无有效内容（已跳过）: {u[:50]}...")
-                    return []
+                    detail["error"] = "内容为空或无法解析"
+                    return [], detail
                 lines = [line for line in converted.splitlines() if not line.strip().upper().startswith(Config.M3U_HEADER)]
-                return lines
+                detail.update({"success": True, "line_count": len(lines)})
+                return lines, detail
             else:
-                logging.warning(f"⚠️  远程源 HTTP {r.status_code}: {u[:50]}...")
+                detail["error"] = f"HTTP {r.status_code}"
+                return [], detail
         except Exception as e:
-            logging.warning(f"⚠️  远程源加载失败: {u[:50]}... ({type(e).__name__})")
-        return []
+            detail["error"] = str(e)
+            return [], detail
 
     merged = [Config.M3U_HEADER]
-    with ThreadPoolExecutor(max_workers=min(10, len(urls))) as executor:
-        futures = [executor.submit(fetch, u) for u in urls]
+    with ThreadPoolExecutor(max_workers=min(10, len(remote_urls))) as executor:
+        futures = [executor.submit(fetch, u) for u in remote_urls]
         for future in as_completed(futures):
-            merged.extend(future.result())
+            lines, detail = future.result()
+            merged.extend(lines)
+            source_details.append(detail)
 
     remote_content = "\n".join(merged)
 
@@ -329,6 +381,7 @@ def load_sources() -> str:
             if not fname.lower().endswith(('.txt', '.m3u')):
                 continue
             fpath = os.path.join(local_dir, fname)
+            detail = {"type": "local", "path": fpath, "success": False, "error": "", "line_count": 0}
             try:
                 with open(fpath, 'r', encoding='utf-8') as f:
                     raw = f.read()
@@ -339,8 +392,11 @@ def load_sources() -> str:
                     m3u_content = raw
                     logging.info(f"📥 已加载本地 M3U 文件: {fpath}")
                 local_contents.append(m3u_content)
+                detail.update({"success": True, "line_count": len(m3u_content.splitlines())})
             except Exception as e:
+                detail["error"] = str(e)
                 logging.error(f"❌ 加载本地文件失败: {fpath} | {e}")
+            source_details.append(detail)
     else:
         logging.info("ℹ️  本地源目录 baseM3U 不存在，跳过本地文件加载")
 
@@ -351,7 +407,7 @@ def load_sources() -> str:
 
     logging.info(f"🔗 总共合并了 {len(local_contents) + 1} 份源内容（1远程 + {len(local_contents)}本地）")
     save_debug(raw_content, Config.DEBUG_FILES[0], "合并原始M3U")
-    return raw_content
+    return raw_content, source_details
 
 def parse_and_group_channels(raw_content: str) -> Tuple[DefaultDict[str, List[Dict[str, str]]], Dict[str, str]]:
     """解析并分组频道，返回 (grouped, url_to_host)"""
@@ -381,6 +437,7 @@ def parse_and_group_channels(raw_content: str) -> Tuple[DefaultDict[str, List[Di
     return grouped, url_to_host
 
 def get_representative_url(url_list: List[str]) -> Optional[str]:
+    """获取代表性 URL（优先 .m3u8/.m3u）"""
     return next((u for u in url_list if u.endswith(Config.HLS_EXTENSIONS)), url_list[0]) if url_list else None
 
 def test_hosts_two_phase(host_to_urls: Dict[str, List[str]]) -> Dict[str, Dict[str, Any]]:
@@ -470,6 +527,7 @@ def test_hosts_two_phase(host_to_urls: Dict[str, List[str]]) -> Dict[str, Dict[s
     return host_quality
 
 def save_host_ranking(host_quality: Dict[str, Dict[str, Any]]) -> None:
+    """保存主机测速排名（含完整URL）"""
     ranking = []
     for host, result in host_quality.items():
         if not result.get("alive"):
@@ -541,19 +599,43 @@ def build_final_playlist(
     logging.info(f"🎯 最终保留频道: {len(final_channels)}")
     return final_channels
 
-def generate_outputs_and_notify(final_channels: List[Dict[str, str]], stats: Dict[str, Any]) -> None:
+def generate_outputs_and_notify(
+    final_channels: List[Dict[str, str]],
+    stats: Dict[str, Any],
+    source_details: List[Dict[str, Any]]
+) -> None:
+    """
+    生成最终输出文件（M3U + Report）并发送 Bark 通知
+    新增：按 Config.GROUP_OUTPUT_ORDER 排序频道
+    """
+    # --- 按指定顺序组织频道 ---
+    group_to_channels: DefaultDict[str, List[Dict[str, str]]] = defaultdict(list)
+    for item in final_channels:
+        g = guess_group(item["original_name"])
+        group_to_channels[g].append(item)
+
+    # 按预设顺序排列分组
+    ordered_groups: List[Tuple[str, List[Dict[str, str]]]] = []
+    for group_name in Config.GROUP_OUTPUT_ORDER:
+        if group_name in group_to_channels:
+            ordered_groups.append((group_name, group_to_channels[group_name]))
+    # 添加未在排序列表中的分组（理论上不会发生）
+    for g, chs in group_to_channels.items():
+        if g not in Config.GROUP_OUTPUT_ORDER:
+            ordered_groups.append((g, chs))
+
     # --- 生成 M3U ---
     with open(Config.OUTPUT_FILE, "w", encoding="utf-8") as f:
         f.write('#EXTM3U x-tvg-url="https://live.fanmingming.com/europe.xml.gz"\n')
-        for item in final_channels:
-            g = guess_group(item["original_name"])
-            logo = extract_logo(item["channel"])
-            f.write(
-                f'#EXTINF:-1 tvg-id="{item["channel"]}" tvg-name="{item["channel"]}" '
-                f'tvg-logo="{logo}" group-title="{g}",{item["channel"]}\n'
-                f'{item["url"]}\n'
-            )
-    verify_and_log(Config.OUTPUT_FILE, "[输出] 直播源M3U", critical=True)
+        for group_name, channels in ordered_groups:
+            for item in channels:
+                logo = extract_logo(item["channel"])
+                f.write(
+                    f'#EXTINF:-1 tvg-id="{item["channel"]}" tvg-name="{item["channel"]}" '
+                    f'tvg-logo="{logo}" group-title="{group_name}",{item["channel"]}\n'
+                    f'{item["url"]}\n'
+                )
+    verify_and_log(Config.OUTPUT_M3U_FILE if hasattr(Config, 'OUTPUT_M3U_FILE') else Config.OUTPUT_FILE, "[输出] 直播源M3U", critical=True)
 
     # --- 生成报告 ---
     group_count = defaultdict(int)
@@ -572,8 +654,24 @@ def generate_outputs_and_notify(final_channels: List[Dict[str, str]], stats: Dic
 | 存活主机 | {stats['alive_hosts']} |
 | 最终频道 | {stats['final_channels']} |
 
-## 📺 分组分布
+## 🔗 源加载详情
+| 类型 | 标识 | 状态 | 行数 | 错误信息 |
+|------|------|------|------|----------|
 """
+
+    for detail in source_details:
+        if detail["type"] == "remote":
+            ident = detail["url"][:60] + "..." if len(detail["url"]) > 60 else detail["url"]
+            status = "✅ 成功" if detail["success"] else "❌ 失败"
+            error = detail.get("error", "") or "-"
+            report += f"| 远程 | `{ident}` | {status} | {detail['line_count']} | {error} |\n"
+        else:
+            ident = os.path.basename(detail["path"])
+            status = "✅ 成功" if detail["success"] else "❌ 失败"
+            error = detail.get("error", "") or "-"
+            report += f"| 本地 | `{ident}` | {status} | {detail['line_count']} | {error} |\n"
+
+    report += "\n## 📺 分组分布\n"
     for g, c in sorted(group_count.items(), key=lambda x: x[1], reverse=True):
         report += f"- **{g}**: {c} 个\n"
 
@@ -588,14 +686,14 @@ def generate_outputs_and_notify(final_channels: List[Dict[str, str]], stats: Dic
         if len(stats['groups']) > 8:
             group_lines.append(f"• ...（共{len(stats['groups'])}组）")
 
-        body = ( 
-            f"⌚️  {time.strftime('%Y-%m-%d %H:%M:%S')}\n"
+        body = (
+            f"⌚️ {time.strftime('%Y-%m-%d %H:%M:%S')}\n"
             "━━━━━━━━━━━━━━━━\n"
             "📊 核心数据\n"
-            f"原始频道: {stats['raw_channels']}\n"
-            f"唯一主机: {stats['unique_hosts']}\n"
-            f"✅ 存活主机: {stats['alive_hosts']} ({stats['survival_rate']:.1f}%)\n"
-            f"📺 最终频道: {stats['final_channels']}\n"
+            f"  原始频道: {stats['raw_channels']}\n"
+            f"  唯一主机: {stats['unique_hosts']}\n"
+            f"  存活主机: {stats['alive_hosts']} ({stats['survival_rate']:.1f}%)\n"
+            f"  最终频道: {stats['final_channels']}\n"
             "\n📺 保留频道分组\n" +
             "\n".join(group_lines) +
             "\n\n💡 完整报告: report.md"
@@ -613,6 +711,7 @@ def generate_outputs_and_notify(final_channels: List[Dict[str, str]], stats: Dic
 
 # ================== 主入口 ==================
 def main() -> None:
+    """主执行流程"""
     setup_logger()
     logger = logging.getLogger()
     cwd = os.getcwd()
@@ -632,7 +731,7 @@ def main() -> None:
         return
 
     # 执行主流程
-    raw_content = load_sources()
+    raw_content, source_details = load_sources()
     grouped, url_to_host = parse_and_group_channels(raw_content)
     host_to_urls = defaultdict(list)
     for items in grouped.values():
@@ -659,7 +758,7 @@ def main() -> None:
         "groups": dict(group_count)
     }
 
-    generate_outputs_and_notify(final_channels, stats)
+    generate_outputs_and_notify(final_channels, stats, source_details)
 
     # 终极确认
     logger.info("\n" + "="*70)
