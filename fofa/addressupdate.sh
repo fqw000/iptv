@@ -48,6 +48,14 @@ cities=(
     [37]="ZheJiang_telecom_320 udp/233.50.201.100:5140 浙江电信 'udpxy && country=\"CN\" && region=\"Zhejiang\" && org=\"Chinanet\" && protocol=\"http\"'"
 )
 
+# --- 可插拔 IP 数据源（本地存活池优先 + FOFA 低频补种）---
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+# shellcheck source=ip_source.sh
+source "${SCRIPT_DIR}/ip_source.sh"
+source_ip_source_init "./ip"
+# 首次运行：从现有 52 城模板初始化存活池（已有池子不会被覆盖）
+seed_pool_from_templates "../multicastSource"
+
 # --- 文件和目录定义 ---
 IP_DIR="./ip"
 FOFA_SEARCH_RESULT_HTML="fofa_search_result.html" # 统一临时文件名
@@ -268,7 +276,7 @@ process_city() {
      city=$1
      stream=$2
      channel_key=$3 # 未在脚本中使用，但保留以便未来扩展
-     url_fofa=$4
+     query_arg=$4   # 原始 FOFA 查询语句（供 ZoomEye 提取 region / FOFA 可选补种）
 
     mkdir -p "${IP_DIR}" # 确保 IP 目录存在
 
@@ -277,8 +285,8 @@ process_city() {
      template="../multicastSource/${city}.txt"
      speed_log_file="${city}${SPEED_TEST_LOG_SUFFIX}" # 测速日志文件
 
-    # 1. 获取 Fofa IP 列表
-    if ! get_fofa_ips "$city" "$url_fofa"; then
+    # 1. 获取候选 IP（本地池优先，ZoomEye 匿名兜底补种，FOFA 可选）
+    if ! get_candidate_ips "$city" "$query_arg" "$ipfile"; then
         failed_cities+=("$city")
         return # 跳过当前城市
     fi
@@ -352,6 +360,9 @@ process_city() {
         return
     fi
 
+    # 5.5 把本轮所有存活 IP 回写本地池，作为下次运行的种子
+    save_survivor_ips "$city" "$result_ip_file"
+
     # 6. 更新模板文件和生成 M3U
     # 使用 sed -i -E 确保兼容性，并使用 \1 引用捕获组
     sed -Ei "s|(https?://)[^/:]*(:[0-9]+)?|\1$best_ip|g" "$template" # 匹配 http:// 或 https:// 后面的域名或 IP:端口
@@ -376,17 +387,14 @@ if [ ${#city_choice[@]} -eq 1 ] && [ ${city_choice[0]} -eq 0 ]; then
     # 如果选择0，处理全部城市
     for option in "${!cities[@]}"; do
         IFS=' ' read -r city stream channel_key query <<<"${cities[$option]}"
-        # base64 -w 0 确保没有换行符
-         url_fofa="https://en.fofa.info/result?qbase64=$(echo "$query" | tr -d "'" | base64 -w 0)"
-        process_city "$city" "$stream" "$channel_key" "$url_fofa"
+        process_city "$city" "$stream" "$channel_key" "$query"
     done
 else
     # 处理指定的多个城市
     for option in "${city_choice[@]}"; do
         if [[ -n "${cities[$option]}" ]]; then
             IFS=' ' read -r city stream channel_key query <<<"${cities[$option]}"
-             url_fofa="https://en.fofa.info/result?qbase64=$(echo "$query" | tr -d "'" | base64 -w 0)"
-            process_city "$city" "$stream" "$channel_key" "$url_fofa"
+            process_city "$city" "$stream" "$channel_key" "$query"
         else
             echo "选择无法匹配：请检查输入 $option。"
         fi
