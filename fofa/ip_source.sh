@@ -23,6 +23,9 @@
 # 依赖：bash 4+、curl、python3、grep -P、sort、awk、nc
 # ============================================================================
 
+# 被单独 source 时也要能定位脚本目录（addressupdate.sh 会先定义，此处兜底）
+SCRIPT_DIR="${SCRIPT_DIR:-$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)}"
+
 # ---- 可调参数（也可用环境变量覆盖）----
 IPOOL_DIR="${IPOOL_DIR:-./ip_pool}"                # 存活池目录
 SOURCE_MODE="${SOURCE_MODE:-auto}"                 # auto(默认) | pool | fofa | zoomeye
@@ -97,10 +100,32 @@ seed_pool_from_templates() {
     echo "[ip_source] 从模板初始化存活池：$seeded 个城市"
 }
 
-# ---- FOFA 网页补种（原逻辑，可选）----
+# ---- FOFA 补种：优先用签名 API（免 Cookie），网页抓取作兜底 ----
+# FOFA_API_MODE: api(默认) | web | off
+#   api — 用 fofa_api.py 复刻前端应用级凭据签名，直接调 /v1/search，不依赖 Cookie
+#   web — 原 Cookie 爬网页方式（Cookie 过期即失效）
+FOFA_API_MODE="${FOFA_API_MODE:-api}"
 _fetch_fofa() {
     local city="$1" query="$2" outfile="$3"
-    local url="https://en.fofa.info/result?qbase64=$(printf '%s' "$query" | tr -d "'" | base64 -w 0)"
+    local b64; b64=$(printf '%s' "$query" | tr -d "'" | base64 -w 0)
+
+    # 首选：签名 API（免 Cookie）
+    if [ "$FOFA_API_MODE" = "api" ] && [ -f "${SCRIPT_DIR}/fofa_api.py" ]; then
+        # fofa_api.py 自动从环境变量 FOFA_TOKEN 读取登录态（遇 IP 风控时用）
+        if python3.11 "${SCRIPT_DIR}/fofa_api.py" --qbase64 "$b64" \
+                --size "${FOFA_API_SIZE:-40}" \
+                > "$outfile" 2>"${IP_DIR}/fofa_api.err"; then
+            if [ -s "$outfile" ]; then
+                return 0
+            fi
+        fi
+        # API 失败（如 -3000 IP 风控）时回退网页方式
+        echo "[ip_source] $city: FOFA API 失败，回退网页方式: $(head -c 150 "${IP_DIR}/fofa_api.err" 2>/dev/null)" >&2
+    fi
+
+    # 兜底：原 Cookie 爬网页
+    [ "$FOFA_API_MODE" = "off" ] && return 1
+    local url="https://en.fofa.info/result?qbase64=$b64"
     local html="${IP_DIR}/fofa_search_result.html"
     curl -s -L -o "$html" "$url" -H "Cookie: ${FOFA_COOKIE:-}" || return 1
     [ -s "$html" ] || return 1

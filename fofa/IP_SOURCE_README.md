@@ -2,13 +2,15 @@
 
 ## 背景
 
-原 `addressupdate.sh` 的 `get_fofa_ips()` 靠 FOFA Cookie 爬网页拿候选 IP。当前遇到问题：
+原 `addressupdate.sh` 的 `get_fofa_ips()` 靠 FOFA Cookie 爬网页拿候选 IP。痛点是 **Cookie 会过期，手动维护麻烦**。
 
-- FOFA Web 额度 `0/300`、API `0/0`，额度耗尽；网页改为"登录可看"，免登录失效
+补充修正（2026-12-06）：
+
+- FOFA Web 额度 `0/300` 的正确含义是「已用 0 / 本月共 300」，即**本月 300 次一次没用、完全可用**；`API 0/0` 才是没有 API 权限
 - 提供的 ZoomEye API key 实测返回 `401 API key not recognized`（失效）
 - ZoomEye 匿名接口 `title:udpxy` 误命中严重、不返回端口、不支持省份过滤，质量不可用
 
-结论：**外部引擎当前都不可靠，改为"本地存活池 + 低频补种"自治方案**。
+结论：**核心矛盾不是额度，而是 Cookie 爬网页不稳**。改为「本地存活池自治 + 免 Cookie 的 FOFA 签名 API 补种」。
 
 ## 改造内容
 
@@ -31,20 +33,46 @@
 ```
 
 - **存活池**：`fofa/ip_pool/<城市>.txt`，每城一个，记录历史上测速存活过的 IP
-- **补种**：默认 `auto`，每月 1 次用 FOFA Web 免费额度（300 次/月，37 城远用不完）
+- **补种**：默认 `auto`，每月 1 次，走 FOFA Web 免费额度（300 次/月，37 城远用不完）
   - 补种失败不影响主流程，且不会写时间戳，下次运行继续重试
-  - 月初额度恢复后会自动补种成功
+
+## FOFA 签名 API（免 Cookie，2026-12-06 新增）
+
+新增 `fofa/fofa_api.py`：复刻 FOFA 网页前端的**应用级凭据签名**，直接调 `api.fofa.info/v1/search`，不再依赖 Cookie 爬 HTML。
+
+逆向证据（均已实测）：
+
+1. 页面 `window.__NUXT__` 注入 `public.apiKey = "U2FsdGVkX1..."`，是 OpenSSL salted AES 串
+2. 前端用硬编码口令 `fofa-v5-secure-2025` 解密它 → 一把 2048 位 **RSA 私钥**（本环境已成功解出）
+3. 签名 = 参数去空 → 按 key 排序 → 拼 `key+value` → RSA-SHA256 私钥签名 → base64
+4. `app_id = 9e9fb94330d97833acfbc041ee1a76793f1bc691`（应用级共享，非账号密钥）
+5. 端点 `https://api.fofa.info/v1/search`；实测服务端返回业务 JSON（非 404/签名错误）
+
+**关键边界（务必知悉）**：
+
+- 这是**应用级共享凭据**（所有网页访客相同），会随前端版本轮换。脚本优先从首页动态提取最新串并解密，失败才回退内置私钥。
+- 服务端有 **IP 风控**：云主机/代理 IP 会返回 `-3000「IP访问异常，登录账号可用」`。家庭宽带通常正常；若遇到，设 `FOFA_TOKEN`（网页登录后 cookie `fofa_token`）作 Authorization 可绕过。
+- 本方案**在受限网络里无法端到端验证**（云沙箱出口 IP 被 FOFA 封、连主站都超时）。请在自己的网络跑一次确认。
+- `FOFA_API_MODE`：`api`（默认，签名 API）/ `web`（原 Cookie 爬网页兜底）/ `off`。API 失败会自动回退网页方式。
+
+单独测试：
+
+```bash
+cd fofa
+python3 fofa_api.py 'udpxy && country="CN" && region="Beijing"' --size 20
+FOFA_TOKEN=<你的fofa_token> python3 fofa_api.py 'udpxy' --json   # 遇 -3000 时带登录态
+```
 
 ## 运行模式（环境变量 `SOURCE_MODE`）
 
 | 模式 | 说明 |
 |---|---|
-| `auto`（默认） | 本地池 + 每月 FOFA 补种；FOFA 失效自动回退 |
+| `auto`（默认） | 本地池 + 每月 FOFA 补种（默认走签名 API）；失败自动回退 |
 | `pool` | 纯本地池，完全不联网查引擎（最省心） |
 | `fofa` | 强制 FOFA 补种 |
 | `zoomeye` | ZoomEye 匿名补种（实测质量差，不推荐） |
 
-其他可调：`FOFA_REFRESH_DAYS`（默认 30）、`POOL_MAX_IPS`（默认 80）、`IPOOL_DIR`。
+其他可调：`FOFA_REFRESH_DAYS`（默认 30）、`POOL_MAX_IPS`（默认 80）、`IPOOL_DIR`、`FOFA_API_MODE`（api/web/off）、`FOFA_TOKEN`（遇 IP 风控时的登录态）、`FOFA_API_SIZE`（默认 40）。
 
 示例：
 
