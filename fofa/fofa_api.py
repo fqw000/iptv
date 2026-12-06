@@ -147,8 +147,18 @@ def resolve_token(explicit=None) -> str:
     return tok
 
 
+def _http_get(url, headers, timeout=30):
+    if requests:
+        resp = requests.get(url, headers=headers, timeout=timeout)
+        return resp.text
+    import urllib.request as _urllib_request
+    req = _urllib_request.Request(url, headers=headers)
+    return _urllib_request.urlopen(req, timeout=timeout).read().decode("utf-8", "ignore")
+
+
 def search(query: str = None, qbase64: str = None, page=1, size=20,
-           fields=None, priv=None, token=None, full=False, json_out=False):
+           fields=None, priv=None, token=None, full=False, json_out=False,
+           filter_type=None, retries=3, backoff=8):
     if qbase64 is None:
         qbase64 = base64.b64encode(query.encode("utf-8")).decode()
     if priv is None:
@@ -162,30 +172,51 @@ def search(query: str = None, qbase64: str = None, page=1, size=20,
         "lang": "zh-CN",
         "app_id": APP_ID,
     }
+    if filter_type:
+        params["filter_type"] = filter_type
     if fields:
         params["fields"] = fields
     params["sign"] = sign(params, priv)
 
     url = BASE_URL.rstrip("/") + "/search?" + urllib.parse.urlencode(params)
-    headers = {"User-Agent": UA, "Accept": "application/json"}
+    # 补齐浏览器同源 headers，降低被判爬虫的概率（逆向自前端实际请求）
+    headers = {
+        "User-Agent": UA,
+        "Accept": "*/*",
+        "Accept-Language": "zh-CN,zh-Hans;q=0.9",
+        "Origin": "https://fofa.info",
+        "Referer": "https://fofa.info/",
+        "x-fofa-timezone": "Asia/Shanghai",
+    }
     token = resolve_token(token)
     if token:
-        # FOFA 前端把 cookie 里的 fofa_token 原样放进 Authorization
+        # FOFA 前端把 cookie 里的 fofa_token 原样放进 Authorization（无 Bearer 前缀）
         headers["Authorization"] = token
 
-    if requests:
-        resp = requests.get(url, headers=headers, timeout=30)
-        text = resp.text
-    else:
-        import urllib.request as _urllib_request
-        req = _urllib_request.Request(url, headers=headers)
-        text = _urllib_request.urlopen(req, timeout=30).read().decode("utf-8", "ignore")
-
-    try:
-        data = json.loads(text)
-    except Exception:
-        print(f"[error] 非 JSON 响应：{text[:300]}", file=sys.stderr)
-        return 2
+    # 带语法搜索有限流（45012 请求速度过快），遇限流退避重试
+    data = None
+    for attempt in range(retries + 1):
+        try:
+            text = _http_get(url, headers, timeout=30)
+        except Exception as e:
+            print(f"[warn] 请求异常：{e}", file=sys.stderr)
+            text = ""
+        try:
+            data = json.loads(text)
+        except Exception:
+            print(f"[error] 非 JSON 响应：{text[:300]}", file=sys.stderr)
+            return 2
+        code = data.get("code")
+        if code == 45012 and attempt < retries:
+            wait = backoff * (attempt + 1)
+            print(f"[限流] 45012 请求速度过快，等待 {wait}s 后重试（{attempt+1}/{retries}）...", file=sys.stderr)
+            time.sleep(wait)
+            # 刷新 ts 与 sign（sign 依赖 ts）
+            params["ts"] = int(time.time() * 1000)
+            params["sign"] = sign(params, priv)
+            url = BASE_URL.rstrip("/") + "/search?" + urllib.parse.urlencode(params)
+            continue
+        break
 
     if json_out:
         print(json.dumps(data, ensure_ascii=False, indent=2))
@@ -227,6 +258,9 @@ def main():
     ap.add_argument("--size", type=int, default=20)
     ap.add_argument("--fields", help="返回字段，如 'ip,port'")
     ap.add_argument("--token", help="fofa_token（也可设环境变量 FOFA_TOKEN）")
+    ap.add_argument("--filter-type", help="时间过滤，如 last_year（你浏览器验证有效的值）")
+    ap.add_argument("--retries", type=int, default=3, help="遇 45012 限流的重试次数（默认3）")
+    ap.add_argument("--backoff", type=int, default=8, help="限流退避基数秒（默认8，递增）")
     ap.add_argument("--no-net", action="store_true", help="不联网提取，直接用内置私钥")
     ap.add_argument("--full", action="store_true", help="输出整行字段而非 IP:端口")
     ap.add_argument("--json", action="store_true", dest="json_out", help="输出原始 JSON")
@@ -237,7 +271,8 @@ def main():
 
     priv = RSA.import_key(PRIVATE_KEY_PEM if args.no_net else fetch_private_key())
     sys.exit(search(args.query, args.qbase64, args.page, args.size,
-                    args.fields, priv, args.token, args.full, args.json_out))
+                    args.fields, priv, args.token, args.full, args.json_out,
+                    args.filter_type, args.retries, args.backoff))
 
 
 if __name__ == "__main__":

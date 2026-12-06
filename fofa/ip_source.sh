@@ -111,15 +111,22 @@ _fetch_fofa() {
 
     # 首选：签名 API（免 Cookie）
     if [ "$FOFA_API_MODE" = "api" ] && [ -f "${SCRIPT_DIR}/fofa_api.py" ]; then
-        # fofa_api.py 自动从环境变量 FOFA_TOKEN 读取登录态（遇 IP 风控时用）
+        # fofa_api.py 自动从环境变量 FOFA_TOKEN / FOFA_COOKIE 读取登录态
+        # --filter-type last_year：你在浏览器验证有效的参数；脚本自带 45012 限流退避
+        local extra=()
+        [ -n "${FOFA_FILTER_TYPE:-last_year}" ] && extra+=(--filter-type "${FOFA_FILTER_TYPE:-last_year}")
         if python3.11 "${SCRIPT_DIR}/fofa_api.py" --qbase64 "$b64" \
                 --size "${FOFA_API_SIZE:-40}" \
+                --retries "${FOFA_RETRIES:-3}" --backoff "${FOFA_BACKOFF:-8}" \
+                "${extra[@]}" \
                 > "$outfile" 2>"${IP_DIR}/fofa_api.err"; then
             if [ -s "$outfile" ]; then
+                # 城市间节流，避免连续请求触发 45012
+                [ -n "${FOFA_REQUEST_DELAY:-}" ] && sleep "${FOFA_REQUEST_DELAY}"
                 return 0
             fi
         fi
-        # API 失败（如 -3000 IP 风控）时回退网页方式
+        # API 失败时回退网页方式
         echo "[ip_source] $city: FOFA API 失败，回退网页方式: $(head -c 150 "${IP_DIR}/fofa_api.err" 2>/dev/null)" >&2
     fi
 

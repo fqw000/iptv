@@ -55,13 +55,25 @@
 - 本方案**在受限网络里无法端到端验证**（云沙箱出口 IP 被 FOFA 封、连主站都超时）。请在自己的网络跑一次确认。
 - `FOFA_API_MODE`：`api`（默认，签名 API）/ `web`（原 Cookie 爬网页兜底）/ `off`。API 失败会自动回退网页方式。
 
-单独测试：
+**权限实测（2026-12-06，用户浏览器验证）**：
+
+- 签名 + 应用级凭据：`824001` → 请求已到业务层，签名被接受
+- 但带 `&&`/`country=`/`region=` 语法搜索**需要注册用户登录态**（`824001` 权限错误）
+- 带 `fofa_token` 后：能搜到结果，但连发会触发 `45012 请求速度过快`（限流）
+- 故脚本内置：45012 退避重试（默认 3 次，8s/16s/24s）+ `--filter-type last_year` + 浏览器同源 headers
+
+单独测试（带登录态）：
 
 ```bash
 cd fofa
-python3 fofa_api.py 'udpxy && country="CN" && region="Beijing"' --size 20
-FOFA_TOKEN=<你的fofa_token> python3 fofa_api.py 'udpxy' --json   # 遇 -3000 时带登录态
+FOFA_TOKEN='你的fofa_token' python3 fofa_api.py 'udpxy && country="CN" && region="Beijing"' --size 20
+# 或粘整段 Cookie（自动提取 fofa_token 并 URL 解码）
+FOFA_COOKIE='浏览器整段Cookie' python3 fofa_api.py 'udpxy' --size 20
+# 限流时调大退避/重试
+FOFA_TOKEN='...' python3 fofa_api.py 'udpxy' --retries 5 --backoff 15
 ```
+
+限流相关可调：`--retries`(3)、`--backoff`(8)、`--filter-type`(last_year)、`FOFA_REQUEST_DELAY`（批量补种时城市间延迟秒数）。
 
 ## 运行模式（环境变量 `SOURCE_MODE`）
 
