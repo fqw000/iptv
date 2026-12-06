@@ -117,9 +117,9 @@ def fetch_private_key(allow_network=True) -> str:
             if requests:
                 html = requests.get(HOME_URL, headers={"User-Agent": UA}, timeout=15).text
             else:
-                import urllib.request
-                req = urllib.request.Request(HOME_URL, headers={"User-Agent": UA})
-                html = urllib.request.urlopen(req, timeout=15).read().decode("utf-8", "ignore")
+                import urllib.request as _urllib_request
+                req = _urllib_request.Request(HOME_URL, headers={"User-Agent": UA})
+                html = _urllib_request.urlopen(req, timeout=15).read().decode("utf-8", "ignore")
             m = re.search(r'apiKey:"(U2FsdGVkX1[A-Za-z0-9+/=]+)"', html)
             if m:
                 return decrypt_apikey(m.group(1))
@@ -165,9 +165,9 @@ def search(query: str = None, qbase64: str = None, page=1, size=20,
         resp = requests.get(url, headers=headers, timeout=30)
         text = resp.text
     else:
-        import urllib.request
-        req = urllib.request.Request(url, headers=headers)
-        text = urllib.request.urlopen(req, timeout=30).read().decode("utf-8", "ignore")
+        import urllib.request as _urllib_request
+        req = _urllib_request.Request(url, headers=headers)
+        text = _urllib_request.urlopen(req, timeout=30).read().decode("utf-8", "ignore")
 
     try:
         data = json.loads(text)
