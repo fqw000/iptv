@@ -136,6 +136,17 @@ def sign(params: dict, priv: RSA.RsaKey) -> str:
     return base64.b64encode(pkcs1_15.new(priv).sign(h)).decode()
 
 
+def resolve_token(explicit=None) -> str:
+    """解析登录态 token。优先级：显式传入 > FOFA_TOKEN > 从 FOFA_COOKIE 自动提取 fofa_token。"""
+    tok = explicit or os.environ.get("FOFA_TOKEN", "")
+    if not tok:
+        cookie = os.environ.get("FOFA_COOKIE", "")
+        m = re.search(r'(?:^|;\s*)fofa_token=([^;]+)', cookie)
+        if m:
+            tok = urllib.parse.unquote(m.group(1).strip())  # 前端 decodeURIComponent
+    return tok
+
+
 def search(query: str = None, qbase64: str = None, page=1, size=20,
            fields=None, priv=None, token=None, full=False, json_out=False):
     if qbase64 is None:
@@ -157,8 +168,9 @@ def search(query: str = None, qbase64: str = None, page=1, size=20,
 
     url = BASE_URL.rstrip("/") + "/search?" + urllib.parse.urlencode(params)
     headers = {"User-Agent": UA, "Accept": "application/json"}
-    token = token or os.environ.get("FOFA_TOKEN", "")
+    token = resolve_token(token)
     if token:
+        # FOFA 前端把 cookie 里的 fofa_token 原样放进 Authorization
         headers["Authorization"] = token
 
     if requests:
@@ -181,7 +193,17 @@ def search(query: str = None, qbase64: str = None, page=1, size=20,
 
     code = data.get("code")
     if code != 0:
-        print(f"[error] code={code} msg={data.get('message')}", file=sys.stderr)
+        msg = data.get("message", "")
+        print(f"[error] code={code} msg={msg}", file=sys.stderr)
+        # 权限/登录类错误码（逆向自前端 H1/q1 数组）给出可操作指引
+        if code in (824001, 824002, 824003, 824004, 820041, 820022, 820029, -643, -644):
+            print(
+                "[提示] 这是登录/权限类错误：带 && 、country=、region= 等语法的搜索需要注册用户登录态。\n"
+                "       请提供 fofa_token（网页登录后 cookie 里的 fofa_token 值），任选其一：\n"
+                "         FOFA_TOKEN=<值> python3 fofa_api.py '...'\n"
+                "         FOFA_COOKIE='浏览器复制的整段Cookie' python3 fofa_api.py '...'  # 自动提取 fofa_token\n"
+                "       若仍失败，去 FOFA 网页确认该查询能搜出结果、且账号未触发风控。",
+                file=sys.stderr)
         return 3
 
     results = data.get("data", {}).get("results", [])
