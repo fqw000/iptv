@@ -26,6 +26,15 @@
 # 被单独 source 时也要能定位脚本目录（addressupdate.sh 会先定义，此处兜底）
 SCRIPT_DIR="${SCRIPT_DIR:-$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)}"
 
+# ---- Python 解释器探测（GitHub Actions 只有 python3，本地可能是 python3.11）----
+PY_BIN="${PY_BIN:-}"
+if [ -z "$PY_BIN" ]; then
+    for _py in python3.11 python3 python; do
+        if command -v "$_py" >/dev/null 2>&1; then PY_BIN="$_py"; break; fi
+    done
+fi
+PY_BIN="${PY_BIN:-python3}"
+
 # ---- 可调参数（也可用环境变量覆盖）----
 IPOOL_DIR="${IPOOL_DIR:-./ip_pool}"                # 存活池目录
 SOURCE_MODE="${SOURCE_MODE:-auto}"                 # auto(默认) | pool | fofa | zoomeye
@@ -52,14 +61,14 @@ _extract_region() {
 _fetch_zoomeye() {
     local city="$1" query="$2" outfile="$3"
     local zq='header:"udpxy"'          # 唯一实测为真的 udpxy 特征
-    local enc; enc=$(python3.11 -c 'import urllib.parse,sys;print(urllib.parse.quote(sys.argv[1]))' "$zq")
+    local enc; enc=$("$PY_BIN" -c 'import urllib.parse,sys;print(urllib.parse.quote(sys.argv[1]))' "$zq")
 
     local resp; resp=$(curl -sS --max-time 25 -A "$UA" \
         "https://www.zoomeye.org/api/search?q=$enc" 2>/dev/null)
     [ -z "$resp" ] && return 1
 
     # 匿名接口不返回端口：对每个 IP 试常见 udpxy 端口，后续 nc 会筛掉不通的
-    printf '%s' "$resp" | python3.11 -c '
+    printf '%s' "$resp" | "$PY_BIN" -c '
 import sys,json
 try:
     d=json.load(sys.stdin)
@@ -115,7 +124,7 @@ _fetch_fofa() {
         # --filter-type last_year：你在浏览器验证有效的参数；脚本自带 45012 限流退避
         local extra=()
         [ -n "${FOFA_FILTER_TYPE:-last_year}" ] && extra+=(--filter-type "${FOFA_FILTER_TYPE:-last_year}")
-        if python3.11 "${SCRIPT_DIR}/fofa_api.py" --qbase64 "$b64" \
+        if "$PY_BIN" "${SCRIPT_DIR}/fofa_api.py" --qbase64 "$b64" \
                 --size "${FOFA_API_SIZE:-40}" \
                 --retries "${FOFA_RETRIES:-3}" --backoff "${FOFA_BACKOFF:-8}" \
                 "${extra[@]}" \

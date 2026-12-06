@@ -18,12 +18,21 @@ jobs:
     - name: Checkout Repository
       uses: actions/checkout@v2
 
+    - name: Set up Python
+      uses: actions/setup-python@v5
+      with:
+        python-version: '3.11'
+
     - name: Install Dependencies
       run: |
         sudo apt-get update
         sudo apt-get install -y yt-dlp sed nmap
+        python -m pip install --upgrade pip
         pip install --upgrade yt-dlp
-        which yt-dlp
+        # fofa_api.py 依赖（免 Cookie 签名 API）
+        pip install pycryptodome requests
+        which yt-dlp python3
+        python3 -c 'import Crypto, requests; print("Crypto/requests OK")'
 
     - name: Run addressupdate Script
       #working-directory: iptv/fofa
