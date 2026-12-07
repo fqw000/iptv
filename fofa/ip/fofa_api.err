@@ -1,1 +1,1 @@
-/home/runner/work/iptv/iptv/fofa/ip_source.sh: line 118: python3.11: command not found
+[error] code=-3000 msg=[-3000] IP访问异常，疑似为爬虫被暂时禁止访问，登录账号可用。
