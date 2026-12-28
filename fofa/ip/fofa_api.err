@@ -1,1 +1,6 @@
-[error] code=-3000 msg=[-3000] IP访问异常，疑似为爬虫被暂时禁止访问，登录账号可用。
+[error] code=824001 msg=[824001] 时间筛选范围-仅限注册用户及以上可用
+[提示] 这是登录/权限类错误：带 && 、country=、region= 等语法的搜索需要注册用户登录态。
+       请提供 fofa_token（网页登录后 cookie 里的 fofa_token 值），任选其一：
+         FOFA_TOKEN=<值> python3 fofa_api.py '...'
+         FOFA_COOKIE='浏览器复制的整段Cookie' python3 fofa_api.py '...'  # 自动提取 fofa_token
+       若仍失败，去 FOFA 网页确认该查询能搜出结果、且账号未触发风控。
